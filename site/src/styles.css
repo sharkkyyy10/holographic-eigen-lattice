@@ -146,3 +146,221 @@ main,
     padding: 0 calc(var(--u) * 2);
   }
 }
+
+section {
+  margin-top: calc(var(--u) * 6);
+}
+
+.lede,
+.note {
+  color: var(--muted);
+}
+
+.note {
+  font-size: var(--s-1);
+}
+
+.figure-root {
+  background: var(--graphite);
+  color: var(--paper);
+  border-radius: calc(var(--u) * 1);
+  padding: calc(var(--u) * 2);
+}
+
+.hologram {
+  display: block;
+  width: 100%;
+  height: min(60vh, 520px);
+  border-radius: calc(var(--u) * 0.5);
+}
+
+.webgl-note {
+  display: none;
+}
+
+.figure-root[data-webgl="off"] .webgl-note {
+  display: block;
+}
+
+.figure-root[data-webgl="off"] .hologram {
+  display: none;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--u) * 2) calc(var(--u) * 4);
+  align-items: end;
+  margin-top: calc(var(--u) * 2);
+  font-family: var(--mono);
+  font-size: var(--s-1);
+}
+
+.control {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--u);
+  align-items: center;
+}
+
+.models {
+  border: 1px solid #545b64;
+  border-radius: 4px;
+  padding: var(--u) calc(var(--u) * 2);
+  margin: 0;
+  display: flex;
+  gap: calc(var(--u) * 2);
+}
+
+.models legend {
+  padding: 0 var(--u);
+}
+
+.figure-root :focus-visible {
+  outline-color: #c9c9ff;
+}
+
+.figure-root input[type="range"] {
+  accent-color: #8f8ff0;
+  width: 160px;
+}
+
+button {
+  font: inherit;
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: var(--u) calc(var(--u) * 2);
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-ink);
+}
+
+.readout {
+  margin: calc(var(--u) * 2) 0 0;
+  min-height: 3em;
+  max-width: none;
+}
+
+.diagram svg {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+}
+
+.diagram rect {
+  fill: #fff;
+  stroke: var(--graphite);
+  stroke-width: 1.5;
+}
+
+.diagram text {
+  font-family: var(--mono);
+  font-size: 13px;
+  text-anchor: middle;
+  fill: var(--graphite);
+}
+
+.diagram text.sub {
+  font-size: 11px;
+  fill: var(--muted);
+}
+
+.diagram .arrows path {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
+}
+
+figure {
+  margin: calc(var(--u) * 3) 0;
+}
+
+.chart svg {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--grid);
+}
+
+.chart .grid line {
+  stroke: var(--grid);
+}
+
+.chart text {
+  font-family: var(--mono);
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.chart text.axis {
+  fill: var(--graphite);
+  font-size: 13px;
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--u) calc(var(--u) * 3);
+  font-family: var(--mono);
+  font-size: var(--s-1);
+}
+
+.swatch {
+  display: inline-block;
+  width: 24px;
+  height: 4px;
+  margin-right: var(--u);
+  vertical-align: middle;
+}
+
+.swatch.dashed {
+  background-image: linear-gradient(90deg, transparent 50%, var(--paper) 50%);
+  background-size: 8px 4px;
+}
+
+figcaption {
+  font-size: var(--s-1);
+  color: var(--muted);
+  max-width: var(--measure);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  font-family: var(--mono);
+  font-size: var(--s-1);
+}
+
+caption {
+  text-align: left;
+  padding-bottom: var(--u);
+  font-family: var(--serif);
+}
+
+th,
+td {
+  text-align: left;
+  padding: calc(var(--u) * 0.5) calc(var(--u) * 2) calc(var(--u) * 0.5) 0;
+  border-bottom: 1px solid var(--grid);
+}
+
+td {
+  font-variant-numeric: tabular-nums;
+}
+
+pre {
+  background: #fff;
+  border: 1px solid var(--grid);
+  padding: calc(var(--u) * 2);
+  overflow-x: auto;
+}

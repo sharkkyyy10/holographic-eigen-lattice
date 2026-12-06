@@ -17,7 +17,7 @@ def test_cellular_automaton_is_reversible(values: list[int], rounds: int) -> Non
 
 
 def test_cacoder_container_decodes_to_the_same_mesh() -> None:
-    prep = container.prepare(assets.knot(n_along=120, n_around=10), container.Settings(patch_target=600))
+    prep = container.prepare(assets.knot(n_along=120, n_around=16), container.Settings(patch_target=600))
     ca = dataclasses.replace(
         prep, settings=dataclasses.replace(prep.settings, residual_coder=container.CODER_CA)
     )
@@ -27,7 +27,7 @@ def test_cacoder_container_decodes_to_the_same_mesh() -> None:
 
 
 def test_quantize_entropy_baseline_round_trip_and_bound() -> None:
-    m0 = assets.knot(n_along=120, n_around=10)
+    m0 = assets.knot(n_along=120, n_around=16)
     _, order, faces = connectivity.encode(m0.faces, m0.n_vertices)
     m = Mesh(m0.vertices[order], faces)
     for bits in (8, 12):
@@ -54,3 +54,9 @@ def test_quick_bench_is_fast_and_well_formed() -> None:
     for row in ours:
         errs = [layer["rms_pct"] for layer in row["progressive"]]
         assert errs[0] > errs[-1]
+
+
+def test_fixture_tube_is_smooth_so_coefficients_exist() -> None:
+    prep = container.prepare(assets.knot(n_along=120, n_around=16), container.Settings(patch_target=600))
+    assert prep.feat.sum() == 0
+    assert sum(b.size for b in prep.bases) > 0.5 * prep.mesh.n_vertices

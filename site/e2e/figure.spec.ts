@@ -1,0 +1,47 @@
+import { expect, type Page, test } from "@playwright/test";
+
+const snap = (page: Page) => page.locator("#hologram").evaluate((c: HTMLCanvasElement) => c.toDataURL());
+
+test.describe("hologram figure", () => {
+  test.use({ reducedMotion: "reduce" });
+
+  test("the layer slider morphs the shape", async ({ page }) => {
+    await page.goto("/");
+    const readout = page.locator("#readout");
+    await expect(readout).toHaveAttribute("data-layer", "6");
+    const full = await snap(page);
+    await page.locator("#layer").fill("0");
+    await expect(readout).toHaveAttribute("data-layer", "1");
+    await expect(readout).toContainText("first 8 bands");
+    expect(await snap(page)).not.toBe(full);
+  });
+
+  test("the crease toggle changes the render", async ({ page }) => {
+    await page.goto("/");
+    await page.getByLabel("bracket").check();
+    await expect(page.locator("#figure-root")).toHaveAttribute("data-model", "bracket");
+    const readout = page.locator("#readout");
+    await expect(readout).toHaveAttribute("data-layer", "6");
+    await page.locator("#layer").fill("1");
+    await expect(readout).toHaveAttribute("data-layer", "2");
+    const pinned = await snap(page);
+    await page.getByLabel("Pin sharp creases").uncheck();
+    await expect(readout).toHaveAttribute("data-mode", "plain");
+    expect(await snap(page)).not.toBe(pinned);
+  });
+
+  test("the results chart draws every method", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.locator("#chart g[data-method]")).toHaveCount(4);
+    await expect(page.locator("#results-body tr").first()).toBeVisible();
+  });
+});
+
+test("replay streams layers in at the chosen bandwidth", async ({ page }) => {
+  await page.goto("/");
+  const readout = page.locator("#readout");
+  await expect(readout).toHaveAttribute("data-layer", /[1-6]/);
+  await page.locator("#bandwidth").fill("100");
+  await page.locator("#replay").click();
+  await expect(readout).toHaveAttribute("data-layer", "6", { timeout: 10_000 });
+});

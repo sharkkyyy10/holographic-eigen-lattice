@@ -38,11 +38,3 @@ test.describe("reduced motion", () => {
     await expect(page.locator("html")).toHaveAttribute("data-motion", "off");
   });
 });
-
-test("the band slider responds to input", async ({ page }) => {
-  await page.goto("/");
-  const out = page.locator("#bands-out");
-  await expect(out).toHaveText("all bands");
-  await page.locator("#bands").fill("0");
-  await expect(out).toHaveText("first 8 bands");
-});

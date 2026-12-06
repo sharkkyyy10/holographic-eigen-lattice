@@ -96,3 +96,16 @@ def metrics_cmd(
     """Symmetric RMS and Hausdorff surface distance, as % of the reference bounding-box diagonal."""
     rep = metrics.compare(load(reference), load(other))
     typer.echo(f"rms {rep.rms_pct:.4f}% hausdorff {rep.hausdorff_pct:.4f}% (of bounding-box diagonal)")
+
+
+@app.command("export-web")
+def export_web_cmd(
+    src: Path = typer.Argument(..., exists=True, help="Input mesh."),
+    out: Path = typer.Option(..., "--out", help="Output .bin for the site viewer."),
+    step: float = typer.Option(1 / 2048, "--step", help="Quantiser step as a fraction of the diagonal."),
+) -> None:
+    """Write precomputed progressive positions (float16 per layer) for the browser viewer."""
+    from hel import webexport
+
+    info = webexport.export(load(src), out, step)
+    typer.echo(f"wrote {out}: {info}")

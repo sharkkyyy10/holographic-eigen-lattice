@@ -28,20 +28,261 @@
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="masthead">
-      <p class="kicker">Meaning Budget Lab · protocol 09</p>
+      <p class="kicker">Meaning Budget Lab · progressive geometry</p>
       <h1>Holographic Eigen-Lattice</h1>
-      <p class="claim">Send a shape's vibrations, lowest first, and it comes into focus as it streams.</p>
+      <p class="claim">
+        Send a shape's vibrations, lowest frequency first, and it comes into focus as it streams: a smooth
+        form after a few hundred bytes, every crease after the rest.
+      </p>
     </header>
     <main id="main">
       <section id="figure" aria-labelledby="figure-title">
-        <h2 id="figure-title">Bands received</h2>
-        <label for="bands">Spectral bands</label>
-        <input id="bands" type="range" min="0" max="5" value="5" step="1" />
-        <output id="bands-out" for="bands">all bands</output>
+        <h2 id="figure-title">The hologram</h2>
+        <p class="lede">
+          Replay a stream at a chosen bandwidth. Each layer adds higher spectral bands; the shape morphs as
+          they arrive. Turn crease pinning off to see the ringing that truncated spectra leave at sharp edges
+          (try the bracket at layer 1 or 2).
+        </p>
+        <div id="figure-root" class="figure-root" data-model="creature" aria-busy="true">
+          <canvas
+            id="hologram"
+            class="hologram"
+            role="img"
+            aria-label="Rotating 3D view of the decoded mesh at the current layer"
+          ></canvas>
+          <p class="webgl-note">WebGL is unavailable in this browser; the numbers below still update.</p>
+          <div class="controls">
+            <fieldset class="models">
+              <legend>Mesh</legend>
+              <label><input type="radio" name="model" value="creature" checked /> creature</label>
+              <label><input type="radio" name="model" value="bracket" /> bracket</label>
+              <label><input type="radio" name="model" value="knot" /> knot</label>
+            </fieldset>
+            <div class="control">
+              <label for="bandwidth">Simulated bandwidth</label>
+              <input id="bandwidth" type="range" min="0" max="100" value="33" step="1" />
+              <output id="bandwidth-out" for="bandwidth"></output>
+              <button id="replay" type="button">Replay stream</button>
+            </div>
+            <div class="control">
+              <label for="layer">Layers received</label>
+              <input id="layer" type="range" min="0" max="5" value="5" step="1" />
+            </div>
+            <div class="control">
+              <label class="toggle"
+                ><input id="creases" type="checkbox" checked /> Pin sharp creases (feature curves)</label
+              >
+            </div>
+          </div>
+          <p id="readout" class="readout mono" aria-live="polite" data-layer="0">Loading the stream…</p>
+        </div>
+        <p class="note">
+          The page plays precomputed positions decoded by the real Python codec for each layer prefix (float16);
+          bit counts and errors shown are the codec's own measurements, not the size of this demo file.
+        </p>
+      </section>
+
+      <section aria-labelledby="abstract-title">
+        <h2 id="abstract-title">Abstract</h2>
+        <p>
+          A mesh can be written in the eigenbasis of its own Laplacian: its natural vibration modes. Low
+          frequencies carry the overall form and high frequencies carry detail, so sending coefficients lowest
+          first gives progressive streaming, like progressive JPEG for 3D. Holographic Eigen-Lattice builds on
+          spectral mesh compression (Karni &amp; Gotsman, 2000) and adds two things: sharp creases and patch seams
+          are coded directly and held fixed while the spectrum fills in the rest, which removes the ringing that
+          truncated spectra cause at edges; and every layer is an independently decodable arithmetic-coded
+          stream. It is lossy. Quality is measured as surface distance against bits per vertex.
+        </p>
+      </section>
+
+      <section aria-labelledby="method-title">
+        <h2 id="method-title">Method</h2>
+        <figure class="diagram">
+          <svg viewBox="0 0 720 200" role="img" aria-labelledby="diagram-title">
+            <title id="diagram-title">
+              Pipeline: connectivity, patches, pinned creases and seams, Dirichlet eigenbasis, quantised layers
+            </title>
+            <g class="box">
+              <rect x="8" y="60" width="120" height="72" rx="6" />
+              <text x="68" y="92">connectivity</text>
+              <text x="68" y="112" class="sub">lossless, ~3 bpv</text>
+              <rect x="152" y="60" width="120" height="72" rx="6" />
+              <text x="212" y="92">patches</text>
+              <text x="212" y="112" class="sub">~1,500 vertices</text>
+              <rect x="296" y="60" width="128" height="72" rx="6" />
+              <text x="360" y="92">pinned set</text>
+              <text x="360" y="112" class="sub">creases + seams</text>
+              <rect x="448" y="60" width="128" height="72" rx="6" />
+              <text x="512" y="92">x = H·pins + Φc</text>
+              <text x="512" y="112" class="sub">harmonic + eigenbasis</text>
+              <rect x="600" y="60" width="112" height="72" rx="6" />
+              <text x="656" y="92">layers</text>
+              <text x="656" y="112" class="sub">8·16·32·64·128·rest</text>
+            </g>
+            <g class="arrows">
+              <path d="M128 96h24M272 96h24M424 96h24M576 96h24" />
+            </g>
+            <text x="360" y="172" class="sub">the decoder rebuilds patches and bases from the connectivity alone</text>
+          </svg>
+        </figure>
+        <ol>
+          <li>
+            <strong>Connectivity</strong> is coded losslessly by a breadth-first gate traversal with fan
+            prediction. The decoder can then rebuild everything that depends on connectivity alone.
+          </li>
+          <li>
+            <strong>Patches</strong> of about 1,500 vertices come from balanced region growing on the face graph,
+            so each eigenproblem stays small. Vertices shared by patches (seams) are coded once.
+          </li>
+          <li>
+            <strong>Creases</strong> are edges whose faces meet at more than 35°. Their vertices and the seams are
+            <em>pinned</em>: coded on a grid with neighbour prediction.
+          </li>
+          <li>
+            <strong>Spectral coding.</strong> In each patch the free vertices are the harmonic extension of the
+            pinned ones plus an expansion in the eigenvectors of the Dirichlet graph Laplacian, ordered by
+            frequency. This is the constrained least-squares solve that keeps creases exact. Coefficients are
+            quantised with coarser steps at higher frequencies.
+          </li>
+          <li>
+            <strong>Layers.</strong> Bands 0–8, 8–16, 16–32, 32–64, 64–128 and the rest go into separate
+            arithmetic-coded streams; any prefix decodes, and the error falls with every layer.
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Results</h2>
+        <p>
+          Error against budget on three procedural meshes (creature, bracket, torus knot), averaged. Budget is
+          geometry bits per vertex; connectivity costs the same for every method and is reported separately in
+          <code>results/bench_detail.json</code>.
+        </p>
+        <figure class="chart-figure">
+          <div id="chart" class="chart"></div>
+          <ul id="legend" class="legend"></ul>
+          <figcaption>
+            Source: <code>results/mbb.json</code>, generated by <code>hel bench --full</code>. Error bars are 95%
+            bootstrap intervals over 1,000 seeded resamples of the surface samples.
+          </figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Every point in the chart
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Method</th>
+                <th scope="col">Bits / vertex</th>
+                <th scope="col">RMS error (% diag.)</th>
+                <th scope="col">95% interval</th>
+              </tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="prior-title">
+        <h2 id="prior-title">Prior art and what is different</h2>
+        <p>
+          <strong>Novelty status:</strong> close prior art exists; what is new is the specific combination and
+          the product, not a new technique.
+        </p>
+        <ul>
+          <li>
+            <a href="https://doi.org/10.1145/344779.344924">Spectral compression of mesh geometry</a> (Karni
+            &amp; Gotsman, 2000): the progressive spectral codec this builds on.
+          </li>
+          <li>
+            <a href="https://doi.org/10.1145/1015706.1015806">Laplacian surface editing</a> and multiresolution
+            editing (Sorkine, Lipman and others), and
+            <a href="https://doi.org/10.1145/1179352.1141958">deformation transfer</a> (Botsch and colleagues).
+          </li>
+          <li>
+            Mesh version control and merge:
+            <a href="https://doi.org/10.1145/2185520.2185531">MeshGit</a>,
+            <a href="https://doi.org/10.1145/2338714.2338728">3D diff</a> (Doboš &amp; Steed) and LevelMerge for
+            game levels.
+          </li>
+          <li>Frequency separation in image retouching and terrain editing.</li>
+          <li>
+            <a href="https://doi.org/10.1016/j.cad.2005.10.011">ShapeDNA</a> (Reuter and colleagues):
+            Laplace–Beltrami spectra as shape fingerprints.
+          </li>
+        </ul>
+        <p>
+          What is ours: crease-and-seam pinning through a harmonic extension with a Dirichlet eigenbasis (so the
+          spectrum never has to represent an edge), independently decodable layers, and an honest comparison of
+          residual coders, including a reversible cellular automaton that loses.
+        </p>
+      </section>
+
+      <section aria-labelledby="limits-title">
+        <h2 id="limits-title">Honest limits</h2>
+        <ul>
+          <li>
+            <strong>Lossy.</strong> Dropping bands loses detail. At high budgets the plain quantise-and-predict
+            baseline is better on meshes with sharp, flat regions; see the chart.
+          </li>
+          <li>
+            <strong>Connectivity is not compressed spectrally</strong> and costs about 2.5–3.5 bits per vertex on
+            these meshes, which is more than Edgebreaker-class coders reach.
+          </li>
+          <li>
+            <strong>The browser does not run the codec.</strong> Eigensolves are too slow for the page, so it plays
+            precomputed layer positions.
+          </li>
+          <li>
+            <strong>The basis is combinatorial.</strong> The decoder only has connectivity, so the codec uses the
+            graph Laplacian; irregular meshes need more coefficients for the same error.
+          </li>
+          <li>
+            Three procedural test meshes are not a corpus. Compressing a 50 GB point cloud into equations is a
+            research goal, not a result.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacy</h2>
+        <p>
+          The page loads only its own files. There is no analytics, no cookies and no tracking; the codec runs on
+          your machine.
+        </p>
+      </section>
+
+      <section aria-labelledby="repro-title">
+        <h2 id="repro-title">Reproduce</h2>
+        <pre><code>git clone https://github.com/sharkkyyy10/holographic-eigen-lattice
+cd holographic-eigen-lattice
+bash scripts/setup.sh
+.venv/bin/hel assets --out data/
+.venv/bin/hel encode data/creature.ply --bits-per-vertex 4 --features on --out creature.hel
+.venv/bin/hel decode creature.hel --layers all --out creature_rec.ply
+.venv/bin/hel metrics data/creature.ply creature_rec.ply
+.venv/bin/hel bench --full --out results/mbb.json</code></pre>
+      </section>
+
+      <section aria-labelledby="cite-title">
+        <h2 id="cite-title">Cite</h2>
+        <p>
+          See <a href="https://github.com/sharkkyyy10/holographic-eigen-lattice/blob/main/CITATION.cff">CITATION.cff</a>.
+        </p>
       </section>
     </main>
     <footer class="footer">
-      <p>Part of the Meaning Budget programme.</p>
+      <p>
+        Part of the Meaning Budget programme. Sibling protocols:
+        <a href="https://github.com/sharkkyyy10/graphdiet">GraphDiet</a>,
+        <a href="https://github.com/sharkkyyy10/neuro-symbolic-origami">Neuro-Symbolic Origami</a> and the rest at
+        <a href="https://github.com/sharkkyyy10">github.com/sharkkyyy10</a>.
+      </p>
+      <p>
+        Source: <a href="https://github.com/sharkkyyy10/holographic-eigen-lattice">holographic-eigen-lattice</a> ·
+        MIT licence
+      </p>
     </footer>
     <script type="module" src="/src/main.ts"></script>
   </body>
