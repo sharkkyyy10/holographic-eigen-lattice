@@ -63,3 +63,12 @@ Everything below differs from `docs/BUILD_PLAN.md`, with the reason.
 - **Frequency mapping.** Partials sit at frequencies proportional to the square root of each
   eigenvalue (a drum's law), anchored so a round sphere's first mode is 110 Hz, rather than a purely
   logarithmic spacing; the spacing then follows the spectrum itself.
+
+## Toolkit fixes (proven by failing deploys)
+
+- **`scripts/deploy.sh` accepts HTTP 202 for asset buckets.** Cloudflare answers intermediate bucket
+  uploads with `202 Accepted`; the verbatim script only allowed `200|201` and aborted the first
+  deploy.
+- **`scripts/deploy.sh` SPA smoke check writes to a file before grepping.** With `set -o pipefail`,
+  `curl … | grep -q` fails when `grep -q` exits early and curl gets a write error (curl exit 23),
+  which aborted the second deploy although the route worked.
