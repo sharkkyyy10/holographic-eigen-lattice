@@ -29,7 +29,7 @@ def test_connectivity_lossless_on_assets(name: str) -> None:
     m = assets.build(name)
     _round_trip(m.faces, m.n_vertices)
     payload, _, _ = connectivity.encode(m.faces, m.n_vertices)
-    assert len(payload) * 8 / m.n_vertices < 4.0
+    assert len(payload) * 8 / m.n_vertices < 3.2
 
 
 def test_connectivity_lossless_on_awkward_inputs() -> None:
@@ -118,3 +118,9 @@ def test_decoder_side_rebuild_is_bit_identical(creature_setup) -> None:  # type:
     for a, b in zip(bases, again, strict=True):
         np.testing.assert_array_equal(a.phi, b.phi)
         np.testing.assert_array_equal(a.harmonic, b.harmonic)
+
+
+def test_regular_meshes_cost_under_one_bit_per_vertex() -> None:
+    for m in (assets.knot(), assets.bracket()):
+        payload, _, _ = connectivity.encode(m.faces, m.n_vertices)
+        assert len(payload) * 8 / m.n_vertices < 1.0

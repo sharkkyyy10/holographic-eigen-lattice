@@ -1,12 +1,14 @@
-"""Lossless connectivity coder: a breadth-first gate traversal with fan prediction.
+"""Lossless connectivity coder: a depth-first gate traversal with fan prediction.
 
-Faces are visited breadth-first across shared edges. For every *gate* (a directed edge of a decoded
-face whose twin has not been decoded yet) the coder says whether a face lies across it and, if so,
-names its third vertex as one of:
+Faces are visited depth-first across shared edges: the most recent gate first, which keeps the
+boundary of the decoded region short, as Edgebreaker's spiral does. For every *gate* (a directed
+edge of a decoded face whose twin has not been decoded yet) the coder says whether a face lies
+across it and, if so, names its third vertex as one of:
 
 * ``new``: the next unused vertex index (vertices are numbered in order of first appearance),
-* a position in the candidate list (already-decoded neighbours of the gate's endpoints, those
-  adjacent to both first), or
+* a position in the candidate list (already-decoded neighbours of the gate's endpoints, ranked
+  first by how many open boundary edges with the right orientation would close, then by whether
+  they neighbour both endpoints), or
 * an escape followed by the absolute index.
 
 When the queue empties and faces remain (another component, or faces that are only reachable across
@@ -25,7 +27,7 @@ import numpy as np
 from hel.coder import Decoder, Encoder, Model, UIntModel
 
 MAX_CAND = 12
-CTX_NEW = 16
+CTX_NEW = 64
 
 
 class _State:
@@ -58,14 +60,24 @@ class _State:
             self.gates.append((u, v))
 
     def new_ctx(self, a: int, b: int) -> int:
-        return min(len(self.nbrs[a]) + len(self.nbrs[b]), CTX_NEW - 1)
+        """Context for the 'new vertex' decision: the decoded degrees of both gate endpoints."""
+        return min(len(self.nbrs[a]), 7) * 8 + min(len(self.nbrs[b]), 7)
 
     def candidates(self, a: int, b: int) -> list[int]:
-        na = set(self.nbrs[a])
-        nb = set(self.nbrs[b])
-        both = sorted((na & nb) - {a, b}, reverse=True)
-        either = sorted((na ^ nb) - {a, b}, reverse=True)
-        return (both + either)[:MAX_CAND]
+        """Possible third vertices for the face across gate ``(a, b)``, most likely first.
+
+        That face is ``(b, a, c)``; it closes an open boundary edge when ``c -> a`` or ``b -> c`` is
+        already decoded but its twin is not.
+        """
+        h = self.half
+        na = self.nbrs[a]
+        nb = self.nbrs[b]
+
+        def score(c: int) -> tuple[int, int]:
+            open_edges = int((c, a) in h and (a, c) not in h) + int((b, c) in h and (c, b) not in h)
+            return (-(open_edges + int(c in na and c in nb)), -c)
+
+        return sorted((set(na) | set(nb)) - {a, b}, key=score)[:MAX_CAND]
 
 
 def _abs_bits(count: int) -> int:
@@ -118,7 +130,7 @@ def encode(faces: np.ndarray, n_vertices: int) -> tuple[bytes, np.ndarray, np.nd
                 tri.append(int(new_of[orig]))
         st.add_face(tri[0], tri[1], tri[2])
         while st.gates and len(st.faces) < m:
-            a, b = st.gates.popleft()
+            a, b = st.gates.pop()
             if (b, a) in st.half:
                 continue
             oa, ob = order[a], order[b]
@@ -173,7 +185,7 @@ def decode(payload: bytes, n_vertices: int, n_faces: int) -> np.ndarray:
                 tri.append(checked(dec.direct(_abs_bits(st.count))))
         st.add_face(tri[0], tri[1], tri[2])
         while st.gates and len(st.faces) < n_faces:
-            a, b = st.gates.popleft()
+            a, b = st.gates.pop()
             if (b, a) in st.half:
                 continue
             if not dec.bit(st.m_face, 0):
