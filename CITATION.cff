@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Holographic Eigen-Lattice: progressive spectral 3D compression"
+type: software
+authors:
+  - alias: sharkkyyy10
+repository-code: "https://github.com/sharkkyyy10/holographic-eigen-lattice"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-06"
+keywords:
+  - mesh compression
+  - spectral geometry
+  - Laplace-Beltrami
+  - progressive streaming
+  - three-way merge
+references:
+  - type: conference-paper
+    title: "Spectral compression of mesh geometry"
+    authors:
+      - family-names: Karni
+        given-names: Zachi
+      - family-names: Gotsman
+        given-names: Craig
+    year: 2000
+    conference:
+      name: "SIGGRAPH 2000"

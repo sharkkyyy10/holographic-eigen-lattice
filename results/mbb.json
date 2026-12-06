@@ -1,0 +1,54 @@
+{
+  "mbb_version": 1,
+  "protocol": "holographic-eigen-lattice",
+  "protocol_version": "0.1.0",
+  "task": "bootstrap_unit_sphere",
+  "quality_metric": "one_minus_rms_over_bbox_diagonal",
+  "budget_unit": "bits",
+  "runs": [
+    {
+      "method": "bootstrap:quantize_raw",
+      "points": [
+        {
+          "budget": 12.0,
+          "quality": 0.9806555588991809,
+          "ci_low": 0.9805194087283851,
+          "ci_high": 0.9807904774449423,
+          "n": 5000
+        },
+        {
+          "budget": 18.0,
+          "quality": 0.9954059165675972,
+          "ci_low": 0.9953760143907789,
+          "ci_high": 0.9954387748043877,
+          "n": 5000
+        },
+        {
+          "budget": 24.0,
+          "quality": 0.9988729189030712,
+          "ci_low": 0.9988648478317983,
+          "ci_high": 0.9988811493980442,
+          "n": 5000
+        }
+      ]
+    },
+    {
+      "method": "baseline:fitted_sphere",
+      "points": [
+        {
+          "budget": 0.0256,
+          "quality": 0.9978800149615487,
+          "ci_low": 0.997852625355179,
+          "ci_high": 0.9979066714939305,
+          "n": 5000
+        }
+      ]
+    }
+  ],
+  "environment": {
+    "python": "3.14.8",
+    "platform": "linux-x86_64",
+    "seed": 1234
+  },
+  "generated_by": "hel bench --full --out results/mbb.json"
+}
