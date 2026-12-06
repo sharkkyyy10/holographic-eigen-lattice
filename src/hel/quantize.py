@@ -35,7 +35,7 @@ class Grid:
 
 def snap(positions: np.ndarray, grid: Grid, step: float) -> np.ndarray:
     """Integer grid coordinates for ``positions`` at spacing ``step * unit``."""
-    return np.rint((positions - grid.origin) / (step * grid.unit)).astype(np.int64)
+    return np.asarray(np.rint((positions - grid.origin) / (step * grid.unit)), dtype=np.int64)
 
 
 def unsnap(q: np.ndarray, grid: Grid, step: float) -> np.ndarray:
@@ -90,7 +90,7 @@ def band_steps(k: int, step: float, unit: float, slope: float) -> np.ndarray:
 
 
 def quantize_coeffs(c: np.ndarray, steps: np.ndarray) -> np.ndarray:
-    return np.rint(c / steps[: c.shape[0], None]).astype(np.int64)
+    return np.asarray(np.rint(c / steps[: c.shape[0], None]), dtype=np.int64)
 
 
 def dequantize_coeffs(q: np.ndarray, steps: np.ndarray) -> np.ndarray:
