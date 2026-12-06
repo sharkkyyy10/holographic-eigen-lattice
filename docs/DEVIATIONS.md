@@ -47,3 +47,19 @@ Everything below differs from `docs/BUILD_PLAN.md`, with the reason.
   7 to 14 bits with parallelogram prediction (as Draco does), which makes it a stronger baseline.
 - **The bracket asset is rotated** by a fixed generic rotation: marching-cubes vertices lie on an
   axis-aligned lattice, and a quantiser grid that lines up with it gets an unrealistic advantage.
+
+## Band merge and moonshot
+
+- **Merge needs shared connectivity.** `hel merge` requires base, ours and theirs to have the same
+  faces (the matched case); unmatched meshes are refused with an error.
+- **Merge thresholds and patch size.** Patches of about 600 vertices (smaller than the codec's 1,500,
+  so the band map is finer); change threshold 0.2% of the diagonal (RMS per patch); low band = the
+  first 48 cotangent eigenvectors.
+- **Moonshot flag defaults to on.** Its acceptance checks pass on this machine, so `MOONSHOT` defaults
+  to `1` for the site build and the CLI; `MOONSHOT=0` hides it. Its tests always run.
+- **Synthesis.** The chord is computed with plain arithmetic (so the PCM hash is reproducible and
+  testable in Node) and then played through an `OfflineAudioContext`; the WAV download is a `blob:`
+  link, which the page's CSP does not need to allow because it is a navigation, not a fetch.
+- **Frequency mapping.** Partials sit at frequencies proportional to the square root of each
+  eigenvalue (a drum's law), anchored so a round sphere's first mode is 110 Hz, rather than a purely
+  logarithmic spacing; the spacing then follows the spectrum itself.

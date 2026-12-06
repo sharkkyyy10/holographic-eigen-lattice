@@ -231,6 +231,25 @@
         </p>
       </section>
 
+      <section id="hear" aria-labelledby="hear-title">
+        <h2 id="hear-title">Hear the shape</h2>
+        <p>
+          A shape's first 64 Laplace–Beltrami eigenvalues do not change when it moves and barely change when it is
+          remeshed, so they work as a fingerprint (ShapeDNA, Reuter and colleagues). Here each fingerprint is
+          played as a chord: partial <em>i</em> at a frequency proportional to √λ<sub>i</sub>, as on a drum, quieter
+          for each higher octave band. Click a sound to rank the library by spectral distance:
+          <code>hel similar</code> does the same on the command line.
+        </p>
+        <div id="sound-tiles" class="sound-tiles"></div>
+        <p id="sound-status" class="mono note" aria-live="polite">Pick a sound.</p>
+        <ol id="sound-results" class="sound-results"></ol>
+        <p><a id="sound-download" href="#hear" hidden>Download this chord as WAV</a></p>
+        <p class="note">
+          Builds on ShapeDNA and on data sonification. Distances come from
+          <code>site/public/data/fingerprints.json</code>, written by <code>hel export-fingerprints</code>.
+        </p>
+      </section>
+
       <section aria-labelledby="prior-title">
         <h2 id="prior-title">Prior art and what is different</h2>
         <p>

@@ -63,3 +63,12 @@ test.describe("band merge demo", () => {
     await expect(readout).toContainText("band conflicts");
   });
 });
+
+test("search by ear ranks the remeshed twin first", async ({ page }) => {
+  await page.goto("/");
+  await page.locator('#sound-tiles button[data-name="knot"]').click();
+  const results = page.locator("#sound-results");
+  await expect(results).toHaveAttribute("data-query", "knot");
+  await expect(results.locator("li").nth(1)).toHaveAttribute("data-name", "knot_remeshed");
+  await expect(page.locator("#sound-download")).toBeVisible();
+});

@@ -149,3 +149,8 @@ async function setupFigure(): Promise<void> {
 void loadResults();
 void setupFigure();
 void setupMerge(motionAllowed());
+if (__MOONSHOT__) {
+  void import("./sound/view").then((m) => m.setupSound());
+} else {
+  document.querySelector("#hear")?.remove();
+}

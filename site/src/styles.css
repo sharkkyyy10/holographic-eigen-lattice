@@ -413,3 +413,18 @@ pre {
     grid-template-columns: 1fr;
   }
 }
+
+.sound-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--u);
+}
+
+.sound-tiles button[aria-pressed="true"] {
+  background: var(--graphite);
+}
+
+.sound-results {
+  font-family: var(--mono);
+  font-size: var(--s-1);
+}

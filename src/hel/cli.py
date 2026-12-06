@@ -6,7 +6,7 @@ from pathlib import Path
 
 import typer
 
-from hel import __version__, assets, bench, container, metrics
+from hel import __version__, assets, bench, config, container, metrics
 from hel.mesh import load, save
 
 app = typer.Typer(add_completion=False, no_args_is_help=True, help="Holographic Eigen-Lattice")
@@ -148,3 +148,31 @@ def export_merge_demo_cmd(
     from hel import mergedemo
 
     typer.echo(f"wrote {out}: {mergedemo.export(out)}")
+
+
+@app.command("similar", hidden=not config.MOONSHOT)
+def similar_cmd(
+    asset: str = typer.Argument(..., help="A mesh file, or a built-in library name such as 'bracket'."),
+    library: Path | None = typer.Option(None, "--library", help="Folder of meshes (default: built-in)."),
+) -> None:
+    """Rank a library of shapes by spectral (ShapeDNA-style) distance to ASSET."""
+    from hel import fingerprint as fp
+
+    if library is None:
+        lib = [fp.fingerprint(m, name) for name, _, m in fp.library()]
+    else:
+        lib = [fp.fingerprint(load(p), p.stem) for p in sorted(library.glob("*.ply"))]
+    by_name = {f.name: f for f in lib}
+    query = by_name[asset] if asset in by_name else fp.fingerprint(load(Path(asset)), Path(asset).stem)
+    for i, (name, dist) in enumerate(fp.rank(query, lib), start=1):
+        typer.echo(f"{i:>2}. {name:<24} {dist:.4f}")
+
+
+@app.command("export-fingerprints", hidden=not config.MOONSHOT)
+def export_fingerprints_cmd(
+    out: Path = typer.Option(Path("site/public/data/fingerprints.json"), "--out"),
+) -> None:
+    """Write the built-in library's spectral fingerprints and distances for the site."""
+    from hel import fingerprint as fp
+
+    typer.echo(f"wrote {out}: {fp.export(out)}")
