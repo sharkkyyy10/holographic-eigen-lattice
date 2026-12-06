@@ -75,7 +75,10 @@ def lowest_eigenpairs(
         scale = np.ones(n) if mass is None else 1.0 / np.sqrt(mass.diagonal())
         a = lap.toarray() * scale[:, None] * scale[None, :]
         with threadpool_limits(1):
-            w, psi = eigh(a, subset_by_index=[0, k - 1], driver="evr")
+            if k == n:  # full spectrum: divide and conquer is faster and releases the GIL
+                w, psi = np.linalg.eigh(a)
+            else:
+                w, psi = eigh(a, subset_by_index=[0, k - 1], driver="evr")
         return np.asarray(w), np.asarray(psi * scale[:, None])
     if shift is None:
         ratio = float(lap.diagonal().mean()) / (float(mass.diagonal().mean()) if mass is not None else 1.0)

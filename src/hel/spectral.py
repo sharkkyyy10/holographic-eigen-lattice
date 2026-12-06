@@ -18,6 +18,8 @@ connectivity and the pinned set: the decoder rebuilds identical bases.
 
 from __future__ import annotations
 
+import os
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
 import numpy as np
@@ -29,6 +31,7 @@ from hel.laplacian import combinatorial, lowest_eigenpairs
 from hel.patches import patch_vertices
 
 GOLDEN = 0.6180339887498949
+MAX_WORKERS = 8
 
 
 def _reference(n: int, j: int) -> np.ndarray:
@@ -140,8 +143,19 @@ def patch_basis(faces: np.ndarray, labels: np.ndarray, patch: int, pinned_mask: 
 
 
 def build_bases(faces: np.ndarray, labels: np.ndarray, pinned_mask: np.ndarray) -> list[PatchBasis]:
+    """One basis per patch, solved concurrently (patches are independent).
+
+    The BLAS thread limit is process-wide, so it is set to one once, around the whole pool; the
+    full-spectrum eigensolver releases the GIL, so patches overlap. Each patch runs exactly the same
+    arithmetic as a serial run, and results come back in patch order.
+    """
     n_patches = int(labels.max()) + 1 if len(labels) else 0
-    return [patch_basis(faces, labels, p, pinned_mask) for p in range(n_patches)]
+    workers = max(1, min(n_patches, os.cpu_count() or 1, MAX_WORKERS))
+    with threadpool_limits(1):
+        if workers == 1:
+            return [patch_basis(faces, labels, p, pinned_mask) for p in range(n_patches)]
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            return list(pool.map(lambda p: patch_basis(faces, labels, p, pinned_mask), range(n_patches)))
 
 
 def project(bases: list[PatchBasis], positions: np.ndarray, pinned_positions: np.ndarray) -> list[np.ndarray]:
