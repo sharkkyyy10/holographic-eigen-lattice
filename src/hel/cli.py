@@ -6,7 +6,8 @@ from pathlib import Path
 
 import typer
 
-from hel import __version__, assets, bench
+from hel import __version__, assets, bench, container, metrics
+from hel.mesh import load, save
 
 app = typer.Typer(add_completion=False, no_args_is_help=True, help="Holographic Eigen-Lattice")
 
@@ -36,3 +37,56 @@ def assets_cmd(out: Path = typer.Option(Path("data"), "--out", help="Output fold
     """Write the procedural test meshes: creature.ply, bracket.ply, knot.ply."""
     for path in assets.write_all(out):
         typer.echo(f"wrote {path}")
+
+
+def _onoff(value: str) -> bool:
+    if value not in ("on", "off"):
+        raise typer.BadParameter("use 'on' or 'off'")
+    return value == "on"
+
+
+@app.command("encode")
+def encode_cmd(
+    src: Path = typer.Argument(..., exists=True, help="Input mesh (PLY, OBJ, ...)."),
+    out: Path = typer.Option(..., "--out", help="Output .hel file."),
+    bits_per_vertex: float | None = typer.Option(None, "--bits-per-vertex", help="Geometry budget."),
+    step: float = typer.Option(1 / 1024, "--step", help="Quantiser step as a fraction of the diagonal."),
+    features: str = typer.Option("on", "--features", help="Pin sharp creases: on or off."),
+) -> None:
+    """Encode a mesh into a progressive .hel stream."""
+    settings = container.Settings(step=step, features=_onoff(features))
+    prep = container.prepare(load(src), settings)
+    enc = (
+        container.encode_prepared(prep)
+        if bits_per_vertex is None
+        else container.encode_at_rate(prep, bits_per_vertex)
+    )
+    out.write_bytes(enc.data)
+    n = prep.mesh.n_vertices
+    typer.echo(
+        f"{n} vertices: geometry {enc.geometry_bits() / n:.2f} bits/vertex, "
+        f"connectivity {enc.block_bits['connectivity'] / n:.2f} bits/vertex, {len(enc.data)} bytes -> {out}"
+    )
+
+
+@app.command("decode")
+def decode_cmd(
+    src: Path = typer.Argument(..., exists=True, help="Input .hel file."),
+    out: Path = typer.Option(..., "--out", help="Output mesh."),
+    layers: str = typer.Option("all", "--layers", help="'all' or how many layers to decode."),
+) -> None:
+    """Decode a .hel stream, optionally only its first layers."""
+    count = None if layers == "all" else int(layers)
+    dec = container.decode(src.read_bytes(), count)
+    save(dec.mesh, out)
+    typer.echo(f"decoded {dec.layers_used}/{dec.layers_total} layers -> {out}")
+
+
+@app.command("metrics")
+def metrics_cmd(
+    reference: Path = typer.Argument(..., exists=True),
+    other: Path = typer.Argument(..., exists=True),
+) -> None:
+    """Symmetric RMS and Hausdorff surface distance, as % of the reference bounding-box diagonal."""
+    rep = metrics.compare(load(reference), load(other))
+    typer.echo(f"rms {rep.rms_pct:.4f}% hausdorff {rep.hausdorff_pct:.4f}% (of bounding-box diagonal)")
