@@ -39,3 +39,9 @@ def test_committed_results_match_site_copy() -> None:
     b = json.loads((root / "site" / "public" / "data" / "mbb.json").read_text())
     assert a == b
     assert np.isfinite([p["quality"] for r in a["runs"] for p in r["points"]]).all()
+
+
+def test_cli_assets_writes_three_meshes(tmp_path: Path) -> None:
+    result = CliRunner().invoke(app, ["assets", "--out", str(tmp_path)])
+    assert result.exit_code == 0, result.stdout
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["bracket.ply", "creature.ply", "knot.ply"]

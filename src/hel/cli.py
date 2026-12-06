@@ -6,7 +6,7 @@ from pathlib import Path
 
 import typer
 
-from hel import __version__, bench
+from hel import __version__, assets, bench
 
 app = typer.Typer(add_completion=False, no_args_is_help=True, help="Holographic Eigen-Lattice")
 
@@ -29,3 +29,10 @@ def bench_cmd(
         raise typer.BadParameter("pass exactly one of --quick or --full")
     bench.write(bench.run(quick=quick, seed=seed), out)
     typer.echo(f"wrote {out}")
+
+
+@app.command("assets")
+def assets_cmd(out: Path = typer.Option(Path("data"), "--out", help="Output folder.")) -> None:
+    """Write the procedural test meshes: creature.ply, bracket.ply, knot.ply."""
+    for path in assets.write_all(out):
+        typer.echo(f"wrote {path}")
