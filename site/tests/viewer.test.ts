@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { errorPct, fmt, logTicks } from "../src/chart";
+import { patchColor } from "../src/merge/demo";
 import { arrivalTimes, ease, formatBandwidth, layersAt, sliderToBandwidth } from "../src/viewer/schedule";
 import { halfToFloat, parseStream } from "../src/viewer/stream";
 
@@ -97,5 +98,13 @@ describe("chart helpers", () => {
     expect(logTicks(0.9, 11)).toEqual([1, 2, 5, 10]);
     expect(fmt(0.012345)).toBe("0.012");
     expect(fmt(12.345)).toBe("12.3");
+  });
+});
+
+describe("merge demo colours", () => {
+  it("marks conflicts red and mixes band sources", () => {
+    expect(patchColor("conflict", "theirs")).toEqual([0.9, 0.2, 0.2]);
+    const c = patchColor("ours", "theirs");
+    expect(c[0]).toBeCloseTo((0.36 + 0.95) / 2, 6);
   });
 });

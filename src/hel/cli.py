@@ -109,3 +109,42 @@ def export_web_cmd(
 
     info = webexport.export(load(src), out, step)
     typer.echo(f"wrote {out}: {info}")
+
+
+@app.command("merge")
+def merge_cmd(
+    base: Path = typer.Argument(..., exists=True, help="Common ancestor (git %O)."),
+    ours: Path = typer.Argument(..., exists=True, help="Our version (git %A)."),
+    theirs: Path = typer.Argument(..., exists=True, help="Their version (git %B)."),
+    out: Path = typer.Option(..., "--out", help="Merged mesh (for a git driver, %A)."),
+    report: Path | None = typer.Option(None, "--report", help="Write the per-patch band map as JSON."),
+    threshold: float = typer.Option(0.002, "--threshold", help="Change threshold, fraction of diagonal."),
+) -> None:
+    """Three-way merge by frequency band. Exits 1 if both sides changed the same band of a patch."""
+    import json
+
+    from hel import merge
+
+    res = merge.merge(load(base), load(ours), load(theirs), threshold=threshold)
+    save(res.mesh, out)
+    if report is not None:
+        report.write_text(json.dumps(res.report(), indent=2) + "\n")
+    patches = int(res.labels.max()) + 1
+    typer.echo(f"merged {patches} patches into {out}; {len(res.conflicts)} band conflicts")
+    for c in res.conflicts:
+        typer.echo(
+            f"  conflict: patch {c.patch} {c.band} band "
+            f"(ours {c.ours_change:.4f}, theirs {c.theirs_change:.4f})"
+        )
+    if res.conflicts:
+        raise typer.Exit(1)
+
+
+@app.command("export-merge-demo")
+def export_merge_demo_cmd(
+    out: Path = typer.Option(Path("site/public/data/merge-demo.bin"), "--out", help="Output .bin."),
+) -> None:
+    """Write the band-merge scenarios (pose + sculpt, pose + counter-pose) for the site demo."""
+    from hel import mergedemo
+
+    typer.echo(f"wrote {out}: {mergedemo.export(out)}")

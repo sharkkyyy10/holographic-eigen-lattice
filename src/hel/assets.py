@@ -195,3 +195,44 @@ def write_all(out: Path) -> list[Path]:
         save(build(name), path)
         paths.append(path)
     return paths
+
+
+def tube(n_along: int = 96, n_around: int = 24, length: float = 2.0, radius: float = 0.18) -> Mesh:
+    """An open straight tube along x (the merge fixture): its rims are boundary creases."""
+    x = np.linspace(-length / 2, length / 2, n_along)
+    a = np.linspace(0.0, 2 * np.pi, n_around, endpoint=False)
+    xx, aa = np.meshgrid(x, a, indexing="ij")
+    verts = np.stack([xx, radius * np.cos(aa), radius * np.sin(aa)], axis=-1).reshape(-1, 3)
+    ii = np.arange(n_along - 1)[:, None]
+    jj = np.arange(n_around)[None, :]
+    a00 = ii * n_around + jj
+    a10 = (ii + 1) * n_around + jj
+    a01 = ii * n_around + (jj + 1) % n_around
+    a11 = (ii + 1) * n_around + (jj + 1) % n_around
+    faces = np.concatenate(
+        [np.stack([a00, a01, a11], -1).reshape(-1, 3), np.stack([a00, a11, a10], -1).reshape(-1, 3)]
+    )
+    return Mesh(verts, faces)
+
+
+def bend(vertices: np.ndarray, radius: float) -> np.ndarray:
+    """Bend around the z axis so the x axis follows a circle of ``radius`` (a pose edit)."""
+    x, y, z = vertices[:, 0], vertices[:, 1], vertices[:, 2]
+    phi = x / radius
+    r = radius - y
+    return np.stack([r * np.sin(phi), radius - r * np.cos(phi), z], axis=1)
+
+
+def emboss(vertices: np.ndarray, height: float, along: int = 5, around: int = 4) -> np.ndarray:
+    """Signed relief on a straight tube along x: a zero-mean bump pattern (a detail edit)."""
+    x = vertices[:, 0]
+    yz = vertices[:, 1:]
+    r = np.linalg.norm(yz, axis=1)
+    theta = np.arctan2(yz[:, 1], yz[:, 0])
+    span = x.max() - x.min()
+    u = (x - x.min()) / span
+    window = np.sin(np.pi * u) ** 2
+    disp = height * window * np.sin(2 * np.pi * along * u) * np.sin(around * theta)
+    out = vertices.copy()
+    out[:, 1:] = yz * ((r + disp) / np.maximum(r, 1e-12))[:, None]
+    return out

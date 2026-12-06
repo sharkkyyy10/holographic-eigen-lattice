@@ -45,3 +45,21 @@ test("replay streams layers in at the chosen bandwidth", async ({ page }) => {
   await page.locator("#replay").click();
   await expect(readout).toHaveAttribute("data-layer", "6", { timeout: 10_000 });
 });
+
+test.describe("band merge demo", () => {
+  test.use({ reducedMotion: "reduce" });
+
+  test("shows a clean merge, a conflict scenario and the band map", async ({ page }) => {
+    await page.goto("/");
+    const readout = page.locator("#merge-readout");
+    await expect(readout).toHaveAttribute("data-conflicts", "0");
+    const merged = page.locator("#pane-merged");
+    const plain = await merged.evaluate((c: HTMLCanvasElement) => c.toDataURL());
+    await page.getByLabel("Show band map").check();
+    await expect(page.locator("#merge-root")).toHaveAttribute("data-map", "on");
+    expect(await merged.evaluate((c: HTMLCanvasElement) => c.toDataURL())).not.toBe(plain);
+    await page.getByLabel("pose + counter-pose").check();
+    await expect(readout).not.toHaveAttribute("data-conflicts", "0");
+    await expect(readout).toContainText("band conflicts");
+  });
+});

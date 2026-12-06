@@ -364,3 +364,52 @@ pre {
   padding: calc(var(--u) * 2);
   overflow-x: auto;
 }
+
+.merge-root {
+  background: var(--graphite);
+  color: var(--paper);
+  border-radius: var(--u);
+  padding: calc(var(--u) * 2);
+}
+
+.merge-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--u) * 2) calc(var(--u) * 4);
+  align-items: center;
+  font-family: var(--mono);
+  font-size: var(--s-1);
+}
+
+.panes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--u) * 2);
+}
+
+.panes figure {
+  margin: calc(var(--u) * 2) 0 0;
+}
+
+.panes figcaption {
+  color: #c8ccd2;
+  font-family: var(--mono);
+  text-align: center;
+}
+
+.pane {
+  width: 100%;
+  height: 240px;
+  display: block;
+  border-radius: 4px;
+}
+
+.merge-root[data-webgl="off"] .pane {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .panes {
+    grid-template-columns: 1fr;
+  }
+}

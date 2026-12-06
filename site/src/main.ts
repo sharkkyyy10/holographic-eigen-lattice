@@ -6,6 +6,7 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "./styles.css";
 import { layerLabel } from "./bands";
 import { type Mbb, renderChart, renderLegend, renderTable } from "./chart";
+import { setupMerge } from "./merge/view";
 import { initMotion, motionAllowed } from "./motion";
 import { arrivalTimes, formatBandwidth, layersAt, sliderToBandwidth } from "./viewer/schedule";
 import { parseStream, type Stream } from "./viewer/stream";
@@ -147,3 +148,4 @@ async function setupFigure(): Promise<void> {
 
 void loadResults();
 void setupFigure();
+void setupMerge(motionAllowed());

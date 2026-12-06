@@ -184,6 +184,53 @@
         </div>
       </section>
 
+      <section id="merge" aria-labelledby="merge-title">
+        <h2 id="merge-title">Band merge: two artists, one mesh</h2>
+        <p>
+          One artist poses the mesh (a low-frequency edit), another sculpts detail (a high-frequency edit).
+          Vertex-matching merges see both edits on the same vertices and stop with a conflict.
+          <code>hel merge base.ply ours.ply theirs.ply</code> splits each edit into spectral bands per patch,
+          takes each band from the side that changed it, and reports a conflict only when both sides changed
+          the same band.
+        </p>
+        <div class="merge-root" id="merge-root" data-scenario="0">
+          <div class="merge-controls">
+            <fieldset class="models">
+              <legend>Scenario</legend>
+              <label><input type="radio" name="scenario" value="0" checked /> pose + sculpt</label>
+              <label><input type="radio" name="scenario" value="1" /> pose + counter-pose</label>
+            </fieldset>
+            <label class="toggle"><input id="bandmap" type="checkbox" /> Show band map</label>
+          </div>
+          <div class="panes">
+            <figure>
+              <canvas id="pane-ours" class="pane" role="img" aria-label="Ours: the posed mesh"></canvas>
+              <figcaption>ours: pose</figcaption>
+            </figure>
+            <figure>
+              <canvas id="pane-theirs" class="pane" role="img" aria-label="Theirs: the second edit"></canvas>
+              <figcaption id="theirs-caption">theirs: sculpt</figcaption>
+            </figure>
+            <figure>
+              <canvas id="pane-merged" class="pane" role="img" aria-label="The merged mesh"></canvas>
+              <figcaption>merged</figcaption>
+            </figure>
+          </div>
+          <ul class="legend band-legend">
+            <li><span class="swatch" style="background-color: #5c5cd6"></span>band from ours</li>
+            <li><span class="swatch" style="background-color: #f2a833"></span>band from theirs</li>
+            <li><span class="swatch" style="background-color: #737880"></span>unchanged</li>
+            <li><span class="swatch" style="background-color: #e63333"></span>conflict</li>
+          </ul>
+          <p id="merge-readout" class="readout mono" aria-live="polite">Loading the merge demo…</p>
+        </div>
+        <p class="note">
+          Patch colour is the mean of the low-band and high-band source colours. The merge is precomputed by
+          <code>hel export-merge-demo</code>; as a git merge driver, <code>hel merge %O %A %B --out %A</code> exits
+          with status 1 when there is a band conflict.
+        </p>
+      </section>
+
       <section aria-labelledby="prior-title">
         <h2 id="prior-title">Prior art and what is different</h2>
         <p>

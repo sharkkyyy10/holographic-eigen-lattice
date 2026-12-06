@@ -12,10 +12,13 @@ import {
 } from "three";
 
 const vertexShader = /* glsl */ `
+  attribute vec3 aColor;
   varying vec3 vNormal;
   varying vec3 vView;
   varying float vHeight;
+  varying vec3 vColor;
   void main() {
+    vColor = aColor;
     vec4 world = modelMatrix * vec4(position, 1.0);
     vec4 view = viewMatrix * world;
     vNormal = normalize(normalMatrix * normal);
@@ -29,6 +32,8 @@ const fragmentShader = /* glsl */ `
   uniform float uTime;
   uniform float uScan;
   uniform vec3 uAccent;
+  uniform float uUseColor;
+  varying vec3 vColor;
   varying vec3 vNormal;
   varying vec3 vView;
   varying float vHeight;
@@ -44,6 +49,7 @@ const fragmentShader = /* glsl */ `
     vec3 base = mix(uAccent, irid, 0.55) * (0.35 + 0.65 * facing);
     float lines = 0.82 + 0.18 * smoothstep(0.2, 0.8, sin(vHeight * 160.0 - uTime * 3.0 * uScan));
     vec3 color = base * lines + fresnel * vec3(0.55, 0.6, 1.0);
+    color = mix(color, vColor * (0.35 + 0.65 * facing) + 0.25 * fresnel, uUseColor);
     gl_FragColor = vec4(color, 1.0);
   }
 `;
@@ -83,6 +89,7 @@ export class Hologram {
         uTime: { value: 0 },
         uScan: { value: opts.animate ? 1 : 0 },
         uAccent: { value: new Color("#5B5BD6") },
+        uUseColor: { value: 0 },
       },
     });
     this.camera.position.set(0, 0.35, 3.1);
@@ -102,6 +109,7 @@ export class Hologram {
     const geom = new BufferGeometry();
     geom.setAttribute("position", new BufferAttribute(positions.slice(), 3));
     geom.setIndex(new BufferAttribute(faces, 1));
+    geom.setAttribute("aColor", new BufferAttribute(new Float32Array(positions.length), 3));
     geom.computeVertexNormals();
     this.mesh = new Mesh(geom, this.material);
     this.scene.add(this.mesh);
@@ -114,6 +122,16 @@ export class Hologram {
     this.from = null;
     this.to = null;
     this.resize();
+    this.render(performance.now());
+  }
+
+  /** Per-vertex RGB colours (0..1), or null for the hologram shader. */
+  setColors(colors: Float32Array | null): void {
+    if (!this.mesh) return;
+    if (colors) {
+      this.mesh.geometry.setAttribute("aColor", new BufferAttribute(colors, 3));
+    }
+    this.material.uniforms.uUseColor = { value: colors ? 1 : 0 };
     this.render(performance.now());
   }
 
