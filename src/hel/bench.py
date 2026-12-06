@@ -1,20 +1,42 @@
-"""Meaning Budget Benchmark (MBB) runner."""
+"""Meaning Budget Benchmark (MBB): surface error against geometry bits per vertex.
+
+Methods
+    ``ours``                           spectral layers + pinned seams and sharp features
+    ``baseline:spectral_no_features``  the same codec with sharp-feature pinning off
+    ``baseline:quantize_entropy``      uniform position quantisation + parallelogram prediction +
+                                       arithmetic coding (Draco-like, implemented locally)
+    ``experiment:cacoder``             ``ours`` with the reversible-automaton residual coder
+
+Budget: geometry bits per vertex (base block plus coefficient layers, or the quantised positions).
+Connectivity is coded losslessly and identically for every method, so it is reported separately
+(``results/bench_detail.json``) rather than added to every budget.
+
+Quality: ``1 - RMS``, where RMS is the symmetric surface distance as a fraction of the bounding-box
+diagonal, averaged over the assets. Confidence intervals: 95% percentile bootstrap (1,000 seeded
+resamples of the surface samples of every asset).
+"""
 
 from __future__ import annotations
 
+import dataclasses
+import functools
 import json
 import platform
 import sys
+import time
+from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
 import numpy as np
 
-from hel import __version__
+from hel import __version__, assets, baselines, container, metrics
+from hel.mesh import Mesh
 from hel.rng import rng
 
 PROTOCOL = "holographic-eigen-lattice"
+RESAMPLES = 1000
 
 
 @dataclass(frozen=True)
@@ -26,7 +48,7 @@ class Point:
     n: int
 
 
-def bootstrap_ci(values: np.ndarray, seed: int, resamples: int = 1000) -> tuple[float, float]:
+def bootstrap_ci(values: np.ndarray, seed: int, resamples: int = RESAMPLES) -> tuple[float, float]:
     """95% percentile bootstrap interval of the mean, seeded."""
     if values.size == 1:
         v = float(values[0])
@@ -38,37 +60,193 @@ def bootstrap_ci(values: np.ndarray, seed: int, resamples: int = 1000) -> tuple[
     return float(lo), float(hi)
 
 
-def _sphere_points(n: int, seed: int) -> np.ndarray:
-    pts = rng(seed).normal(size=(n, 3))
-    return np.asarray(pts / np.linalg.norm(pts, axis=1, keepdims=True), dtype=np.float64)
+def _resampled_rms(rep: metrics.Report, gen: np.random.Generator, resamples: int) -> np.ndarray:
+    """Bootstrap replicates of the symmetric RMS (as a fraction of the diagonal)."""
+    out = np.empty(resamples)
+    a, b = rep.sq_dist_ab, rep.sq_dist_ba
+    chunk = 50
+    for s in range(0, resamples, chunk):
+        m = min(chunk, resamples - s)
+        ma = a[gen.integers(0, len(a), size=(m, len(a)))].mean(axis=1)
+        mb = b[gen.integers(0, len(b), size=(m, len(b)))].mean(axis=1)
+        out[s : s + m] = np.sqrt(0.5 * (ma + mb))
+    return out
 
 
-def run(quick: bool, seed: int = 1234) -> dict[str, Any]:
-    """Bootstrap-stage benchmark on a point sphere: raw uniform quantisation against a fitted sphere."""
-    pts = _sphere_points(500 if quick else 5000, seed)
-    diag = float(np.linalg.norm(pts.max(0) - pts.min(0)))
-    quant: list[Point] = []
-    for bits in (4, 6, 8):
-        q = np.round((pts + 1.0) / 2.0 * (2**bits - 1)) / (2**bits - 1) * 2.0 - 1.0
-        err = np.linalg.norm(q - pts, axis=1) / diag
-        rms = float(np.sqrt(np.mean(err**2)))
-        lo, hi = bootstrap_ci(err**2, seed + bits)
-        quant.append(
-            Point(3.0 * bits, 1.0 - rms, 1.0 - float(np.sqrt(hi)), 1.0 - float(np.sqrt(lo)), len(pts))
+@dataclass
+class Measurement:
+    asset: str
+    method: str
+    setting: str
+    bits_per_vertex: float
+    connectivity_bpv: float
+    rms_pct: float
+    hausdorff_pct: float
+    vertex_rms_pct: float | None
+    report: metrics.Report
+    extra: dict[str, Any] = dataclasses.field(default_factory=dict)
+
+
+@dataclass(frozen=True)
+class Config:
+    quick: bool
+    assets: tuple[tuple[str, Callable[[], Mesh]], ...]
+    steps: tuple[float, ...]
+    bits: tuple[int, ...]
+    samples: int
+
+
+def config(quick: bool) -> Config:
+    if quick:
+        return Config(
+            True,
+            (("knot_small", lambda: assets.knot(n_along=180, n_around=12)),),
+            (1 / 128, 1 / 512, 1 / 2048),
+            (8, 10, 12),
+            4000,
         )
-    centre = pts.mean(0)
-    radius = float(np.linalg.norm(pts - centre, axis=1).mean())
-    proj = centre + (pts - centre) / np.linalg.norm(pts - centre, axis=1, keepdims=True) * radius
-    err = np.linalg.norm(proj - pts, axis=1) / diag
-    rms = float(np.sqrt(np.mean(err**2)))
-    lo, hi = bootstrap_ci(err**2, seed)
-    sphere = Point(4 * 32 / len(pts), 1.0 - rms, 1.0 - float(np.sqrt(hi)), 1.0 - float(np.sqrt(lo)), len(pts))
-    return document(
-        task="bootstrap_unit_sphere",
-        runs=[("bootstrap:quantize_raw", quant), ("baseline:fitted_sphere", [sphere])],
-        seed=seed,
-        command="hel bench --quick" if quick else "hel bench --full --out results/mbb.json",
+    return Config(
+        False,
+        tuple((name, functools.partial(assets.build, name)) for name in assets.NAMES),
+        (1 / 64, 1 / 128, 1 / 256, 1 / 512, 1 / 1024, 1 / 2048, 1 / 4096, 1 / 8192, 1 / 16384, 1 / 32768),
+        (7, 8, 9, 10, 11, 12, 13, 14),
+        20000,
     )
+
+
+def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None) -> list[Measurement]:
+    rows: list[Measurement] = []
+    for name, make in cfg.assets:
+        t0 = time.perf_counter()
+        mesh = make()
+        prep_on = container.prepare(mesh, container.Settings(features=True))
+        prep_off = container.prepare(mesh, container.Settings(features=False))
+        prep_ca = dataclasses.replace(
+            prep_on, settings=dataclasses.replace(prep_on.settings, residual_coder=container.CODER_CA)
+        )
+        ref = prep_on.mesh
+        n = ref.n_vertices
+        conn = len(prep_on.conn) * 8 / n
+        log(f"{name}: {n} vertices, bases ready in {time.perf_counter() - t0:.1f}s")
+        for method, prep in (
+            ("ours", prep_on),
+            ("baseline:spectral_no_features", prep_off),
+            ("experiment:cacoder", prep_ca),
+        ):
+            for step in cfg.steps:
+                enc = container.encode_prepared(prep, step=step)
+                dec = container.decode(enc.data, reuse=prep)
+                rep = metrics.compare(ref, dec.mesh, cfg.samples, seed)
+                extra: dict[str, Any] = {"pinned": int(dec.pinned_mask.sum()), "bytes": len(enc.data)}
+                if method == "ours":
+                    layers = []
+                    for k in range(1, dec.layers_total + 1):
+                        part = container.decode(enc.data, k, reuse=prep)
+                        layers.append(
+                            {
+                                "layers": k,
+                                "bits_per_vertex": enc.geometry_bits(k) / n,
+                                "rms_pct": metrics.compare(ref, part.mesh, cfg.samples // 4, seed).rms_pct,
+                            }
+                        )
+                    extra["progressive"] = layers
+                rows.append(
+                    Measurement(
+                        name,
+                        method,
+                        f"step=1/{round(1 / step)}",
+                        enc.geometry_bits() / n,
+                        conn,
+                        rep.rms_pct,
+                        rep.hausdorff_pct,
+                        rep.vertex_rms_pct,
+                        rep,
+                        extra,
+                    )
+                )
+        for bits in cfg.bits:
+            res = baselines.encode(ref.vertices, ref.faces, bits)
+            rep = metrics.compare(ref, ref.with_vertices(res.positions), cfg.samples, seed)
+            rows.append(
+                Measurement(
+                    name,
+                    "baseline:quantize_entropy",
+                    f"bits={bits}",
+                    res.bits / n,
+                    conn,
+                    rep.rms_pct,
+                    rep.hausdorff_pct,
+                    rep.vertex_rms_pct,
+                    rep,
+                )
+            )
+        log(f"{name}: measured in {time.perf_counter() - t0:.1f}s")
+    return rows
+
+
+METHODS = ("ours", "baseline:spectral_no_features", "baseline:quantize_entropy", "experiment:cacoder")
+
+
+def aggregate(rows: list[Measurement], seed: int) -> list[tuple[str, list[Point]]]:
+    runs = []
+    for mi, method in enumerate(METHODS):
+        settings = list(dict.fromkeys(r.setting for r in rows if r.method == method))
+        points = []
+        for si, setting in enumerate(settings):
+            group = [r for r in rows if r.method == method and r.setting == setting]
+            gen = rng(seed + 1000 * mi + si)
+            reps = np.mean([_resampled_rms(r.report, gen, RESAMPLES) for r in group], axis=0)
+            rms = float(np.mean([r.rms_pct / 100 for r in group]))
+            lo, hi = np.percentile(reps, [2.5, 97.5])
+            n = sum(len(r.report.sq_dist_ab) + len(r.report.sq_dist_ba) for r in group)
+            budget = float(np.mean([r.bits_per_vertex for r in group]))
+            points.append(
+                Point(budget, 1.0 - rms, min(1.0 - float(hi), 1.0 - rms), max(1.0 - float(lo), 1.0 - rms), n)
+            )
+        points.sort(key=lambda p: p.budget)
+        dedup: list[Point] = []
+        for p in points:  # budgets must be strictly increasing
+            if dedup and p.budget <= dedup[-1].budget:
+                if p.quality > dedup[-1].quality:
+                    dedup[-1] = p
+                continue
+            dedup.append(p)
+        runs.append((method, dedup))
+    return runs
+
+
+def run(
+    quick: bool, seed: int = 1234, log: Callable[[str], None] = lambda _m: None
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    cfg = config(quick)
+    t0 = time.perf_counter()
+    rows = measure(cfg, seed, log)
+    runs = aggregate(rows, seed)
+    command = "hel bench --quick" if quick else "hel bench --full --out results/mbb.json"
+    names = "+".join(name for name, _ in cfg.assets)
+    doc = document(f"mesh_geometry:{names}", runs, seed, command)
+    detail = {
+        "protocol": PROTOCOL,
+        "generated_by": command,
+        "seconds": round(time.perf_counter() - t0, 1),
+        "budget": "geometry bits per vertex; connectivity reported separately",
+        "quality": "symmetric RMS and Hausdorff surface distance, percent of bounding-box diagonal",
+        "rows": [
+            {
+                "asset": r.asset,
+                "method": r.method,
+                "setting": r.setting,
+                "bits_per_vertex": round(r.bits_per_vertex, 4),
+                "connectivity_bpv": round(r.connectivity_bpv, 4),
+                "rms_pct": round(r.rms_pct, 6),
+                "hausdorff_pct": round(r.hausdorff_pct, 6),
+                "vertex_rms_pct": None if r.vertex_rms_pct is None else round(r.vertex_rms_pct, 6),
+                **r.extra,
+            }
+            for r in rows
+        ],
+    }
+    return doc, detail
 
 
 def document(task: str, runs: list[tuple[str, list[Point]]], seed: int, command: str) -> dict[str, Any]:
@@ -78,8 +256,9 @@ def document(task: str, runs: list[tuple[str, list[Point]]], seed: int, command:
         "protocol": PROTOCOL,
         "protocol_version": __version__,
         "task": task,
-        "quality_metric": "one_minus_rms_over_bbox_diagonal",
+        "quality_metric": "one_minus_rms_surface_distance_over_bbox_diagonal",
         "budget_unit": "bits",
+        "budget_note": "geometry bits per vertex (connectivity excluded, identical for every method)",
         "runs": [
             {"method": name, "points": [asdict(p) for p in sorted(points, key=lambda p: p.budget)]}
             for name, points in runs

@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-from hel import connectivity, progressive
+from hel import cacoder, connectivity, progressive
 from hel.coder import Decoder, Encoder
 from hel.features import DEFAULT_THRESHOLD, decode_mask, encode_mask, feature_mask
 from hel.mesh import Mesh, clean
@@ -44,6 +44,7 @@ HEADER = struct.Struct("<BBBIIIIddddddd")
 VERSION = 1
 FLAG_FEATURES = 1
 CODER_ARITHMETIC = 0
+CODER_CA = 1
 
 
 @dataclass(frozen=True)
@@ -138,12 +139,16 @@ def encode_prepared(prep: Prepared, step: float | None = None, slope: float | No
 
 
 def _code_layer(q: list[np.ndarray], lo: int, hi: int, coder: int) -> bytes:
+    if coder == CODER_CA:
+        return cacoder.encode_layer(q, lo, hi)
     if coder != CODER_ARITHMETIC:
         raise ValueError(f"unknown residual coder {coder}")
     return progressive.encode_layer(q, lo, hi)
 
 
 def _decode_layer(data: bytes, sizes: list[int], lo: int, hi: int, coder: int) -> list[np.ndarray]:
+    if coder == CODER_CA:
+        return cacoder.decode_layer(data, sizes, lo, hi)
     if coder != CODER_ARITHMETIC:
         raise ValueError(f"unknown residual coder {coder}")
     return progressive.decode_layer(data, sizes, lo, hi)

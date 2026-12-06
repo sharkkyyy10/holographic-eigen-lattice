@@ -117,8 +117,23 @@ def creature(res: int = 72) -> Mesh:
     return _contour(creature_field, -1.0, 1.0, res, project=2, relax=12)
 
 
+def _rotation(ax: float, ay: float, az: float) -> np.ndarray:
+    cx, sx, cy, sy, cz, sz = np.cos(ax), np.sin(ax), np.cos(ay), np.sin(ay), np.cos(az), np.sin(az)
+    rx = np.array([[1, 0, 0], [0, cx, -sx], [0, sx, cx]])
+    ry = np.array([[cy, 0, sy], [0, 1, 0], [-sy, 0, cy]])
+    rz = np.array([[cz, -sz, 0], [sz, cz, 0], [0, 0, 1]])
+    return np.asarray(rz @ ry @ rx)
+
+
 def bracket(res: int = 72) -> Mesh:
-    return _contour(bracket_field, -0.75, 0.75, res, project=0)
+    """The bracket, turned by a fixed generic rotation.
+
+    Marching cubes leaves vertices on the axis-aligned voxel lattice; without the rotation a uniform
+    position quantiser whose grid happens to line up with that lattice gets an advantage no real
+    mesh would give it.
+    """
+    mesh = _contour(bracket_field, -0.75, 0.75, res, project=0)
+    return Mesh(mesh.vertices @ _rotation(0.41, -0.73, 0.29).T, mesh.faces)
 
 
 def knot(n_along: int = 360, n_around: int = 16, p: int = 2, q: int = 3, tube: float = 0.13) -> Mesh:

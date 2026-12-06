@@ -24,12 +24,18 @@ def bench_cmd(
     full: bool = typer.Option(False, "--full", help="Full configuration used for committed results."),
     out: Path = typer.Option(Path("results/mbb.json"), "--out"),
     seed: int = typer.Option(1234, "--seed"),
+    detail_out: Path | None = typer.Option(None, "--detail", help="Per-asset results (default with --full)."),
 ) -> None:
     """Run the Meaning Budget Benchmark and write an MBB result file."""
     if quick == full:
         raise typer.BadParameter("pass exactly one of --quick or --full")
-    bench.write(bench.run(quick=quick, seed=seed), out)
+    doc, detail = bench.run(quick=quick, seed=seed, log=typer.echo)
+    bench.write(doc, out)
     typer.echo(f"wrote {out}")
+    if detail_out is not None or full:
+        path = detail_out or out.with_name("bench_detail.json")
+        bench.write(detail, path)
+        typer.echo(f"wrote {path}")
 
 
 @app.command("assets")
