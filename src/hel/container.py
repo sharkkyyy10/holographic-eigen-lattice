@@ -4,9 +4,13 @@ Layout (little-endian)::
 
     magic  b"HEL1"
     header struct HEADER (see below)
-    block  connectivity          u32 length + bytes
-    block  base                  u32 length + bytes   feature flags + pinned grid positions
-    u8     layer count, then per layer: u32 length + bytes (bands lowest first)
+    block  connectivity
+    block  base                  feature flags + pinned grid positions
+    block  check                 u32 basis signature per patch
+    u8     layer count, then one block per layer (bands lowest first)
+
+Every block is ``u32 length, u32 CRC32, bytes``. A damaged block is reported, and so is a decoder
+whose rebuilt basis differs from the encoder's (see :func:`hel.spectral.signature`).
 
 The decoder needs only the header and the connectivity to rebuild the patches and, after the base
 block, the pinned set and the spectral bases; each layer then refines the free vertices.
@@ -16,6 +20,7 @@ from __future__ import annotations
 
 import itertools
 import struct
+import zlib
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -35,13 +40,14 @@ from hel.quantize import (
     snap,
     unsnap,
 )
-from hel.spectral import PatchBasis, build_bases, project, reconstruct
+from hel.spectral import PatchBasis, build_bases, project, reconstruct, signature
 
 MAGIC = b"HEL1"
 # version, flags, residual coder, n_vertices, n_faces, patch target, seed, step, slope, threshold,
 # origin xyz, unit
 HEADER = struct.Struct("<BBBIIIIddddddd")
-VERSION = 1
+VERSION = 2
+BLOCK_OVERHEAD = 8  # u32 length + u32 CRC32
 FLAG_FEATURES = 1
 CODER_ARITHMETIC = 0
 CODER_CA = 1
@@ -63,6 +69,10 @@ class Encoded:
     data: bytes
     mesh: Mesh  # the input in decoder vertex order (for metrics)
     block_bits: dict[str, int] = field(default_factory=dict)
+
+    def file_bits(self, layers: int | None = None) -> int:
+        """Whole-stream bits needed to decode the first ``layers`` layers (the file size for all)."""
+        return self.block_bits["header"] + self.block_bits["connectivity"] + self.geometry_bits(layers)
 
     def geometry_bits(self, layers: int | None = None) -> int:
         """Bits for the base block plus the first ``layers`` layers (all by default)."""
@@ -97,7 +107,7 @@ def prepare(mesh: Mesh, settings: Settings) -> Prepared:
 
 
 def _block(data: bytes) -> bytes:
-    return struct.pack("<I", len(data)) + data
+    return struct.pack("<II", len(data), zlib.crc32(data) & 0xFFFFFFFF) + data
 
 
 def encode_prepared(prep: Prepared, step: float | None = None, slope: float | None = None) -> Encoded:
@@ -126,15 +136,25 @@ def encode_prepared(prep: Prepared, step: float | None = None, slope: float | No
         VERSION, flags, s.residual_coder, m.n_vertices, m.n_faces, s.patch_target, s.seed,
         step, slope, s.threshold, *prep.grid.origin.tolist(), prep.grid.unit,
     )  # fmt: skip
-    parts = [MAGIC, header, _block(prep.conn), _block(base_bytes), struct.pack("<B", len(layers))]
+    check = struct.pack(f"<{len(prep.bases)}I", *(signature(b) for b in prep.bases))
+    parts = [
+        MAGIC,
+        header,
+        _block(prep.conn),
+        _block(base_bytes),
+        _block(check),
+        struct.pack("<B", len(layers)),
+    ]
     parts += [_block(layer) for layer in layers]
+    # Every byte is accounted for: fixed header and framing, connectivity, base, layers (with their
+    # 8-byte block framing), so file_bits() of all layers equals the file size.
     bits = {
-        "header": (len(MAGIC) + HEADER.size) * 8,
+        "header": (len(MAGIC) + HEADER.size + 1 + 3 * BLOCK_OVERHEAD + len(check)) * 8,
         "connectivity": len(prep.conn) * 8,
         "base": len(base_bytes) * 8,
     }
     for i, layer in enumerate(layers):
-        bits[f"layer{i}"] = len(layer) * 8
+        bits[f"layer{i}"] = (len(layer) + BLOCK_OVERHEAD) * 8
     return Encoded(b"".join(parts), m, bits)
 
 
@@ -171,8 +191,11 @@ class _Reader:
         return out
 
     def block(self) -> bytes:
-        (n,) = struct.unpack("<I", self.take(4))
-        return self.take(n)
+        n, crc = struct.unpack("<II", self.take(8))
+        data = self.take(n)
+        if zlib.crc32(data) & 0xFFFFFFFF != crc:
+            raise ValueError("corrupt .hel container: block checksum mismatch")
+        return data
 
 
 @dataclass
@@ -216,6 +239,16 @@ def decode(data: bytes, layers: int | None = None, reuse: Prepared | None = None
         bases = reuse.bases
     else:
         bases = build_bases(faces, labels, pinned)
+    check = r.block()
+    if len(check) != 4 * len(bases):
+        raise ValueError("corrupt .hel container: basis check block")
+    expected = struct.unpack(f"<{len(bases)}I", check)
+    for p, (b, want) in enumerate(zip(bases, expected, strict=True)):
+        if signature(b) != want:
+            raise ValueError(
+                f"decoder basis for patch {p} differs from the encoder's (numerical mismatch between "
+                "machines); refusing to decode wrong bands"
+            )
     sizes = [b.size for b in bases]
     (n_layers,) = struct.unpack("<B", r.take(1))
     edges = progressive.bounds(max(sizes, default=0))

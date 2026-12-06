@@ -19,6 +19,7 @@ connectivity and the pinned set: the decoder rebuilds identical bases.
 from __future__ import annotations
 
 import os
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 
@@ -184,3 +185,19 @@ def reconstruct(
         k = c.shape[0] if bands is None else min(bands, c.shape[0])
         out[b.free] = b.harmonic @ pinned_positions[b.pinned] + b.phi[:, :k] @ c[:k]
     return np.asarray(out)
+
+
+SIGNATURE_PROBE = 7919
+
+
+def signature(basis: PatchBasis) -> int:
+    """32-bit check of a basis: CRC of the signs of every eigenvector's projection on a fixed vector.
+
+    The encoder stores it and the decoder recomputes it, so a sign flip or a rotation inside a
+    degenerate cluster on the decoding machine is reported instead of silently decoding wrong bands.
+    """
+    if basis.size == 0:
+        return 0
+    probe = _reference(basis.phi.shape[0], SIGNATURE_PROBE)
+    bits = np.packbits(basis.phi.T @ probe > 0)
+    return zlib.crc32(bits.tobytes()) & 0xFFFFFFFF

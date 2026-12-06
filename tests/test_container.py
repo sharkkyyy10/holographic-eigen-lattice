@@ -124,3 +124,35 @@ def test_cli_encode_decode_metrics(tmp_path: Path) -> None:
     assert r.exit_code == 0, r.stdout
     r = run(app, ["metrics", str(src), str(tmp_path / "r.ply")])
     assert r.exit_code == 0 and "hausdorff" in r.stdout
+
+
+def test_file_bits_account_for_every_byte(knot_prep: container.Prepared) -> None:
+    enc = container.encode_prepared(knot_prep)
+    assert enc.file_bits() == len(enc.data) * 8
+    assert enc.file_bits(1) < enc.file_bits(3) < enc.file_bits()
+
+
+def test_damaged_block_is_reported(knot_prep: container.Prepared) -> None:
+    data = bytearray(container.encode_prepared(knot_prep).data)
+    data[-5] ^= 0x01  # inside the last layer's payload
+    with pytest.raises(ValueError, match="checksum"):
+        container.decode(bytes(data))
+
+
+def test_decoder_basis_mismatch_is_reported(
+    knot_prep: container.Prepared, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from hel import spectral
+
+    data = container.encode_prepared(knot_prep).data
+    real = spectral.patch_basis
+
+    def flipped(*args, **kwargs):  # type: ignore[no-untyped-def]
+        b = real(*args, **kwargs)
+        phi = b.phi.copy()
+        phi[:, 3] *= -1.0  # what a sign tie resolved differently on another machine would do
+        return spectral.PatchBasis(b.free, b.pinned, b.eigenvalues, phi, b.harmonic)
+
+    monkeypatch.setattr(spectral, "patch_basis", flipped)
+    with pytest.raises(ValueError, match="differs from the encoder"):
+        container.decode(data)
