@@ -15,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
-from hel.mesh import Mesh, clean, save, signed_volume
+from hel.mesh import Mesh, adjacency, clean, save, signed_volume, vertex_normals
 
 Field = Callable[[np.ndarray], np.ndarray]
 NAMES = ("creature", "bracket", "knot")
@@ -52,8 +52,8 @@ def creature_field(p: np.ndarray) -> np.ndarray:
         ((-0.32, -0.36, 0.17), (0.09, 0.22, 0.09)),
         ((-0.32, -0.36, -0.17), (0.09, 0.22, 0.09)),
         ((-0.66, 0.12, 0.0), (0.26, 0.06, 0.06)),  # tail
-        ((0.58, 0.42, 0.10), (0.05, 0.12, 0.04)),  # ears
-        ((0.58, 0.42, -0.10), (0.05, 0.12, 0.04)),
+        ((0.58, 0.40, 0.10), (0.07, 0.12, 0.06)),  # ears
+        ((0.58, 0.40, -0.10), (0.07, 0.12, 0.06)),
     ]
     d = _ellipsoid(p, *parts[0])
     for centre, radii in parts[1:]:
@@ -71,7 +71,32 @@ def bracket_field(p: np.ndarray) -> np.ndarray:
     return np.asarray(np.maximum(np.maximum(d, -hole), -slot))
 
 
-def _contour(field: Field, lo: float, hi: float, res: int, project: int) -> Mesh:
+def _project(field: Field, v: np.ndarray, step: float, iters: int) -> np.ndarray:
+    eps = step * 1e-3
+    for _ in range(iters):
+        d = field(v)
+        grad = np.stack([(field(v + e) - field(v - e)) / (2 * eps) for e in np.eye(3) * eps], axis=-1)
+        g2 = np.maximum(np.einsum("ij,ij->i", grad, grad), 1e-12)
+        delta = (d / g2)[:, None] * grad
+        norm = np.linalg.norm(delta, axis=1, keepdims=True)
+        v = v - delta * np.minimum(1.0, 0.5 * step / np.maximum(norm, 1e-30))
+    return v
+
+
+def _relax(mesh: Mesh, field: Field, step: float, rounds: int) -> Mesh:
+    """Tangential Laplacian relaxation, re-projected onto the zero level after every round."""
+    adj = adjacency(mesh.faces, mesh.n_vertices)
+    deg = np.asarray(adj.sum(axis=1)).ravel()
+    v = mesh.vertices.copy()
+    for _ in range(rounds):
+        n = vertex_normals(Mesh(v, mesh.faces))
+        move = (adj @ v) / deg[:, None] - v
+        move -= np.einsum("ij,ij->i", move, n)[:, None] * n
+        v = _project(field, v + 0.5 * move, step, 3)
+    return Mesh(v, mesh.faces)
+
+
+def _contour(field: Field, lo: float, hi: float, res: int, project: int, relax: int = 0) -> Mesh:
     from skimage.measure import marching_cubes
 
     axis = np.linspace(lo, hi, res)
@@ -79,29 +104,17 @@ def _contour(field: Field, lo: float, hi: float, res: int, project: int) -> Mesh
     vol = field(grid)
     step = (hi - lo) / (res - 1)
     verts, faces, _, _ = marching_cubes(vol, level=0.0, spacing=(step, step, step))  # type: ignore[no-untyped-call]
-    verts = verts + lo
-    mesh = clean(Mesh(verts, faces))
-    v = mesh.vertices.copy()
-    eps = step * 1e-3
-    for _ in range(project):
-        d = field(v)
-        grad = np.stack(
-            [(field(v + e) - field(v - e)) / (2 * eps) for e in np.eye(3) * eps],
-            axis=-1,
-        )
-        g2 = np.maximum(np.einsum("ij,ij->i", grad, grad), 1e-12)
-        delta = (d / g2)[:, None] * grad
-        lim = 0.5 * step
-        norm = np.linalg.norm(delta, axis=1, keepdims=True)
-        v = v - delta * np.minimum(1.0, lim / np.maximum(norm, 1e-30))
-    mesh = Mesh(v, mesh.faces)
+    mesh = clean(Mesh(verts + lo, faces))
+    mesh = Mesh(_project(field, mesh.vertices, step, project), mesh.faces)
+    if relax:
+        mesh = _relax(mesh, field, step, relax)
     if signed_volume(mesh) < 0:
         mesh = Mesh(mesh.vertices, mesh.faces[:, ::-1])
     return mesh
 
 
 def creature(res: int = 72) -> Mesh:
-    return _contour(creature_field, -1.0, 1.0, res, project=2)
+    return _contour(creature_field, -1.0, 1.0, res, project=2, relax=12)
 
 
 def bracket(res: int = 72) -> Mesh:
