@@ -123,18 +123,22 @@ def merge_cmd(
     out: Path = typer.Option(..., "--out", help="Merged mesh (for a git driver, %A)."),
     report: Path | None = typer.Option(None, "--report", help="Write the per-patch band map as JSON."),
     threshold: float = typer.Option(0.002, "--threshold", help="Change threshold, fraction of diagonal."),
+    prefer: str = typer.Option("ours", "--prefer", help="Side that wins a conflicting band: ours or theirs."),
 ) -> None:
-    """Three-way merge by frequency band. Exits 1 if both sides changed the same band of a patch."""
+    """Three-way merge by frequency band. Exits 1 if both sides changed the same band of a patch
+    substantially and differently (the --prefer side is written for those bands)."""
     import json
 
     from hel import merge
 
-    res = merge.merge(load(base), load(ours), load(theirs), threshold=threshold)
+    res = merge.merge(load(base), load(ours), load(theirs), threshold=threshold, prefer=prefer)
     save(res.mesh, out)
     if report is not None:
         report.write_text(json.dumps(res.report(), indent=2) + "\n")
     patches = int(res.labels.max()) + 1
     typer.echo(f"merged {patches} patches into {out}; {len(res.conflicts)} band conflicts")
+    for side, err in res.resampled.items():
+        typer.echo(f"  {side} was resampled onto the base connectivity (surface error {err:.4f}%)")
     for c in res.conflicts:
         typer.echo(
             f"  conflict: patch {c.patch} {c.band} band "
