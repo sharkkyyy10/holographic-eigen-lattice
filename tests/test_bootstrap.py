@@ -45,3 +45,10 @@ def test_cli_assets_writes_three_meshes(tmp_path: Path) -> None:
     result = CliRunner().invoke(app, ["assets", "--out", str(tmp_path)])
     assert result.exit_code == 0, result.stdout
     assert sorted(p.name for p in tmp_path.iterdir()) == ["bracket.ply", "creature.ply", "knot.ply"]
+
+
+def test_committed_detail_matches_site_copy() -> None:
+    root = Path(__file__).resolve().parents[1]
+    a = json.loads((root / "results" / "bench_detail.json").read_text())
+    b = json.loads((root / "site" / "public" / "data" / "bench_detail.json").read_text())
+    assert a == b

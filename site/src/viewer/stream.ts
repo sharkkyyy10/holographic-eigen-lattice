@@ -1,7 +1,7 @@
 /** Parser for the HELW progressive-geometry stream written by `hel export-web`. */
 
 export interface LayerInfo {
-  /** Geometry bits for this prefix of layers (real codec output). */
+  /** Bits beyond connectivity (header + geometry) for this prefix of layers (real codec output). */
   bits: number;
   /** Symmetric RMS surface distance, % of the bounding-box diagonal. */
   rmsPct: number;

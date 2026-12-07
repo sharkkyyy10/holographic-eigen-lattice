@@ -28,8 +28,8 @@ A mesh's geometry can be written in the eigenbasis of its Laplacian, the shape's
 modes. Low frequencies carry the form and high frequencies carry the detail. This builds on spectral
 mesh compression (Karni & Gotsman, 2000):
 
-1. **Connectivity** is coded losslessly (a breadth-first gate traversal with fan prediction, 2.5–3.5
-   bits per vertex on the test meshes). The decoder rebuilds everything else that depends on
+1. **Connectivity** is coded losslessly (a depth-first gate traversal with orientation-aware fan
+   prediction: 0.29 bits per vertex on the knot, 0.72 on the bracket, 3.11 on the irregular creature). The decoder rebuilds everything else that depends on
    connectivity alone.
 2. **Patches** of about 1,500 vertices keep the eigenproblems small. Vertices shared by patches are
    coded once.
@@ -47,39 +47,53 @@ cotangent Laplace–Beltrami operator is used where geometry is known: merge and
 
 ## Results (measured)
 
-All numbers come from [`results/mbb.json`](results/mbb.json) and
-[`results/bench_detail.json`](results/bench_detail.json), produced by
-`hel bench --full --out results/mbb.json` (207 s on the development machine).
+All numbers come from [`results/mbb.json`](results/mbb.json),
+[`results/bench_detail.json`](results/bench_detail.json) and [`results/merge.json`](results/merge.json),
+produced by `hel bench --full --out results/mbb.json` (180 s on the development machine) and
+`hel export-merge-demo`.
 
 - **Error measure:** symmetric RMS surface distance, as a percentage of the bounding-box diagonal.
-- **Budget:** geometry bits per vertex. Connectivity is identical for every method and is listed
-  separately: creature 3.47, bracket 2.69, knot 2.52 bits per vertex.
+  Per-vertex RMS (which also counts vertices sliding along the surface) is in the detail file and in
+  the site's per-mesh table.
+- **Budget:** whole-file bits per vertex, everything a decoder needs (header, connectivity,
+  geometry), for every method. The baseline uses the same connectivity coder.
 
 | Mesh | Ours | Quantise + parallelogram + arithmetic (baseline) |
 | --- | --- | --- |
-| creature (5,656 v) | 3.58 bpv → 0.0220 % · 7.45 bpv → 0.0078 % | 13.83 bpv → 0.0091 % · 19.81 bpv → 0.0023 % |
-| bracket (10,388 v) | 3.24 bpv → 0.0358 % · 10.50 bpv → 0.0036 % | 5.08 bpv → 0.0305 % · 6.46 bpv → 0.0039 % |
-| knot (5,760 v) | 2.35 bpv → 0.0132 % · 4.24 bpv → 0.0043 % | 7.52 bpv → 0.0076 % · 9.90 bpv → 0.0038 % |
+| creature (5,656 v) | 6.98 bpv → 0.0220 % · 10.89 bpv → 0.0077 % | 14.10 bpv → 0.0180 % · 19.99 bpv → 0.0045 % |
+| bracket (10,388 v) | 3.85 bpv → 0.0361 % · 10.68 bpv → 0.0036 % | 6.19 bpv → 0.0305 % · 8.13 bpv → 0.0039 % |
+| knot (5,760 v) | 2.69 bpv → 0.0102 % · 3.94 bpv → 0.0028 % | 7.13 bpv → 0.0076 % · 11.91 bpv → 0.0019 % |
 
 Equal-error comparisons below are interpolated on log-log axes between measured points.
 
-- **Smooth meshes:** for errors between 0.05 % and 0.002 % of the diagonal, the spectral codec needs
-  27–66 % of the baseline's bits on the creature and 27–50 % on the knot. The advantage shrinks as
-  the rate rises.
-- **Sharp, flat meshes:** on the bracket the baseline wins below about 0.02 % error (above about
-  5 bits per vertex). At 0.005 % it needs 6.2 bpv where ours needs 9.2. Averaged over the three
-  meshes (the MBB chart), ours stays ahead at every budget measured, but that average hides the
-  bracket result.
-- **Crease pinning** pays off where there are creases: on the bracket it reaches 0.02 % with 4.7 bpv
-  against 6.6 without, and 0.002 % with 12.8 against 16.8. On the creature and knot it changes the
-  budget by about 1–2 %. At the coarsest step on the creature it costs about 6 %, because the pinned
-  positions cost more than they save.
-- **Progressive stream** (creature, one encode at step 1/1024): layer 1 → 0.87 %, layer 2 → 0.41 %,
-  layer 3 → 0.21 %, layer 4 → 0.098 %, layer 5 → 0.049 %, all layers → 0.024 % of the diagonal
-  (surface RMS, from `bench_detail.json`).
-- **Negative result:** the reversible cellular-automaton residual coder needs 4–18 % more bits than
-  plain arithmetic coding at identical quality on every mesh and every rate. It stays an experiment
-  (`experiment:cacoder`).
+- **Smooth meshes:** for errors between 0.05 % and 0.002 % of the diagonal, the spectral codec's
+  files are 52–71 % of the baseline's on the creature and 37–42 % on the knot.
+- **Sharp, flat meshes:** on the bracket the baseline wins below about 0.01 % error (above about
+  7 bits per vertex). At 0.005 % it needs 7.7 bpv where ours needs 9.4. The averaged MBB chart hides
+  this; the README and the site's per-mesh table show it.
+- **Crease pinning** pays off where there are creases: on the bracket it reaches 0.02 % with 5.2 bpv
+  against 7.5 without, and 0.002 % with 12.7 against 17.6. On the creature and knot it costs up to
+  about 2 % (the flag bits).
+- **Irregular meshes** cost this codec, because its basis only sees connectivity. The raw
+  marching-cubes creature needs 11.6 bpv for 0.05 % error, against 5.4 for the tidied one. The
+  opt-in `hel encode --relax 4` pre-pass brings that to 6.1 bpv by sliding vertices along the
+  surface, but its error cannot go below about 0.024 %, and its per-vertex error is about 0.39 % by
+  design.
+- **Progressive stream** (creature, one encode at step 1/1024, whole stream received so far):
+  4.60 bpv → 0.73 %, 4.80 → 0.40 %, 5.09 → 0.20 %, 5.50 → 0.096 %, 6.04 → 0.049 %, all 6.98 →
+  0.024 %.
+- **Negative result:** the reversible cellular-automaton residual coder needs 2–41 % more bits than
+  plain arithmetic coding at identical quality on every mesh and rate (worst on the knot at high
+  rates). It stays an experiment (`experiment:cacoder`).
+
+## Robustness
+
+- Every block of a `.hel` file carries a CRC32, and the file stores a 32-bit signature of each
+  patch's basis. If a decoding machine rebuilds a basis that differs (a sign resolved differently by
+  another LAPACK build), decoding stops with an error instead of producing wrong geometry.
+- Patch bases are solved concurrently. A cold decode (every basis rebuilt from the stream) takes
+  0.85 s for the creature, 1.20 s for the bracket and 1.31 s for the knot in Python
+  (`decode_seconds` in the detail file), most of it before the first layer can be shown.
 
 ## Band merge
 
@@ -89,16 +103,24 @@ and report a conflict.
 
 `hel merge` works differently:
 
-1. It splits each edit, per patch, into a low band and a high band. The low band is the projection
-   onto the base mesh's first 48 cotangent eigenvectors, with creases held. The high band is stored
-   in local frames, so detail rides a pose change.
-2. It takes each band from the side that changed it.
-3. It reports a conflict only when both sides changed the same band differently.
+1. It splits each edit into a low band and a high band. The low band is the projection onto the
+   base mesh's first 48 cotangent eigenvectors, with creases held. The high band is stored in local
+   frames, so detail rides a pose change.
+2. It adds both sides' changes band by band, with the detail carried by the merged pose.
+3. It reports a conflict for a patch and band only when both sides change it substantially,
+   differently and in a correlated way (two bends of the same region). `--prefer ours|theirs` picks
+   the winner there, and the exit status is 1, as a git merge driver expects.
+4. A side with different connectivity (remeshed, subdivided) is resampled onto the base mesh if
+   that represents its surface; otherwise the merge is refused.
 
-On a synthetic tube, a bend merged with a zero-mean embossed relief lands **0.019 %** of the diagonal
-from the ground truth, with no conflicts. Adding the two vertex deltas lands at 0.101 %. A bend
-merged with a counter-bend gives low-band conflicts in all 4 patches. (Source:
-`hel export-merge-demo` and `tests/test_merge.py`.)
+From `results/merge.json`:
+
+| Case | Merged, distance to ground truth | Adding vertex deltas | Conflicts |
+| --- | --- | --- | --- |
+| tube: bend + embossed relief | 0.0021 % | 0.101 % | 0 |
+| creature: bend + carved relief | 0.055 % | 0.076 % | 0 |
+| tube: bend + opposite bend | — | — | 4 of 4 patches |
+| creature: bend + opposite bend | — | — | 9 of 9 patches |
 
 As a git merge driver:
 
@@ -136,9 +158,12 @@ This work builds on:
 
 - **Lossy.** Dropping bands loses detail. On sharp, flat meshes a quantise-and-predict coder is better
   at high rates (see above).
-- **Connectivity coding is simple:** 2.5–3.5 bits per vertex, more than Edgebreaker-class coders.
+- **Connectivity coding is simple:** 3.11 bits per vertex on the irregular creature, where a
+  valence-based coder would do better.
 - **Precomputed browser demo.** The browser does not solve eigenproblems; the site plays positions
   precomputed by the Python codec (`hel export-web`), and shows the codec's own bit counts.
+- **Merge validation is synthetic.** Its settings were checked on two shapes (a tube and the
+  creature) with procedural edits, not on real production assets.
 - **Small test set.** Three procedural test meshes are not a corpus. Compressing a 50 GB point cloud
   into equations is a research goal, not a result.
 

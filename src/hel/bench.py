@@ -164,8 +164,14 @@ def _spectral_rows(
     return out
 
 
-def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None) -> list[Measurement]:
+def measure(
+    cfg: Config,
+    seed: int,
+    log: Callable[[str], None] = lambda _m: None,
+    decode_seconds: dict[str, float] | None = None,
+) -> list[Measurement]:
     rows: list[Measurement] = []
+    decode_seconds = {} if decode_seconds is None else decode_seconds
     if not cfg.quick:
         t0 = time.perf_counter()
         raw = assets.creature_raw()
@@ -191,6 +197,14 @@ def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None
             ("experiment:cacoder", prep_ca),
         ):
             rows += _spectral_rows(name, method, prep, cfg, seed, progressive=method == "ours")
+        # A decoder starting cold: rebuild every basis from the stream alone (best of three).
+        sample = container.encode_prepared(prep_on, step=1 / 1024).data
+        timings = []
+        for _ in range(3):
+            t1 = time.perf_counter()
+            container.decode(sample)
+            timings.append(time.perf_counter() - t1)
+        decode_seconds[name] = round(min(timings), 3)
         # The baseline pays for the same connectivity and a header (8-byte magic/version plus
         # its grid origin and step), so its budget is a whole file too.
         header_bits = 8 * 8 + 32 * 4
@@ -251,7 +265,8 @@ def run(
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     cfg = config(quick)
     t0 = time.perf_counter()
-    rows = measure(cfg, seed, log)
+    decode_seconds: dict[str, float] = {}
+    rows = measure(cfg, seed, log, decode_seconds)
     runs = aggregate(rows, seed)
     command = "hel bench --quick" if quick else "hel bench --full --out results/mbb.json"
     names = "+".join(name for name, _ in cfg.assets)
@@ -260,6 +275,8 @@ def run(
         "protocol": PROTOCOL,
         "generated_by": command,
         "seconds": round(time.perf_counter() - t0, 1),
+        "decode_seconds": decode_seconds,
+        "decode_note": "cold full decode of the step=1/1024 stream, bases rebuilt, best of three",
         "budget": "bits_per_vertex: whole file (header, connectivity, geometry); geometry_bpv: geometry only",
         "quality": "symmetric RMS and Hausdorff surface distance, percent of bounding-box diagonal",
         "rows": [

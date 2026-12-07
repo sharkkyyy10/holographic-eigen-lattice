@@ -105,7 +105,7 @@
             <g class="box">
               <rect x="8" y="60" width="120" height="72" rx="6" />
               <text x="68" y="92">connectivity</text>
-              <text x="68" y="112" class="sub">lossless, ~3 bpv</text>
+              <text x="68" y="112" class="sub">lossless, 0.3–3.1 bpv</text>
               <rect x="152" y="60" width="120" height="72" rx="6" />
               <text x="212" y="92">patches</text>
               <text x="212" y="112" class="sub">~1,500 vertices</text>
@@ -155,8 +155,8 @@
         <h2 id="results-title">Results</h2>
         <p>
           Error against budget on three procedural meshes (creature, bracket, torus knot), averaged. Budget is
-          geometry bits per vertex; connectivity costs the same for every method and is reported separately in
-          <code>results/bench_detail.json</code>.
+          whole-file bits per vertex: header, connectivity and geometry, for every method. The average hides one
+          loss: on the bracket the quantise baseline wins above about 7 bits per vertex (see the per-mesh table).
         </p>
         <figure class="chart-figure">
           <div id="chart" class="chart"></div>
@@ -182,6 +182,38 @@
             <tbody id="results-body"></tbody>
           </table>
         </div>
+      </section>
+
+      <section aria-labelledby="detail-title">
+        <details class="detail">
+          <summary><h2 id="detail-title">Per mesh: surface and per-vertex error</h2></summary>
+          <p>
+            Surface RMS ignores vertices sliding along the surface; per-vertex RMS counts them, which matters
+            when positions carry UVs or skinning weights. The raw marching-cubes creature shows what an irregular
+            triangulation costs this codec, and what the opt-in <code>--relax</code> pre-pass recovers (it moves
+            vertices along the surface, so its per-vertex error is large by design).
+          </p>
+          <div class="table-wrap">
+            <table>
+              <caption>
+                Source: <code>results/bench_detail.json</code>. Budgets are whole-file bits per vertex; errors are % of
+                the bounding-box diagonal.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Mesh</th>
+                  <th scope="col">Method</th>
+                  <th scope="col">Setting</th>
+                  <th scope="col">Bits / vertex</th>
+                  <th scope="col">Surface RMS</th>
+                  <th scope="col">Per-vertex RMS</th>
+                  <th scope="col">Hausdorff</th>
+                </tr>
+              </thead>
+              <tbody id="detail-body"></tbody>
+            </table>
+          </div>
+        </details>
       </section>
 
       <section id="merge" aria-labelledby="merge-title">
@@ -294,16 +326,19 @@
             baseline is better on meshes with sharp, flat regions; see the chart.
           </li>
           <li>
-            <strong>Connectivity is not compressed spectrally</strong> and costs about 2.5–3.5 bits per vertex on
-            these meshes, which is more than Edgebreaker-class coders reach.
+            <strong>Connectivity is coded losslessly but simply:</strong> 0.29 bits per vertex on the regular knot,
+            0.72 on the bracket and 3.11 on the irregular creature, where a valence-based coder would do better.
           </li>
           <li>
-            <strong>The browser does not run the codec.</strong> Eigensolves are too slow for the page, so it plays
-            precomputed layer positions.
+            <strong>The browser does not run the codec.</strong> The page plays precomputed layer positions (0.6–1 MB
+            per mesh); the real streams are a few kilobytes. A cold decode in Python takes 0.85–1.31 seconds per mesh,
+            most of it rebuilding the bases before the first layer can be shown.
           </li>
           <li>
-            <strong>The basis is combinatorial.</strong> The decoder only has connectivity, so the codec uses the
-            graph Laplacian; irregular meshes need more coefficients for the same error.
+            <strong>The basis is combinatorial,</strong> because the decoder only has connectivity. Irregular meshes
+            pay for it: the raw marching-cubes creature needs 11.6 bits per vertex for 0.05&nbsp;% error, against
+            5.4 for the tidied one. The opt-in <code>--relax</code> pre-pass brings that to 6.1, but moves vertices
+            along the surface and cannot go below about 0.024&nbsp;% error.
           </li>
           <li>
             Three procedural test meshes are not a corpus. Compressing a 50 GB point cloud into equations is a

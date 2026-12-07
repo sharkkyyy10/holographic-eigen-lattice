@@ -6,6 +6,7 @@ import "@fontsource/ibm-plex-mono/500.css";
 import "./styles.css";
 import { layerLabel } from "./bands";
 import { type Mbb, renderChart, renderLegend, renderTable } from "./chart";
+import { type Detail, renderDetail } from "./detail";
 import { setupMerge } from "./merge/view";
 import { initMotion, motionAllowed } from "./motion";
 import { arrivalTimes, formatBandwidth, layersAt, sliderToBandwidth } from "./viewer/schedule";
@@ -25,6 +26,11 @@ async function loadResults(): Promise<void> {
   renderChart(chart, mbb);
   renderLegend(legend, mbb);
   renderTable(table, mbb);
+  const detailBody = $<HTMLElement>("#detail-body");
+  if (detailBody) {
+    const detail = (await (await fetch("/data/bench_detail.json")).json()) as Detail;
+    renderDetail(detailBody, detail);
+  }
 }
 
 interface Figure {
@@ -68,7 +74,7 @@ async function setupFigure(): Promise<void> {
     readout.dataset.mode = state.mode === 0 ? "features" : "plain";
     readout.textContent =
       `Layer ${layer + 1} of ${s.info[0]?.length ?? 0} (${layerLabel(layer)} per patch) · ` +
-      `${(info.bits / n).toFixed(2)} geometry bits per vertex · ` +
+      `${((info.bits + s.connectivityBits) / n).toFixed(2)} bits per vertex received (whole stream) · ` +
       `RMS error ${info.rmsPct.toFixed(3)} % of the diagonal`;
     layerInput.setAttribute("aria-valuetext", readout.textContent);
     if (holo) {

@@ -1,2289 +1,2669 @@
 {
   "protocol": "holographic-eigen-lattice",
   "generated_by": "hel bench --full --out results/mbb.json",
-  "seconds": 207.3,
-  "budget": "geometry bits per vertex; connectivity reported separately",
+  "seconds": 179.8,
+  "decode_seconds": {
+    "creature": 0.85,
+    "bracket": 1.195,
+    "knot": 1.309
+  },
+  "decode_note": "cold full decode of the step=1/1024 stream, bases rebuilt, best of three",
+  "budget": "bits_per_vertex: whole file (header, connectivity, geometry); geometry_bpv: geometry only",
   "quality": "symmetric RMS and Hausdorff surface distance, percent of bounding-box diagonal",
   "rows": [
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/64",
-      "bits_per_vertex": 0.9646,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.160933,
-      "hausdorff_pct": 1.158882,
-      "vertex_rms_pct": 0.297406,
-      "pinned": 334,
-      "bytes": 3249,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.57001414427157,
-          "rms_pct": 0.8793832745964468
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.669024045261669,
-          "rms_pct": 0.42439757737141115
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.785007072135785,
-          "rms_pct": 0.25132749016545364
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 0.9066478076379066,
-          "rms_pct": 0.17461597328263853
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 0.9561527581329562,
-          "rms_pct": 0.163508122720192
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 0.9646393210749646,
-          "rms_pct": 0.163508122720192
-        }
-      ]
+      "bits_per_vertex": 4.6351,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.180603,
+      "hausdorff_pct": 1.173707,
+      "vertex_rms_pct": 0.516894,
+      "geometry_bpv": 1.3522,
+      "pinned": 477,
+      "bytes": 3277
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/128",
-      "bits_per_vertex": 1.29,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.09213,
-      "hausdorff_pct": 0.520335,
-      "vertex_rms_pct": 0.166756,
-      "pinned": 334,
-      "bytes": 3479,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.6817538896746818,
-          "rms_pct": 0.8668182930599532
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.8048090523338048,
-          "rms_pct": 0.41769461902358374
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.958981612446959,
-          "rms_pct": 0.22320314941296965
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.147100424328147,
-          "rms_pct": 0.12016135571903531
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.2786421499292786,
-          "rms_pct": 0.09540368078436313
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.2899575671852899,
-          "rms_pct": 0.09497076596132029
-        }
-      ]
+      "bits_per_vertex": 5.6337,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.129485,
+      "hausdorff_pct": 0.60047,
+      "vertex_rms_pct": 0.403053,
+      "geometry_bpv": 2.3508,
+      "pinned": 477,
+      "bytes": 3983
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/256",
-      "bits_per_vertex": 1.8161,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.057117,
-      "hausdorff_pct": 0.413905,
-      "vertex_rms_pct": 0.097735,
-      "pinned": 334,
-      "bytes": 3851,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.8500707213578501,
-          "rms_pct": 0.8669293522285841
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.9971711456859972,
-          "rms_pct": 0.41118804011386967
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.190947666195191,
-          "rms_pct": 0.2147235500297801
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.4497878359264498,
-          "rms_pct": 0.10409790212534079
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.7128712871287128,
-          "rms_pct": 0.06437812986226572
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.8161244695898162,
-          "rms_pct": 0.059236543828596305
-        }
-      ]
+      "bits_per_vertex": 8.0283,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.105523,
+      "hausdorff_pct": 0.631701,
+      "vertex_rms_pct": 0.271574,
+      "geometry_bpv": 4.7454,
+      "pinned": 477,
+      "bytes": 5676
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/512",
-      "bits_per_vertex": 2.5248,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.035176,
-      "hausdorff_pct": 0.313108,
-      "vertex_rms_pct": 0.06047,
-      "pinned": 334,
-      "bytes": 4352,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.041018387553041,
-          "rms_pct": 0.8672878587009295
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.2135785007072135,
-          "rms_pct": 0.41249392233330356
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.4497878359264498,
-          "rms_pct": 0.21381941889056033
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.7807637906647809,
-          "rms_pct": 0.10048822580814622
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.16973125884017,
-          "rms_pct": 0.052175945117792576
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 2.5247524752475248,
-          "rms_pct": 0.03731907718622473
-        }
-      ]
+      "bits_per_vertex": 10.7893,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.061051,
+      "hausdorff_pct": 0.389531,
+      "vertex_rms_pct": 0.145316,
+      "geometry_bpv": 7.5064,
+      "pinned": 477,
+      "bytes": 7628
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/1024",
-      "bits_per_vertex": 3.5813,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.022,
-      "hausdorff_pct": 0.257322,
-      "vertex_rms_pct": 0.038637,
-      "pinned": 334,
-      "bytes": 5099,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.2574257425742574,
-          "rms_pct": 0.8668259478190505
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.4568599717114568,
-          "rms_pct": 0.4121648877351541
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.7383309759547383,
-          "rms_pct": 0.21303608689950027
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.144271570014144,
-          "rms_pct": 0.09843328982968745
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.6775106082036775,
-          "rms_pct": 0.048804633470849484
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 3.5813295615275815,
-          "rms_pct": 0.023892034087381633
-        }
-      ]
+      "bits_per_vertex": 13.6775,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.031088,
+      "hausdorff_pct": 0.18516,
+      "vertex_rms_pct": 0.072261,
+      "geometry_bpv": 10.3946,
+      "pinned": 477,
+      "bytes": 9670
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/2048",
-      "bits_per_vertex": 5.1485,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.013695,
-      "hausdorff_pct": 0.171007,
-      "vertex_rms_pct": 0.025222,
-      "pinned": 334,
-      "bytes": 6207,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.4837340876944838,
-          "rms_pct": 0.8666608740294726
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.7086280056577086,
-          "rms_pct": 0.4123991512856859
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.0353606789250356,
-          "rms_pct": 0.21335562480001594
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.519094766619519,
-          "rms_pct": 0.09826076587232735
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.198019801980198,
-          "rms_pct": 0.047565900388575416
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 5.148514851485149,
-          "rms_pct": 0.015277301253696557
-        }
-      ]
+      "bits_per_vertex": 16.7482,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.01573,
+      "hausdorff_pct": 0.084046,
+      "vertex_rms_pct": 0.036425,
+      "geometry_bpv": 13.4653,
+      "pinned": 477,
+      "bytes": 11841
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/4096",
-      "bits_per_vertex": 7.4526,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.007836,
-      "hausdorff_pct": 0.065634,
-      "vertex_rms_pct": 0.015951,
-      "pinned": 334,
-      "bytes": 7836,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.7185289957567185,
-          "rms_pct": 0.8668571938916481
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.9702970297029703,
-          "rms_pct": 0.4116627808418581
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.3422913719943423,
-          "rms_pct": 0.21334934544468667
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.9038189533239036,
-          "rms_pct": 0.09813852412705484
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.7284299858557284,
-          "rms_pct": 0.04794203194313423
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 7.452616690240452,
-          "rms_pct": 0.008775951068860966
-        }
-      ]
+      "bits_per_vertex": 19.8472,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.007821,
+      "hausdorff_pct": 0.045934,
+      "vertex_rms_pct": 0.018121,
+      "geometry_bpv": 16.5644,
+      "pinned": 477,
+      "bytes": 14032
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/8192",
-      "bits_per_vertex": 10.3296,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.003966,
-      "hausdorff_pct": 0.029233,
-      "vertex_rms_pct": 0.008915,
-      "pinned": 334,
-      "bytes": 9870,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.956152758132956,
-          "rms_pct": 0.8667688866441
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.2347949080622347,
-          "rms_pct": 0.41211726372268764
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.6534653465346536,
-          "rms_pct": 0.2133497200014984
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 3.2956152758132955,
-          "rms_pct": 0.0980246599390776
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 4.2687411598302685,
-          "rms_pct": 0.04774098312821209
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 10.32956152758133,
-          "rms_pct": 0.004485068439834382
-        }
-      ]
+      "bits_per_vertex": 22.9562,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.00391,
+      "hausdorff_pct": 0.020717,
+      "vertex_rms_pct": 0.00908,
+      "geometry_bpv": 19.6733,
+      "pinned": 477,
+      "bytes": 16230
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/16384",
-      "bits_per_vertex": 13.3508,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.002001,
-      "hausdorff_pct": 0.011734,
-      "vertex_rms_pct": 0.004569,
-      "pinned": 334,
-      "bytes": 12006,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 2.195190947666195,
-          "rms_pct": 0.8671725854479305
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.500707213578501,
-          "rms_pct": 0.4120395359438589
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.966053748231966,
-          "rms_pct": 0.21330564151929182
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 3.69024045261669,
-          "rms_pct": 0.09807685405823033
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 4.810466760961811,
-          "rms_pct": 0.04768085765512412
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 13.350777934936351,
-          "rms_pct": 0.00228095164358815
-        }
-      ]
+      "bits_per_vertex": 26.0311,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.001971,
+      "hausdorff_pct": 0.010546,
+      "vertex_rms_pct": 0.004541,
+      "geometry_bpv": 22.7482,
+      "pinned": 477,
+      "bytes": 18404
     },
     {
-      "asset": "creature",
-      "method": "ours",
+      "asset": "creature_raw",
+      "method": "stress:ours",
       "setting": "step=1/32768",
-      "bits_per_vertex": 16.4257,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.000999,
-      "hausdorff_pct": 0.00515,
-      "vertex_rms_pct": 0.002294,
-      "pinned": 334,
-      "bytes": 14180,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 2.437057991513437,
-          "rms_pct": 0.8669810862829431
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.7694483734087694,
-          "rms_pct": 0.41188804198636475
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 3.2814710042432815,
-          "rms_pct": 0.21340052061740036
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 4.0862800565770865,
-          "rms_pct": 0.09801079418206204
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 5.353606789250354,
-          "rms_pct": 0.047680338920294774
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 16.425742574257427,
-          "rms_pct": 0.0011447593187417053
-        }
-      ]
+      "bits_per_vertex": 29.1641,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.001003,
+      "hausdorff_pct": 0.004984,
+      "vertex_rms_pct": 0.002273,
+      "geometry_bpv": 25.8812,
+      "pinned": 477,
+      "bytes": 20619
     },
     {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
       "setting": "step=1/64",
-      "bits_per_vertex": 0.867,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.150967,
-      "hausdorff_pct": 1.158882,
-      "vertex_rms_pct": 0.283257,
-      "pinned": 268,
-      "bytes": 3180
+      "bits_per_vertex": 4.4866,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.171413,
+      "hausdorff_pct": 1.173874,
+      "vertex_rms_pct": 0.539629,
+      "geometry_bpv": 1.2037,
+      "pinned": 472,
+      "bytes": 3172
     },
     {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
       "setting": "step=1/128",
-      "bits_per_vertex": 1.1966,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.091291,
-      "hausdorff_pct": 0.764261,
-      "vertex_rms_pct": 0.163391,
-      "pinned": 268,
-      "bytes": 3413
+      "bits_per_vertex": 4.8826,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.101046,
+      "hausdorff_pct": 0.562557,
+      "vertex_rms_pct": 0.451377,
+      "geometry_bpv": 1.5997,
+      "pinned": 472,
+      "bytes": 3452
     },
     {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
       "setting": "step=1/256",
-      "bits_per_vertex": 1.6987,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.057336,
-      "hausdorff_pct": 0.681758,
-      "vertex_rms_pct": 0.098065,
-      "pinned": 268,
-      "bytes": 3768
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/512",
-      "bits_per_vertex": 2.4158,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.035609,
-      "hausdorff_pct": 0.469225,
-      "vertex_rms_pct": 0.06055,
-      "pinned": 268,
-      "bytes": 4275
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 3.4639,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.022663,
-      "hausdorff_pct": 0.286776,
-      "vertex_rms_pct": 0.039421,
-      "pinned": 268,
-      "bytes": 5016
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 5.0863,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.014006,
-      "hausdorff_pct": 0.182563,
-      "vertex_rms_pct": 0.026032,
-      "pinned": 268,
-      "bytes": 6163
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 7.495,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.007802,
-      "hausdorff_pct": 0.049789,
-      "vertex_rms_pct": 0.016376,
-      "pinned": 268,
-      "bytes": 7866
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 10.3833,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.003947,
-      "hausdorff_pct": 0.023256,
-      "vertex_rms_pct": 0.008973,
-      "pinned": 268,
-      "bytes": 9908
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 13.4059,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.001984,
-      "hausdorff_pct": 0.011648,
-      "vertex_rms_pct": 0.004577,
-      "pinned": 268,
-      "bytes": 12045
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 16.505,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.000999,
-      "hausdorff_pct": 0.005682,
-      "vertex_rms_pct": 0.002291,
-      "pinned": 268,
-      "bytes": 14236
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/64",
-      "bits_per_vertex": 1.0453,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.160933,
-      "hausdorff_pct": 1.158882,
-      "vertex_rms_pct": 0.297406,
-      "pinned": 334,
-      "bytes": 3306
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.3932,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.09213,
-      "hausdorff_pct": 0.520335,
-      "vertex_rms_pct": 0.166756,
-      "pinned": 334,
-      "bytes": 3552
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/256",
-      "bits_per_vertex": 1.9434,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.057117,
-      "hausdorff_pct": 0.413905,
-      "vertex_rms_pct": 0.097735,
-      "pinned": 334,
-      "bytes": 3941
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/512",
-      "bits_per_vertex": 2.7511,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.035176,
-      "hausdorff_pct": 0.313108,
-      "vertex_rms_pct": 0.06047,
-      "pinned": 334,
-      "bytes": 4512
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 3.9081,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.022,
-      "hausdorff_pct": 0.257322,
-      "vertex_rms_pct": 0.038637,
-      "pinned": 334,
-      "bytes": 5330
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 5.6662,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.013695,
-      "hausdorff_pct": 0.171007,
-      "vertex_rms_pct": 0.025222,
-      "pinned": 334,
-      "bytes": 6573
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 8.2122,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.007836,
-      "hausdorff_pct": 0.065634,
-      "vertex_rms_pct": 0.015951,
-      "pinned": 334,
-      "bytes": 8373
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 11.2419,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.003966,
-      "hausdorff_pct": 0.029233,
-      "vertex_rms_pct": 0.008915,
-      "pinned": 334,
-      "bytes": 10515
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 14.1853,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.002001,
-      "hausdorff_pct": 0.011734,
-      "vertex_rms_pct": 0.004569,
-      "pinned": 334,
-      "bytes": 12596
-    },
-    {
-      "asset": "creature",
-      "method": "experiment:cacoder",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 17.215,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.000999,
-      "hausdorff_pct": 0.00515,
-      "vertex_rms_pct": 0.002294,
-      "pinned": 334,
-      "bytes": 14738
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=7",
-      "bits_per_vertex": 4.5205,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.141482,
-      "hausdorff_pct": 0.505568,
-      "vertex_rms_pct": 0.322362
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=8",
-      "bits_per_vertex": 6.0339,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.07249,
-      "hausdorff_pct": 0.261805,
-      "vertex_rms_pct": 0.162817
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=9",
-      "bits_per_vertex": 8.2532,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.036473,
-      "hausdorff_pct": 0.130473,
-      "vertex_rms_pct": 0.080833
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=10",
-      "bits_per_vertex": 10.9519,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.01795,
-      "hausdorff_pct": 0.062508,
-      "vertex_rms_pct": 0.040425
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=11",
-      "bits_per_vertex": 13.8274,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.009065,
-      "hausdorff_pct": 0.03193,
-      "vertex_rms_pct": 0.020162
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=12",
-      "bits_per_vertex": 16.8034,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.004522,
-      "hausdorff_pct": 0.015439,
-      "vertex_rms_pct": 0.010108
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=13",
-      "bits_per_vertex": 19.8105,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.00226,
-      "hausdorff_pct": 0.007989,
-      "vertex_rms_pct": 0.005033
-    },
-    {
-      "asset": "creature",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=14",
-      "bits_per_vertex": 22.8402,
-      "connectivity_bpv": 3.4724,
-      "rms_pct": 0.001147,
-      "hausdorff_pct": 0.004043,
-      "vertex_rms_pct": 0.002532
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/64",
-      "bits_per_vertex": 1.3007,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.18022,
-      "hausdorff_pct": 1.220037,
-      "vertex_rms_pct": 0.400245,
-      "pinned": 2031,
-      "bytes": 5300,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.170581440123219,
-          "rms_pct": 0.20173648549071987
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.1952252599152868,
-          "rms_pct": 0.19017060919728795
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.2329611089718906,
-          "rms_pct": 0.18994239304131683
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.2606854062379669,
-          "rms_pct": 0.18806796702555897
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.2884097035040432,
-          "rms_pct": 0.1867744211884692
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.300731613400077,
-          "rms_pct": 0.18807940043667137
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.6511,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.098805,
-      "hausdorff_pct": 0.643093,
-      "vertex_rms_pct": 0.217109,
-      "pinned": 2031,
-      "bytes": 5755,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.359260685406238,
-          "rms_pct": 0.12817443278599305
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.3962264150943395,
-          "rms_pct": 0.11503217131313176
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.4493646515209857,
-          "rms_pct": 0.1102035523855177
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.5171351559491721,
-          "rms_pct": 0.10560593594510206
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.5910666153253754,
-          "rms_pct": 0.10490894196605609
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.6511359260685405,
-          "rms_pct": 0.10500328085561027
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/256",
-      "bits_per_vertex": 2.3088,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.060568,
-      "hausdorff_pct": 0.315948,
-      "vertex_rms_pct": 0.126407,
-      "pinned": 2031,
-      "bytes": 6609,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.6619175972275704,
-          "rms_pct": 0.10851173210438254
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.7142857142857142,
-          "rms_pct": 0.0886724608998509
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.8028494416634577,
-          "rms_pct": 0.0796045109753146
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.9191374663072776,
-          "rms_pct": 0.07125564846374599
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.072391220639199,
-          "rms_pct": 0.064616062695682
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 2.308817866769349,
-          "rms_pct": 0.06465424818845901
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/512",
-      "bits_per_vertex": 3.2368,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.035756,
-      "hausdorff_pct": 0.221509,
-      "vertex_rms_pct": 0.072178,
-      "pinned": 2031,
-      "bytes": 7814,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 2.0038505968425104,
-          "rms_pct": 0.09779747999148654
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.072391220639199,
-          "rms_pct": 0.07466478203630067
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.1871390065460146,
-          "rms_pct": 0.06439220248154608
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.3581055063534846,
-          "rms_pct": 0.053146275122985524
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.6006931074316517,
-          "rms_pct": 0.043248781631141944
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 3.236811705814401,
-          "rms_pct": 0.03842643431592922
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 4.5683,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.021051,
-      "hausdorff_pct": 0.123378,
-      "vertex_rms_pct": 0.041691,
-      "pinned": 2031,
-      "bytes": 9543,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 2.4666923373122835,
-          "rms_pct": 0.091450565997111
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.551405467847516,
-          "rms_pct": 0.06911985445589686
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 2.6969580284944166,
-          "rms_pct": 0.05910049720577548
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.927993839045052,
-          "rms_pct": 0.046634597111148195
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.2853292260300346,
-          "rms_pct": 0.034537885381658515
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 4.568348093954563,
-          "rms_pct": 0.022659833623157388
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 6.2095,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.011931,
-      "hausdorff_pct": 0.077073,
-      "vertex_rms_pct": 0.023991,
-      "pinned": 2031,
-      "bytes": 11674,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 2.8648440508278785,
-          "rms_pct": 0.0928064645216889
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 2.969580284944166,
-          "rms_pct": 0.0691662522381583
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 3.1474778590681556,
-          "rms_pct": 0.058563831281041936
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 3.4424335772044667,
-          "rms_pct": 0.046088999497268926
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.92375818251829,
-          "rms_pct": 0.032590595297888526
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 6.209472468232576,
-          "rms_pct": 0.013041236322221617
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 8.1671,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.006661,
-      "hausdorff_pct": 0.049369,
-      "vertex_rms_pct": 0.013527,
-      "pinned": 2031,
-      "bytes": 14216,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 3.282248748556026,
-          "rms_pct": 0.09198349941496153
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 3.4077782056218715,
-          "rms_pct": 0.06861199520094383
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 3.6249518675394685,
-          "rms_pct": 0.058105418360025904
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 3.98921832884097,
-          "rms_pct": 0.045280011320591076
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 4.59992298806315,
-          "rms_pct": 0.03177843327142533
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 8.167115902964959,
-          "rms_pct": 0.007385405521258757
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 10.496,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.003642,
-      "hausdorff_pct": 0.022502,
-      "vertex_rms_pct": 0.007414,
-      "pinned": 2031,
-      "bytes": 17240,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 3.7081247593376974,
-          "rms_pct": 0.09202822391443888
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 3.855217558721602,
-          "rms_pct": 0.06870631205172092
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 4.110897189064305,
-          "rms_pct": 0.05813069372518862
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 4.544474393530997,
-          "rms_pct": 0.045272746696454286
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 5.29072006160955,
-          "rms_pct": 0.0316370615708538
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 10.495956873315365,
-          "rms_pct": 0.004082527956323722
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 12.9241,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.001917,
-      "hausdorff_pct": 0.012144,
-      "vertex_rms_pct": 0.00392,
-      "pinned": 2031,
-      "bytes": 20393,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 4.087793608009242,
-          "rms_pct": 0.09202105348650833
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 4.254909510974201,
-          "rms_pct": 0.0686946130262133
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 4.550635348479014,
-          "rms_pct": 0.05800675477791287
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 5.0542934154794,
-          "rms_pct": 0.045273424059932205
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 5.936080092414325,
-          "rms_pct": 0.03160187809288369
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 12.924143242202542,
-          "rms_pct": 0.0021511704642676673
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "ours",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 15.5903,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.001004,
-      "hausdorff_pct": 0.007139,
-      "vertex_rms_pct": 0.002052,
-      "pinned": 2031,
-      "bytes": 23855,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 4.532922603003466,
-          "rms_pct": 0.09203699501471078
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 4.722371967654986,
-          "rms_pct": 0.06866965244496347
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 5.056603773584905,
-          "rms_pct": 0.05804464417268674
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 5.631112822487485,
-          "rms_pct": 0.04524345215184512
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 6.649980747015787,
-          "rms_pct": 0.0315946664169637
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 15.590296495956874,
-          "rms_pct": 0.001133736711278165
-        }
-      ]
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/64",
-      "bits_per_vertex": 0.8571,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.164567,
-      "hausdorff_pct": 1.049425,
-      "vertex_rms_pct": 0.337654,
-      "pinned": 678,
-      "bytes": 4724
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.2699,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.102102,
-      "hausdorff_pct": 0.547366,
-      "vertex_rms_pct": 0.214391,
-      "pinned": 678,
-      "bytes": 5260
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/256",
-      "bits_per_vertex": 2.0092,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.064054,
-      "hausdorff_pct": 0.351952,
-      "vertex_rms_pct": 0.144936,
-      "pinned": 678,
-      "bytes": 6220
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/512",
-      "bits_per_vertex": 3.3654,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.042884,
-      "hausdorff_pct": 0.276817,
-      "vertex_rms_pct": 0.098115,
-      "pinned": 678,
-      "bytes": 7981
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 5.444,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.027285,
-      "hausdorff_pct": 0.137587,
-      "vertex_rms_pct": 0.059868,
-      "pinned": 678,
-      "bytes": 10680
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 7.9245,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.014796,
-      "hausdorff_pct": 0.084235,
-      "vertex_rms_pct": 0.032925,
-      "pinned": 678,
-      "bytes": 13901
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 10.6839,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.008026,
-      "hausdorff_pct": 0.066512,
-      "vertex_rms_pct": 0.017518,
-      "pinned": 678,
-      "bytes": 17484
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 13.6627,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.004196,
-      "hausdorff_pct": 0.024761,
-      "vertex_rms_pct": 0.009066,
-      "pinned": 678,
-      "bytes": 21352
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 16.643,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.002104,
-      "hausdorff_pct": 0.011175,
-      "vertex_rms_pct": 0.004585,
-      "pinned": 678,
-      "bytes": 25222
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 19.6635,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.00104,
-      "hausdorff_pct": 0.004831,
-      "vertex_rms_pct": 0.002286,
-      "pinned": 678,
-      "bytes": 29144
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/64",
-      "bits_per_vertex": 1.3462,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.18022,
-      "hausdorff_pct": 1.220037,
-      "vertex_rms_pct": 0.400245,
-      "pinned": 2031,
-      "bytes": 5359
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.7459,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.098805,
-      "hausdorff_pct": 0.643093,
-      "vertex_rms_pct": 0.217109,
-      "pinned": 2031,
-      "bytes": 5878
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/256",
-      "bits_per_vertex": 2.5252,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.060568,
-      "hausdorff_pct": 0.315948,
-      "vertex_rms_pct": 0.126407,
-      "pinned": 2031,
-      "bytes": 6890
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/512",
-      "bits_per_vertex": 3.6581,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.035756,
-      "hausdorff_pct": 0.221509,
-      "vertex_rms_pct": 0.072178,
-      "pinned": 2031,
-      "bytes": 8361
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 5.2507,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.021051,
-      "hausdorff_pct": 0.123378,
-      "vertex_rms_pct": 0.041691,
-      "pinned": 2031,
-      "bytes": 10429
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 7.1752,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.011931,
-      "hausdorff_pct": 0.077073,
-      "vertex_rms_pct": 0.023991,
-      "pinned": 2031,
-      "bytes": 12928
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 9.3777,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.006661,
-      "hausdorff_pct": 0.049369,
-      "vertex_rms_pct": 0.013527,
-      "pinned": 2031,
-      "bytes": 15788
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 11.8883,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.003642,
-      "hausdorff_pct": 0.022502,
-      "vertex_rms_pct": 0.007414,
-      "pinned": 2031,
-      "bytes": 19048
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 14.4413,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.001917,
-      "hausdorff_pct": 0.012144,
-      "vertex_rms_pct": 0.00392,
-      "pinned": 2031,
-      "bytes": 22363
-    },
-    {
-      "asset": "bracket",
-      "method": "experiment:cacoder",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 17.2268,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.001004,
-      "hausdorff_pct": 0.007139,
-      "vertex_rms_pct": 0.002052,
-      "pinned": 2031,
-      "bytes": 25980
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=7",
-      "bits_per_vertex": 4.1879,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.114613,
-      "hausdorff_pct": 0.440401,
-      "vertex_rms_pct": 0.265953
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=8",
-      "bits_per_vertex": 4.3204,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.061682,
-      "hausdorff_pct": 0.218282,
-      "vertex_rms_pct": 0.132447
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=9",
-      "bits_per_vertex": 5.082,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.030522,
-      "hausdorff_pct": 0.105798,
-      "vertex_rms_pct": 0.066085
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=10",
-      "bits_per_vertex": 5.253,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.015595,
-      "hausdorff_pct": 0.05244,
-      "vertex_rms_pct": 0.03307
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=11",
-      "bits_per_vertex": 5.608,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.007899,
-      "hausdorff_pct": 0.025759,
-      "vertex_rms_pct": 0.016548
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=12",
-      "bits_per_vertex": 6.4621,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.003905,
-      "hausdorff_pct": 0.013111,
-      "vertex_rms_pct": 0.008264
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=13",
-      "bits_per_vertex": 7.2584,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.001895,
-      "hausdorff_pct": 0.006737,
-      "vertex_rms_pct": 0.004129
-    },
-    {
-      "asset": "bracket",
-      "method": "baseline:quantize_entropy",
-      "setting": "bits=14",
-      "bits_per_vertex": 7.0489,
-      "connectivity_bpv": 2.6946,
-      "rms_pct": 0.000961,
-      "hausdorff_pct": 0.003416,
-      "vertex_rms_pct": 0.002063
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/64",
-      "bits_per_vertex": 0.7806,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.118663,
-      "hausdorff_pct": 1.003781,
-      "vertex_rms_pct": 0.214053,
-      "pinned": 96,
-      "bytes": 2487,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.275,
-          "rms_pct": 3.5419950360239434
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.3638888888888889,
-          "rms_pct": 3.35405590557529
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.5972222222222222,
-          "rms_pct": 0.2853163133257124
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 0.7194444444444444,
-          "rms_pct": 0.13368190095494878
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 0.7722222222222223,
-          "rms_pct": 0.12066532468596634
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 0.7805555555555556,
-          "rms_pct": 0.12066532468596634
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.0,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.067184,
-      "hausdorff_pct": 0.532056,
-      "vertex_rms_pct": 0.116226,
-      "pinned": 96,
-      "bytes": 2645,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.31527777777777777,
-          "rms_pct": 3.547513037576967
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.425,
-          "rms_pct": 3.360246655169926
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.7,
-          "rms_pct": 0.2701748440483579
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 0.8736111111111111,
-          "rms_pct": 0.09782403965028072
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 0.9875,
-          "rms_pct": 0.0689549576282705
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.0,
-          "rms_pct": 0.06875890066134091
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/256",
-      "bits_per_vertex": 1.3292,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.037104,
-      "hausdorff_pct": 0.27232,
-      "vertex_rms_pct": 0.066242,
-      "pinned": 96,
-      "bytes": 2882,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.375,
-          "rms_pct": 3.5475871365727474
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.5083333333333333,
-          "rms_pct": 3.3568963464216934
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.8291666666666667,
-          "rms_pct": 0.2654415139776432
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.0569444444444445,
-          "rms_pct": 0.08180571537609205
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.2583333333333333,
-          "rms_pct": 0.04173605847723857
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.3291666666666666,
-          "rms_pct": 0.038283904487013055
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/512",
-      "bits_per_vertex": 1.7444,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.022546,
-      "hausdorff_pct": 0.175886,
-      "vertex_rms_pct": 0.039435,
-      "pinned": 96,
-      "bytes": 3181,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.45,
-          "rms_pct": 3.5495392124255787
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.6055555555555555,
-          "rms_pct": 3.3585903191724027
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 0.9708333333333333,
-          "rms_pct": 0.2664722565700956
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.2638888888888888,
-          "rms_pct": 0.07995275033889312
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.5680555555555555,
-          "rms_pct": 0.03254139028567437
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 1.7444444444444445,
-          "rms_pct": 0.02349835818465813
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 2.3528,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.013154,
-      "hausdorff_pct": 0.111269,
-      "vertex_rms_pct": 0.023944,
-      "pinned": 96,
-      "bytes": 3619,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.5361111111111111,
-          "rms_pct": 3.5506568278304758
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.7166666666666667,
-          "rms_pct": 3.362126465373854
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.1277777777777778,
-          "rms_pct": 0.26750620268660824
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.4944444444444445,
-          "rms_pct": 0.07985441856673116
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 1.9236111111111112,
-          "rms_pct": 0.02919382355043257
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 2.352777777777778,
-          "rms_pct": 0.013831064527265947
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 3.1528,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.007813,
-      "hausdorff_pct": 0.068032,
-      "vertex_rms_pct": 0.014363,
-      "pinned": 96,
-      "bytes": 4195,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.6291666666666667,
-          "rms_pct": 3.5503421731395224
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.8347222222222223,
-          "rms_pct": 3.363947692677305
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.2902777777777779,
-          "rms_pct": 0.26679529741775176
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.7361111111111112,
-          "rms_pct": 0.0795178555085142
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.2944444444444443,
-          "rms_pct": 0.02813472810419083
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 3.1527777777777777,
-          "rms_pct": 0.008332338348101893
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 4.2431,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.004342,
-      "hausdorff_pct": 0.041437,
-      "vertex_rms_pct": 0.008471,
-      "pinned": 96,
-      "bytes": 4980,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.7208333333333333,
-          "rms_pct": 3.5504433226456604
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 0.9527777777777777,
-          "rms_pct": 3.3638540305954026
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.4541666666666666,
-          "rms_pct": 0.2671082981707464
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 1.976388888888889,
-          "rms_pct": 0.07965328873433028
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 2.672222222222222,
-          "rms_pct": 0.028062688763820887
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 4.243055555555555,
-          "rms_pct": 0.0046655441133599505
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 5.6097,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.002484,
-      "hausdorff_pct": 0.024291,
-      "vertex_rms_pct": 0.004993,
-      "pinned": 96,
-      "bytes": 5964,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.8208333333333333,
-          "rms_pct": 3.5503272417825844
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.0791666666666666,
-          "rms_pct": 3.362155064032737
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.6263888888888889,
-          "rms_pct": 0.26702042286880423
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.227777777777778,
-          "rms_pct": 0.07935976188707651
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.061111111111111,
-          "rms_pct": 0.027855562577302574
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 5.6097222222222225,
-          "rms_pct": 0.0026925691397719203
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 7.2944,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.001401,
-      "hausdorff_pct": 0.0114,
-      "vertex_rms_pct": 0.002904,
-      "pinned": 96,
-      "bytes": 7177,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 0.9166666666666666,
-          "rms_pct": 3.550315790464643
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.2013888888888888,
-          "rms_pct": 3.362239614492296
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.7944444444444445,
-          "rms_pct": 0.2669906625136226
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.473611111111111,
-          "rms_pct": 0.07934377184233905
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.451388888888889,
-          "rms_pct": 0.027852859554061114
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 7.294444444444444,
-          "rms_pct": 0.0015445548901289643
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "ours",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 9.3403,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.000769,
-      "hausdorff_pct": 0.007966,
-      "vertex_rms_pct": 0.001661,
-      "pinned": 96,
-      "bytes": 8650,
-      "progressive": [
-        {
-          "layers": 1,
-          "bits_per_vertex": 1.0180555555555555,
-          "rms_pct": 3.5503524661886434
-        },
-        {
-          "layers": 2,
-          "bits_per_vertex": 1.3291666666666666,
-          "rms_pct": 3.3621655101649877
-        },
-        {
-          "layers": 3,
-          "bits_per_vertex": 1.9680555555555554,
-          "rms_pct": 0.2669604111941952
-        },
-        {
-          "layers": 4,
-          "bits_per_vertex": 2.725,
-          "rms_pct": 0.07933496757655471
-        },
-        {
-          "layers": 5,
-          "bits_per_vertex": 3.852777777777778,
-          "rms_pct": 0.02784220184423068
-        },
-        {
-          "layers": 6,
-          "bits_per_vertex": 9.340277777777779,
-          "rms_pct": 0.0008519070091474917
-        }
-      ]
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/64",
-      "bits_per_vertex": 0.7542,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.118663,
-      "hausdorff_pct": 1.003781,
-      "vertex_rms_pct": 0.214053,
-      "pinned": 96,
-      "bytes": 2468
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/128",
-      "bits_per_vertex": 0.9736,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.067184,
-      "hausdorff_pct": 0.532056,
-      "vertex_rms_pct": 0.116226,
-      "pinned": 96,
-      "bytes": 2626
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/256",
-      "bits_per_vertex": 1.3028,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.037104,
-      "hausdorff_pct": 0.27232,
-      "vertex_rms_pct": 0.066242,
-      "pinned": 96,
-      "bytes": 2863
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/512",
-      "bits_per_vertex": 1.7181,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.022546,
-      "hausdorff_pct": 0.175886,
-      "vertex_rms_pct": 0.039435,
-      "pinned": 96,
-      "bytes": 3162
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 2.3264,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.013154,
-      "hausdorff_pct": 0.111269,
-      "vertex_rms_pct": 0.023944,
-      "pinned": 96,
-      "bytes": 3600
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/2048",
-      "bits_per_vertex": 3.125,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.007813,
-      "hausdorff_pct": 0.068032,
-      "vertex_rms_pct": 0.014363,
-      "pinned": 96,
-      "bytes": 4175
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/4096",
-      "bits_per_vertex": 4.2167,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.004342,
-      "hausdorff_pct": 0.041437,
-      "vertex_rms_pct": 0.008471,
-      "pinned": 96,
-      "bytes": 4961
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/8192",
-      "bits_per_vertex": 5.5819,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.002484,
-      "hausdorff_pct": 0.024291,
-      "vertex_rms_pct": 0.004993,
-      "pinned": 96,
-      "bytes": 5944
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/16384",
-      "bits_per_vertex": 7.2681,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.001401,
-      "hausdorff_pct": 0.0114,
-      "vertex_rms_pct": 0.002904,
-      "pinned": 96,
-      "bytes": 7158
-    },
-    {
-      "asset": "knot",
-      "method": "baseline:spectral_no_features",
-      "setting": "step=1/32768",
-      "bits_per_vertex": 9.3139,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.000769,
-      "hausdorff_pct": 0.007966,
-      "vertex_rms_pct": 0.001661,
-      "pinned": 96,
-      "bytes": 8631
-    },
-    {
-      "asset": "knot",
-      "method": "experiment:cacoder",
-      "setting": "step=1/64",
-      "bits_per_vertex": 0.8958,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.118663,
-      "hausdorff_pct": 1.003781,
-      "vertex_rms_pct": 0.214053,
-      "pinned": 96,
-      "bytes": 2570
-    },
-    {
-      "asset": "knot",
-      "method": "experiment:cacoder",
-      "setting": "step=1/128",
-      "bits_per_vertex": 1.15,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.067184,
-      "hausdorff_pct": 0.532056,
-      "vertex_rms_pct": 0.116226,
-      "pinned": 96,
-      "bytes": 2753
-    },
-    {
-      "asset": "knot",
-      "method": "experiment:cacoder",
-      "setting": "step=1/256",
-      "bits_per_vertex": 1.5444,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.037104,
-      "hausdorff_pct": 0.27232,
-      "vertex_rms_pct": 0.066242,
-      "pinned": 96,
-      "bytes": 3037
-    },
-    {
-      "asset": "knot",
-      "method": "experiment:cacoder",
-      "setting": "step=1/512",
-      "bits_per_vertex": 2.0444,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.022546,
-      "hausdorff_pct": 0.175886,
-      "vertex_rms_pct": 0.039435,
-      "pinned": 96,
-      "bytes": 3397
-    },
-    {
-      "asset": "knot",
-      "method": "experiment:cacoder",
-      "setting": "step=1/1024",
-      "bits_per_vertex": 2.7681,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.013154,
-      "hausdorff_pct": 0.111269,
-      "vertex_rms_pct": 0.023944,
-      "pinned": 96,
+      "bits_per_vertex": 5.5417,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.062052,
+      "hausdorff_pct": 0.391458,
+      "vertex_rms_pct": 0.414894,
+      "geometry_bpv": 2.2588,
+      "pinned": 472,
       "bytes": 3918
     },
     {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/512",
+      "bits_per_vertex": 6.4455,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.042642,
+      "hausdorff_pct": 0.264558,
+      "vertex_rms_pct": 0.397252,
+      "geometry_bpv": 3.1627,
+      "pinned": 472,
+      "bytes": 4557
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 7.8571,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.032453,
+      "hausdorff_pct": 0.215457,
+      "vertex_rms_pct": 0.388723,
+      "geometry_bpv": 4.5743,
+      "pinned": 472,
+      "bytes": 5555
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 9.9392,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.026773,
+      "hausdorff_pct": 0.188376,
+      "vertex_rms_pct": 0.381729,
+      "geometry_bpv": 6.6563,
+      "pinned": 472,
+      "bytes": 7027
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 12.6421,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.02425,
+      "hausdorff_pct": 0.177648,
+      "vertex_rms_pct": 0.378751,
+      "geometry_bpv": 9.3593,
+      "pinned": 472,
+      "bytes": 8938
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 15.6365,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.023385,
+      "hausdorff_pct": 0.183278,
+      "vertex_rms_pct": 0.378078,
+      "geometry_bpv": 12.3536,
+      "pinned": 472,
+      "bytes": 11055
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 18.6902,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.023169,
+      "hausdorff_pct": 0.186007,
+      "vertex_rms_pct": 0.377806,
+      "geometry_bpv": 15.4074,
+      "pinned": 472,
+      "bytes": 13214
+    },
+    {
+      "asset": "creature_raw",
+      "method": "stress:ours_relax",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 21.8091,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.023039,
+      "hausdorff_pct": 0.182473,
+      "vertex_rms_pct": 0.377799,
+      "geometry_bpv": 18.5262,
+      "pinned": 472,
+      "bytes": 15419
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/64",
+      "bits_per_vertex": 4.3366,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.164537,
+      "hausdorff_pct": 1.130289,
+      "vertex_rms_pct": 0.302419,
+      "geometry_bpv": 1.0537,
+      "pinned": 371,
+      "bytes": 3066,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.8896746817538896,
+          "rms_pct": 0.7481247646656947
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 3.994342291371994,
+          "rms_pct": 0.4200256675127822
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.121640735502122,
+          "rms_pct": 0.2433154267900243
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.258840169731259,
+          "rms_pct": 0.17540080024838148
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 4.316831683168317,
+          "rms_pct": 0.16763133760802898
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 4.336633663366337,
+          "rms_pct": 0.16763133760802895
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/128",
+      "bits_per_vertex": 4.6322,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.091273,
+      "hausdorff_pct": 0.594079,
+      "vertex_rms_pct": 0.165074,
+      "geometry_bpv": 1.3494,
+      "pinned": 371,
+      "bytes": 3275,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.973125884016973,
+          "rms_pct": 0.7342334648426742
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.1004243281471,
+          "rms_pct": 0.4009837954129298
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.265912305516266,
+          "rms_pct": 0.21495909144237732
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.455445544554456,
+          "rms_pct": 0.11807328159945095
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 4.602545968882603,
+          "rms_pct": 0.09412774704597539
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 4.632248939179632,
+          "rms_pct": 0.09386175928102103
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/256",
+      "bits_per_vertex": 5.1457,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.057981,
+      "hausdorff_pct": 0.449324,
+      "vertex_rms_pct": 0.098878,
+      "geometry_bpv": 1.8628,
+      "pinned": 371,
+      "bytes": 3638,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 4.147100424328147,
+          "rms_pct": 0.7318217108034742
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.297029702970297,
+          "rms_pct": 0.39717331871976663
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.503536067892504,
+          "rms_pct": 0.2070538942589379
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.763790664780764,
+          "rms_pct": 0.10340378795761666
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 5.025459688826025,
+          "rms_pct": 0.06511403715875853
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 5.145685997171146,
+          "rms_pct": 0.06001838164359643
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/512",
+      "bits_per_vertex": 5.8868,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.035836,
+      "hausdorff_pct": 0.28435,
+      "vertex_rms_pct": 0.060969,
+      "geometry_bpv": 2.604,
+      "pinned": 371,
+      "bytes": 4162,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 4.3507779349363505,
+          "rms_pct": 0.7321537660497779
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.526166902404526,
+          "rms_pct": 0.3967708592286288
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.775106082036775,
+          "rms_pct": 0.20568905008755167
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 5.11032531824611,
+          "rms_pct": 0.09814544602042352
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 5.514851485148514,
+          "rms_pct": 0.05294152431619702
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 5.8868458274398865,
+          "rms_pct": 0.03768574676244141
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 6.9844,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.021968,
+      "hausdorff_pct": 0.250769,
+      "vertex_rms_pct": 0.038688,
+      "geometry_bpv": 3.7016,
+      "pinned": 371,
+      "bytes": 4938,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 4.601131541725601,
+          "rms_pct": 0.732931416488721
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.801980198019802,
+          "rms_pct": 0.39520315596335
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 5.093352192362094,
+          "rms_pct": 0.2040828204054932
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 5.5049504950495045,
+          "rms_pct": 0.0954660635824616
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 6.041018387553041,
+          "rms_pct": 0.048981792977983364
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 6.984441301272985,
+          "rms_pct": 0.023786269228981544
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 8.5615,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.013728,
+      "hausdorff_pct": 0.128991,
+      "vertex_rms_pct": 0.025237,
+      "geometry_bpv": 5.2786,
+      "pinned": 371,
+      "bytes": 6053,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 4.85997171145686,
+          "rms_pct": 0.732902677130288
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 5.0862800565770865,
+          "rms_pct": 0.39571106404503825
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 5.4229137199434225,
+          "rms_pct": 0.20487541173106133
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 5.912305516265913,
+          "rms_pct": 0.09503373991553321
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 6.596888260254597,
+          "rms_pct": 0.048258214205841206
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 8.561527581329562,
+          "rms_pct": 0.015202379424740899
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 10.8883,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.007706,
+      "hausdorff_pct": 0.05642,
+      "vertex_rms_pct": 0.015849,
+      "geometry_bpv": 7.6054,
+      "pinned": 371,
+      "bytes": 7698,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 5.101838755304102,
+          "rms_pct": 0.7324928497801365
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 5.355021216407355,
+          "rms_pct": 0.39581854431160607
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 5.736916548797737,
+          "rms_pct": 0.2047275285475212
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 6.302687411598303,
+          "rms_pct": 0.09497615406296175
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 7.134370579915134,
+          "rms_pct": 0.048121780088799825
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 10.888260254596888,
+          "rms_pct": 0.008686796939411878
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 13.7129,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.004015,
+      "hausdorff_pct": 0.020573,
+      "vertex_rms_pct": 0.008807,
+      "geometry_bpv": 10.43,
+      "pinned": 371,
+      "bytes": 9695,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 5.3507779349363505,
+          "rms_pct": 0.7325178265480701
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 5.62942008486563,
+          "rms_pct": 0.395742041953087
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 6.057991513437058,
+          "rms_pct": 0.20469130054221363
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 6.7043847241867045,
+          "rms_pct": 0.09511865428620533
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 7.681753889674682,
+          "rms_pct": 0.048023585024166086
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 13.712871287128714,
+          "rms_pct": 0.004559825499575807
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 16.7157,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.001984,
+      "hausdorff_pct": 0.011038,
+      "vertex_rms_pct": 0.004565,
+      "geometry_bpv": 13.4328,
+      "pinned": 371,
+      "bytes": 11818,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 5.591230551626591,
+          "rms_pct": 0.7326901513646009
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 5.896746817538896,
+          "rms_pct": 0.39589732766993313
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 6.371994342291372,
+          "rms_pct": 0.20481193361871508
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 7.099009900990099,
+          "rms_pct": 0.0948903522597109
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 8.224893917963225,
+          "rms_pct": 0.04798124265265303
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 16.715700141442717,
+          "rms_pct": 0.0022556803029530137
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "ours",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 19.802,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.000985,
+      "hausdorff_pct": 0.005101,
+      "vertex_rms_pct": 0.002279,
+      "geometry_bpv": 16.5191,
+      "pinned": 371,
+      "bytes": 14000,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 5.847241867043847,
+          "rms_pct": 0.7326738817994376
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 6.179632248939179,
+          "rms_pct": 0.3958552129918796
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 6.7001414427157,
+          "rms_pct": 0.20475628632373755
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 7.507779349363508,
+          "rms_pct": 0.0949452108526886
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 8.783592644978784,
+          "rms_pct": 0.04799526637661575
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 19.801980198019802,
+          "rms_pct": 0.001121985530098945
+        }
+      ]
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/64",
+      "bits_per_vertex": 4.2277,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.163505,
+      "hausdorff_pct": 1.130289,
+      "vertex_rms_pct": 0.294506,
+      "geometry_bpv": 0.9448,
+      "pinned": 306,
+      "bytes": 2989
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/128",
+      "bits_per_vertex": 4.5361,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.094499,
+      "hausdorff_pct": 0.835046,
+      "vertex_rms_pct": 0.165789,
+      "geometry_bpv": 1.2532,
+      "pinned": 306,
+      "bytes": 3207
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/256",
+      "bits_per_vertex": 5.0622,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.05688,
+      "hausdorff_pct": 0.689419,
+      "vertex_rms_pct": 0.099181,
+      "geometry_bpv": 1.7793,
+      "pinned": 306,
+      "bytes": 3579
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/512",
+      "bits_per_vertex": 5.7723,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.036058,
+      "hausdorff_pct": 0.460175,
+      "vertex_rms_pct": 0.061213,
+      "geometry_bpv": 2.4894,
+      "pinned": 306,
+      "bytes": 4081
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 6.8515,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.022905,
+      "hausdorff_pct": 0.29989,
+      "vertex_rms_pct": 0.039486,
+      "geometry_bpv": 3.5686,
+      "pinned": 306,
+      "bytes": 4844
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 8.512,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.013847,
+      "hausdorff_pct": 0.149127,
+      "vertex_rms_pct": 0.026003,
+      "geometry_bpv": 5.2291,
+      "pinned": 306,
+      "bytes": 6018
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 10.8897,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.007749,
+      "hausdorff_pct": 0.045502,
+      "vertex_rms_pct": 0.016315,
+      "geometry_bpv": 7.6068,
+      "pinned": 306,
+      "bytes": 7699
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 13.7836,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.003944,
+      "hausdorff_pct": 0.025132,
+      "vertex_rms_pct": 0.008923,
+      "geometry_bpv": 10.5007,
+      "pinned": 306,
+      "bytes": 9745
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 16.7638,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.002013,
+      "hausdorff_pct": 0.010029,
+      "vertex_rms_pct": 0.004608,
+      "geometry_bpv": 13.4809,
+      "pinned": 306,
+      "bytes": 11852
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 19.8472,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.000989,
+      "hausdorff_pct": 0.00524,
+      "vertex_rms_pct": 0.002294,
+      "geometry_bpv": 16.5644,
+      "pinned": 306,
+      "bytes": 14032
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/64",
+      "bits_per_vertex": 4.4088,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.164537,
+      "hausdorff_pct": 1.130289,
+      "vertex_rms_pct": 0.302419,
+      "geometry_bpv": 1.1259,
+      "pinned": 371,
+      "bytes": 3117
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/128",
+      "bits_per_vertex": 4.7327,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.091273,
+      "hausdorff_pct": 0.594079,
+      "vertex_rms_pct": 0.165074,
+      "geometry_bpv": 1.4498,
+      "pinned": 371,
+      "bytes": 3346
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/256",
+      "bits_per_vertex": 5.2815,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.057981,
+      "hausdorff_pct": 0.449324,
+      "vertex_rms_pct": 0.098878,
+      "geometry_bpv": 1.9986,
+      "pinned": 371,
+      "bytes": 3734
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/512",
+      "bits_per_vertex": 6.1047,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.035836,
+      "hausdorff_pct": 0.28435,
+      "vertex_rms_pct": 0.060969,
+      "geometry_bpv": 2.8218,
+      "pinned": 371,
+      "bytes": 4316
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 7.3225,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.021968,
+      "hausdorff_pct": 0.250769,
+      "vertex_rms_pct": 0.038688,
+      "geometry_bpv": 4.0396,
+      "pinned": 371,
+      "bytes": 5177
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 9.0778,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.013728,
+      "hausdorff_pct": 0.128991,
+      "vertex_rms_pct": 0.025237,
+      "geometry_bpv": 5.7949,
+      "pinned": 371,
+      "bytes": 6418
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 11.6987,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.007706,
+      "hausdorff_pct": 0.05642,
+      "vertex_rms_pct": 0.015849,
+      "geometry_bpv": 8.4158,
+      "pinned": 371,
+      "bytes": 8271
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 14.6577,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.004015,
+      "hausdorff_pct": 0.020573,
+      "vertex_rms_pct": 0.008807,
+      "geometry_bpv": 11.3748,
+      "pinned": 371,
+      "bytes": 10363
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 17.5771,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.001984,
+      "hausdorff_pct": 0.011038,
+      "vertex_rms_pct": 0.004565,
+      "geometry_bpv": 14.2942,
+      "pinned": 371,
+      "bytes": 12427
+    },
+    {
+      "asset": "creature",
+      "method": "experiment:cacoder",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 20.6393,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.000985,
+      "hausdorff_pct": 0.005101,
+      "vertex_rms_pct": 0.002279,
+      "geometry_bpv": 17.3564,
+      "pinned": 371,
+      "bytes": 14592
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=7",
+      "bits_per_vertex": 7.6846,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.141271,
+      "hausdorff_pct": 0.505568,
+      "vertex_rms_pct": 0.322362,
+      "geometry_bpv": 4.5375
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=8",
+      "bits_per_vertex": 9.1782,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.072601,
+      "hausdorff_pct": 0.261805,
+      "vertex_rms_pct": 0.162817,
+      "geometry_bpv": 6.0311
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=9",
+      "bits_per_vertex": 11.4017,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.036415,
+      "hausdorff_pct": 0.130473,
+      "vertex_rms_pct": 0.080833,
+      "geometry_bpv": 8.2546
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=10",
+      "bits_per_vertex": 14.1004,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.017987,
+      "hausdorff_pct": 0.062508,
+      "vertex_rms_pct": 0.040425,
+      "geometry_bpv": 10.9533
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=11",
+      "bits_per_vertex": 16.9943,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.00908,
+      "hausdorff_pct": 0.03193,
+      "vertex_rms_pct": 0.020162,
+      "geometry_bpv": 13.8472
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=12",
+      "bits_per_vertex": 19.9859,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.004528,
+      "hausdorff_pct": 0.015439,
+      "vertex_rms_pct": 0.010108,
+      "geometry_bpv": 16.8388
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=13",
+      "bits_per_vertex": 23.0,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.002274,
+      "hausdorff_pct": 0.007989,
+      "vertex_rms_pct": 0.005033,
+      "geometry_bpv": 19.8529
+    },
+    {
+      "asset": "creature",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=14",
+      "bits_per_vertex": 26.0368,
+      "connectivity_bpv": 3.1132,
+      "rms_pct": 0.001146,
+      "hausdorff_pct": 0.004043,
+      "vertex_rms_pct": 0.002532,
+      "geometry_bpv": 22.8897
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/64",
+      "bits_per_vertex": 2.2133,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.178199,
+      "hausdorff_pct": 1.220037,
+      "vertex_rms_pct": 0.400691,
+      "geometry_bpv": 1.3955,
+      "pinned": 2031,
+      "bytes": 2874,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 2.059299191374663,
+          "rms_pct": 0.19922425279791556
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 2.0908740854832497,
+          "rms_pct": 0.18921925720543709
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.1278398151713516,
+          "rms_pct": 0.18768485219656522
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.1648055448594534,
+          "rms_pct": 0.18612328532528144
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.197150558336542,
+          "rms_pct": 0.18626838194764558
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 2.2133230650750866,
+          "rms_pct": 0.18596954524162296
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/128",
+      "bits_per_vertex": 2.506,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.099607,
+      "hausdorff_pct": 0.643093,
+      "vertex_rms_pct": 0.217549,
+      "geometry_bpv": 1.6881,
+      "pinned": 2031,
+      "bytes": 3254,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 2.187909125914517,
+          "rms_pct": 0.12965228126062497
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 2.2333461686561416,
+          "rms_pct": 0.11364076615159029
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.293415479399307,
+          "rms_pct": 0.11022211758350232
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.3619561031959955,
+          "rms_pct": 0.10669562577682513
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.438197920677705,
+          "rms_pct": 0.10566743033811957
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 2.5059684251058916,
+          "rms_pct": 0.10623573521345714
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/256",
+      "bits_per_vertex": 3.052,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.061362,
+      "hausdorff_pct": 0.394664,
+      "vertex_rms_pct": 0.127025,
+      "geometry_bpv": 2.2341,
+      "pinned": 2031,
+      "bytes": 3963,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 2.3827493261455523,
+          "rms_pct": 0.10433122781579807
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 2.444358875625722,
+          "rms_pct": 0.08653474655628507
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.533692722371968,
+          "rms_pct": 0.07934455166532045
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.6484405082787834,
+          "rms_pct": 0.07145400871777112
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.8009241432422027,
+          "rms_pct": 0.0655822428664353
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 3.051983057373893,
+          "rms_pct": 0.0654461098915224
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/512",
+      "bits_per_vertex": 3.8514,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.03611,
+      "hausdorff_pct": 0.220583,
+      "vertex_rms_pct": 0.072366,
+      "geometry_bpv": 3.0335,
+      "pinned": 2031,
+      "bytes": 5001,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 2.5745090489025797,
+          "rms_pct": 0.09452649149250715
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 2.6515209857527915,
+          "rms_pct": 0.07271892122699511
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.771659607239122,
+          "rms_pct": 0.06452141337868017
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.942626107046592,
+          "rms_pct": 0.053039871053041365
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 3.189834424335772,
+          "rms_pct": 0.04378244430347602
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 3.851366961879091,
+          "rms_pct": 0.03844304586007537
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 5.0828,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.020836,
+      "hausdorff_pct": 0.178657,
+      "vertex_rms_pct": 0.042099,
+      "geometry_bpv": 4.2649,
+      "pinned": 2031,
+      "bytes": 6600,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 2.9249133615710434,
+          "rms_pct": 0.09011750014212681
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 3.019638043896804,
+          "rms_pct": 0.0672369589531864
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 3.170581440123219,
+          "rms_pct": 0.05854809617228471
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 3.3993068925683483,
+          "rms_pct": 0.04618443248189328
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 3.757412398921833,
+          "rms_pct": 0.0350702413577746
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 5.0827878321139774,
+          "rms_pct": 0.022600140631028613
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 6.6199,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.011858,
+      "hausdorff_pct": 0.089627,
+      "vertex_rms_pct": 0.024349,
+      "geometry_bpv": 5.8021,
+      "pinned": 2031,
+      "bytes": 8596,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.194455140546785,
+          "rms_pct": 0.09022752739290497
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 3.3107431651906047,
+          "rms_pct": 0.06735688470374737
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 3.4978821717366193,
+          "rms_pct": 0.058538184464133086
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 3.7928378898729305,
+          "rms_pct": 0.045725469525508225
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 4.274932614555256,
+          "rms_pct": 0.03322174382094083
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 6.619946091644205,
+          "rms_pct": 0.013015170847506998
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 8.5152,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.006582,
+      "hausdorff_pct": 0.040806,
+      "vertex_rms_pct": 0.013654,
+      "geometry_bpv": 7.6973,
+      "pinned": 2031,
+      "bytes": 11057,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.4809395456295724,
+          "rms_pct": 0.0896689137086798
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 3.6180207932229496,
+          "rms_pct": 0.0668534209537114
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 3.8413554100885636,
+          "rms_pct": 0.05809491401682167
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.204081632653061,
+          "rms_pct": 0.04499508486959651
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 4.814016172506738,
+          "rms_pct": 0.03234225323818387
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 8.515209857527918,
+          "rms_pct": 0.007322061451932499
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 10.6808,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.003561,
+      "hausdorff_pct": 0.021976,
+      "vertex_rms_pct": 0.007387,
+      "geometry_bpv": 9.8629,
+      "pinned": 2031,
+      "bytes": 13869,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.7681940700808627,
+          "rms_pct": 0.08981311318111816
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 3.9268386599922986,
+          "rms_pct": 0.06675591211926324
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.189449364651521,
+          "rms_pct": 0.05804554695580712
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.619175972275703,
+          "rms_pct": 0.04494424069635843
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 5.366191759722757,
+          "rms_pct": 0.03222406096823182
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 10.680785521755872,
+          "rms_pct": 0.004001087234673019
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 12.9665,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.001871,
+      "hausdorff_pct": 0.012359,
+      "vertex_rms_pct": 0.00392,
+      "geometry_bpv": 12.1486,
+      "pinned": 2031,
+      "bytes": 16837,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 3.9830573738929536,
+          "rms_pct": 0.0897473396101461
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.163265306122449,
+          "rms_pct": 0.06686681809837738
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.463611859838275,
+          "rms_pct": 0.05795284140664217
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 4.964959568733153,
+          "rms_pct": 0.04480778252204281
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 5.846746245668078,
+          "rms_pct": 0.03220895831888344
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 12.966499807470157,
+          "rms_pct": 0.002111857357450606
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "ours",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 15.4894,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.000978,
+      "hausdorff_pct": 0.006171,
+      "vertex_rms_pct": 0.002049,
+      "geometry_bpv": 14.6715,
+      "pinned": 2031,
+      "bytes": 20113,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 4.28725452445129,
+          "rms_pct": 0.08976882718651996
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 4.489795918367347,
+          "rms_pct": 0.06679118864177155
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 4.829418559876781,
+          "rms_pct": 0.057990887023064985
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 5.401617250673854,
+          "rms_pct": 0.04485021329649062
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 6.41817481709665,
+          "rms_pct": 0.03221217936847962
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 15.489410858683096,
+          "rms_pct": 0.0011074439927363684
+        }
+      ]
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/64",
+      "bits_per_vertex": 1.712,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.167776,
+      "hausdorff_pct": 1.220037,
+      "vertex_rms_pct": 0.340854,
+      "geometry_bpv": 0.8941,
+      "pinned": 686,
+      "bytes": 2223
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/128",
+      "bits_per_vertex": 2.1032,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.10205,
+      "hausdorff_pct": 0.589429,
+      "vertex_rms_pct": 0.213853,
+      "geometry_bpv": 1.2853,
+      "pinned": 686,
+      "bytes": 2731
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/256",
+      "bits_per_vertex": 2.804,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.063866,
+      "hausdorff_pct": 0.352647,
+      "vertex_rms_pct": 0.145029,
+      "geometry_bpv": 1.9861,
+      "pinned": 686,
+      "bytes": 3641
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/512",
+      "bits_per_vertex": 4.1548,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.043669,
+      "hausdorff_pct": 0.256757,
+      "vertex_rms_pct": 0.098975,
+      "geometry_bpv": 3.3369,
+      "pinned": 686,
+      "bytes": 5395
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 6.2819,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.027282,
+      "hausdorff_pct": 0.149823,
+      "vertex_rms_pct": 0.060501,
+      "geometry_bpv": 5.464,
+      "pinned": 686,
+      "bytes": 8157
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 8.7493,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.015406,
+      "hausdorff_pct": 0.091779,
+      "vertex_rms_pct": 0.033506,
+      "geometry_bpv": 7.9315,
+      "pinned": 686,
+      "bytes": 11361
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 11.5064,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.008095,
+      "hausdorff_pct": 0.047274,
+      "vertex_rms_pct": 0.017658,
+      "geometry_bpv": 10.6885,
+      "pinned": 686,
+      "bytes": 14941
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 14.4605,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.004161,
+      "hausdorff_pct": 0.021475,
+      "vertex_rms_pct": 0.009054,
+      "geometry_bpv": 13.6427,
+      "pinned": 686,
+      "bytes": 18777
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 17.4301,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.002083,
+      "hausdorff_pct": 0.01054,
+      "vertex_rms_pct": 0.004553,
+      "geometry_bpv": 16.6122,
+      "pinned": 686,
+      "bytes": 22633
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 20.4305,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.00105,
+      "hausdorff_pct": 0.005722,
+      "vertex_rms_pct": 0.002286,
+      "geometry_bpv": 19.6126,
+      "pinned": 686,
+      "bytes": 26529
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/64",
+      "bits_per_vertex": 2.2603,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.178199,
+      "hausdorff_pct": 1.220037,
+      "vertex_rms_pct": 0.400691,
+      "geometry_bpv": 1.4424,
+      "pinned": 2031,
+      "bytes": 2935
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/128",
+      "bits_per_vertex": 2.5915,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.099607,
+      "hausdorff_pct": 0.643093,
+      "vertex_rms_pct": 0.217549,
+      "geometry_bpv": 1.7736,
+      "pinned": 2031,
+      "bytes": 3365
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/256",
+      "bits_per_vertex": 3.2615,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.061362,
+      "hausdorff_pct": 0.394664,
+      "vertex_rms_pct": 0.127025,
+      "geometry_bpv": 2.4436,
+      "pinned": 2031,
+      "bytes": 4235
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/512",
+      "bits_per_vertex": 4.2518,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.03611,
+      "hausdorff_pct": 0.220583,
+      "vertex_rms_pct": 0.072366,
+      "geometry_bpv": 3.434,
+      "pinned": 2031,
+      "bytes": 5521
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 5.7181,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.020836,
+      "hausdorff_pct": 0.178657,
+      "vertex_rms_pct": 0.042099,
+      "geometry_bpv": 4.9003,
+      "pinned": 2031,
+      "bytes": 7425
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 7.5233,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.011858,
+      "hausdorff_pct": 0.089627,
+      "vertex_rms_pct": 0.024349,
+      "geometry_bpv": 6.7054,
+      "pinned": 2031,
+      "bytes": 9769
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 9.6704,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.006582,
+      "hausdorff_pct": 0.040806,
+      "vertex_rms_pct": 0.013654,
+      "geometry_bpv": 8.8525,
+      "pinned": 2031,
+      "bytes": 12557
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 12.0162,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.003561,
+      "hausdorff_pct": 0.021976,
+      "vertex_rms_pct": 0.007387,
+      "geometry_bpv": 11.1983,
+      "pinned": 2031,
+      "bytes": 15603
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 14.4343,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.001871,
+      "hausdorff_pct": 0.012359,
+      "vertex_rms_pct": 0.00392,
+      "geometry_bpv": 13.6165,
+      "pinned": 2031,
+      "bytes": 18743
+    },
+    {
+      "asset": "bracket",
+      "method": "experiment:cacoder",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 17.0751,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.000978,
+      "hausdorff_pct": 0.006171,
+      "vertex_rms_pct": 0.002049,
+      "geometry_bpv": 16.2572,
+      "pinned": 2031,
+      "bytes": 22172
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=7",
+      "bits_per_vertex": 4.7439,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.114778,
+      "hausdorff_pct": 0.440401,
+      "vertex_rms_pct": 0.265953,
+      "geometry_bpv": 4.0092
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=8",
+      "bits_per_vertex": 5.3978,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.0617,
+      "hausdorff_pct": 0.218282,
+      "vertex_rms_pct": 0.132447,
+      "geometry_bpv": 4.6631
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=9",
+      "bits_per_vertex": 6.1941,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.030529,
+      "hausdorff_pct": 0.105798,
+      "vertex_rms_pct": 0.066085,
+      "geometry_bpv": 5.4594
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=10",
+      "bits_per_vertex": 6.5013,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.015586,
+      "hausdorff_pct": 0.05244,
+      "vertex_rms_pct": 0.03307,
+      "geometry_bpv": 5.7667
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=11",
+      "bits_per_vertex": 6.9295,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.00789,
+      "hausdorff_pct": 0.025759,
+      "vertex_rms_pct": 0.016548,
+      "geometry_bpv": 6.1948
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=12",
+      "bits_per_vertex": 8.1271,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.003902,
+      "hausdorff_pct": 0.013111,
+      "vertex_rms_pct": 0.008264,
+      "geometry_bpv": 7.3924
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=13",
+      "bits_per_vertex": 8.985,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.001896,
+      "hausdorff_pct": 0.006737,
+      "vertex_rms_pct": 0.004129,
+      "geometry_bpv": 8.2503
+    },
+    {
+      "asset": "bracket",
+      "method": "baseline:quantize_entropy",
+      "setting": "bits=14",
+      "bits_per_vertex": 9.0481,
+      "connectivity_bpv": 0.7162,
+      "rms_pct": 0.000964,
+      "hausdorff_pct": 0.003416,
+      "vertex_rms_pct": 0.002063,
+      "geometry_bpv": 8.3134
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/64",
+      "bits_per_vertex": 1.3111,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.10875,
+      "hausdorff_pct": 1.053678,
+      "vertex_rms_pct": 0.204394,
+      "geometry_bpv": 0.8514,
+      "pinned": 128,
+      "bytes": 944,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 0.7722222222222223,
+          "rms_pct": 3.526980363394922
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 0.8680555555555556,
+          "rms_pct": 3.3366631815414336
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.101388888888889,
+          "rms_pct": 0.26869120811526
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 1.2277777777777779,
+          "rms_pct": 0.12637534251464722
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 1.2916666666666667,
+          "rms_pct": 0.11146568566460571
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 1.3111111111111111,
+          "rms_pct": 0.11146568566460571
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/128",
+      "bits_per_vertex": 1.5403,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.06311,
+      "hausdorff_pct": 0.511922,
+      "vertex_rms_pct": 0.115677,
+      "geometry_bpv": 1.0806,
+      "pinned": 128,
+      "bytes": 1109,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 0.8166666666666667,
+          "rms_pct": 3.537574994972807
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 0.9333333333333333,
+          "rms_pct": 3.3406547912006688
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.2069444444444444,
+          "rms_pct": 0.2657542001891242
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 1.3791666666666667,
+          "rms_pct": 0.0944189735032166
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 1.5097222222222222,
+          "rms_pct": 0.06522445567922831
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 1.5402777777777779,
+          "rms_pct": 0.06466833527064061
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/256",
+      "bits_per_vertex": 1.8264,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.035579,
+      "hausdorff_pct": 0.267257,
+      "vertex_rms_pct": 0.062086,
+      "geometry_bpv": 1.3667,
+      "pinned": 128,
+      "bytes": 1315,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 0.8694444444444445,
+          "rms_pct": 3.539200178465211
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.0083333333333333,
+          "rms_pct": 3.344862846927462
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.325,
+          "rms_pct": 0.25887954467889657
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 1.5486111111111112,
+          "rms_pct": 0.0830117701726306
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 1.7333333333333334,
+          "rms_pct": 0.04201991408589592
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 1.8263888888888888,
+          "rms_pct": 0.03668000810347102
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/512",
+      "bits_per_vertex": 2.2028,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.017968,
+      "hausdorff_pct": 0.124965,
+      "vertex_rms_pct": 0.033855,
+      "geometry_bpv": 1.7431,
+      "pinned": 128,
+      "bytes": 1586,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 0.9555555555555556,
+          "rms_pct": 3.5391972975438017
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.1180555555555556,
+          "rms_pct": 3.3447835564882484
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.475,
+          "rms_pct": 0.25865652460462113
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 1.7527777777777778,
+          "rms_pct": 0.07813145989401679
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.0027777777777778,
+          "rms_pct": 0.03023757300852163
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 2.202777777777778,
+          "rms_pct": 0.01873373296206437
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 2.6903,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.01021,
+      "hausdorff_pct": 0.064899,
+      "vertex_rms_pct": 0.01895,
+      "geometry_bpv": 2.2306,
+      "pinned": 128,
+      "bytes": 1937,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.0527777777777778,
+          "rms_pct": 3.539569428418423
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.2402777777777778,
+          "rms_pct": 3.3445410566248515
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.6402777777777777,
+          "rms_pct": 0.2581538990449319
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 1.9777777777777779,
+          "rms_pct": 0.07784632038391699
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.3041666666666667,
+          "rms_pct": 0.028270477677542476
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 2.6902777777777778,
+          "rms_pct": 0.010721243659430025
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 3.2653,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.005555,
+      "hausdorff_pct": 0.033462,
+      "vertex_rms_pct": 0.01052,
+      "geometry_bpv": 2.8056,
+      "pinned": 128,
+      "bytes": 2351,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.1555555555555554,
+          "rms_pct": 3.5397503864407285
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.3680555555555556,
+          "rms_pct": 3.343478317473992
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.8138888888888889,
+          "rms_pct": 0.25795890155121814
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.2083333333333335,
+          "rms_pct": 0.07743691627358124
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.6194444444444445,
+          "rms_pct": 0.027062002882381628
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 3.265277777777778,
+          "rms_pct": 0.005868929612644113
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 3.9389,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.002824,
+      "hausdorff_pct": 0.016041,
+      "vertex_rms_pct": 0.005711,
+      "geometry_bpv": 3.4792,
+      "pinned": 128,
+      "bytes": 2836,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.2652777777777777,
+          "rms_pct": 3.5398707019358486
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.5027777777777778,
+          "rms_pct": 3.343954575484969
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 1.9930555555555556,
+          "rms_pct": 0.2581909269629932
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.4430555555555555,
+          "rms_pct": 0.07751291608231288
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 2.925,
+          "rms_pct": 0.02710622427285092
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 3.938888888888889,
+          "rms_pct": 0.0030211624658753296
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 4.7,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.001465,
+      "hausdorff_pct": 0.008551,
+      "vertex_rms_pct": 0.003031,
+      "geometry_bpv": 4.2403,
+      "pinned": 128,
+      "bytes": 3384,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.3888888888888888,
+          "rms_pct": 3.539909767787952
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.6527777777777777,
+          "rms_pct": 3.3438490322849326
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.188888888888889,
+          "rms_pct": 0.2581534105817736
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.6972222222222224,
+          "rms_pct": 0.07745920296185291
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 3.2472222222222222,
+          "rms_pct": 0.026897328965669463
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 4.7,
+          "rms_pct": 0.001572000734451995
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 5.4833,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000782,
+      "hausdorff_pct": 0.004025,
+      "vertex_rms_pct": 0.001612,
+      "geometry_bpv": 5.0236,
+      "pinned": 128,
+      "bytes": 3948,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.5013888888888889,
+          "rms_pct": 3.539704339822937
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.7916666666666667,
+          "rms_pct": 3.3438120010462433
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.373611111111111,
+          "rms_pct": 0.25813958818422145
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 2.9430555555555555,
+          "rms_pct": 0.0774200396481671
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 3.5680555555555555,
+          "rms_pct": 0.026952357608287833
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 5.483333333333333,
+          "rms_pct": 0.0008492289266100583
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "ours",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 6.2847,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000409,
+      "hausdorff_pct": 0.002005,
+      "vertex_rms_pct": 0.000835,
+      "geometry_bpv": 5.825,
+      "pinned": 128,
+      "bytes": 4525,
+      "progressive": [
+        {
+          "layers": 1,
+          "bits_per_vertex": 1.6041666666666667,
+          "rms_pct": 3.5398260565095025
+        },
+        {
+          "layers": 2,
+          "bits_per_vertex": 1.9194444444444445,
+          "rms_pct": 3.3438311727838412
+        },
+        {
+          "layers": 3,
+          "bits_per_vertex": 2.5458333333333334,
+          "rms_pct": 0.25817634470884854
+        },
+        {
+          "layers": 4,
+          "bits_per_vertex": 3.175,
+          "rms_pct": 0.0774262575054046
+        },
+        {
+          "layers": 5,
+          "bits_per_vertex": 3.876388888888889,
+          "rms_pct": 0.026942312099919832
+        },
+        {
+          "layers": 6,
+          "bits_per_vertex": 6.284722222222222,
+          "rms_pct": 0.00044406545851416847
+        }
+      ]
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/64",
+      "bits_per_vertex": 1.2847,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.10875,
+      "hausdorff_pct": 1.053678,
+      "vertex_rms_pct": 0.204394,
+      "geometry_bpv": 0.825,
+      "pinned": 128,
+      "bytes": 925
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/128",
+      "bits_per_vertex": 1.5139,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.06311,
+      "hausdorff_pct": 0.511922,
+      "vertex_rms_pct": 0.115677,
+      "geometry_bpv": 1.0542,
+      "pinned": 128,
+      "bytes": 1090
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/256",
+      "bits_per_vertex": 1.8,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.035579,
+      "hausdorff_pct": 0.267257,
+      "vertex_rms_pct": 0.062086,
+      "geometry_bpv": 1.3403,
+      "pinned": 128,
+      "bytes": 1296
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/512",
+      "bits_per_vertex": 2.1764,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.017968,
+      "hausdorff_pct": 0.124965,
+      "vertex_rms_pct": 0.033855,
+      "geometry_bpv": 1.7167,
+      "pinned": 128,
+      "bytes": 1567
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 2.6639,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.01021,
+      "hausdorff_pct": 0.064899,
+      "vertex_rms_pct": 0.01895,
+      "geometry_bpv": 2.2042,
+      "pinned": 128,
+      "bytes": 1918
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/2048",
+      "bits_per_vertex": 3.2389,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.005555,
+      "hausdorff_pct": 0.033462,
+      "vertex_rms_pct": 0.01052,
+      "geometry_bpv": 2.7792,
+      "pinned": 128,
+      "bytes": 2332
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/4096",
+      "bits_per_vertex": 3.9125,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.002824,
+      "hausdorff_pct": 0.016041,
+      "vertex_rms_pct": 0.005711,
+      "geometry_bpv": 3.4528,
+      "pinned": 128,
+      "bytes": 2817
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/8192",
+      "bits_per_vertex": 4.6736,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.001465,
+      "hausdorff_pct": 0.008551,
+      "vertex_rms_pct": 0.003031,
+      "geometry_bpv": 4.2139,
+      "pinned": 128,
+      "bytes": 3365
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/16384",
+      "bits_per_vertex": 5.4556,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000782,
+      "hausdorff_pct": 0.004025,
+      "vertex_rms_pct": 0.001612,
+      "geometry_bpv": 4.9958,
+      "pinned": 128,
+      "bytes": 3928
+    },
+    {
+      "asset": "knot",
+      "method": "baseline:spectral_no_features",
+      "setting": "step=1/32768",
+      "bits_per_vertex": 6.2583,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000409,
+      "hausdorff_pct": 0.002005,
+      "vertex_rms_pct": 0.000835,
+      "geometry_bpv": 5.7986,
+      "pinned": 128,
+      "bytes": 4506
+    },
+    {
+      "asset": "knot",
+      "method": "experiment:cacoder",
+      "setting": "step=1/64",
+      "bits_per_vertex": 1.4347,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.10875,
+      "hausdorff_pct": 1.053678,
+      "vertex_rms_pct": 0.204394,
+      "geometry_bpv": 0.975,
+      "pinned": 128,
+      "bytes": 1033
+    },
+    {
+      "asset": "knot",
+      "method": "experiment:cacoder",
+      "setting": "step=1/128",
+      "bits_per_vertex": 1.7069,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.06311,
+      "hausdorff_pct": 0.511922,
+      "vertex_rms_pct": 0.115677,
+      "geometry_bpv": 1.2472,
+      "pinned": 128,
+      "bytes": 1229
+    },
+    {
+      "asset": "knot",
+      "method": "experiment:cacoder",
+      "setting": "step=1/256",
+      "bits_per_vertex": 2.0958,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.035579,
+      "hausdorff_pct": 0.267257,
+      "vertex_rms_pct": 0.062086,
+      "geometry_bpv": 1.6361,
+      "pinned": 128,
+      "bytes": 1509
+    },
+    {
+      "asset": "knot",
+      "method": "experiment:cacoder",
+      "setting": "step=1/512",
+      "bits_per_vertex": 2.5847,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.017968,
+      "hausdorff_pct": 0.124965,
+      "vertex_rms_pct": 0.033855,
+      "geometry_bpv": 2.125,
+      "pinned": 128,
+      "bytes": 1861
+    },
+    {
+      "asset": "knot",
+      "method": "experiment:cacoder",
+      "setting": "step=1/1024",
+      "bits_per_vertex": 3.2431,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.01021,
+      "hausdorff_pct": 0.064899,
+      "vertex_rms_pct": 0.01895,
+      "geometry_bpv": 2.7833,
+      "pinned": 128,
+      "bytes": 2335
+    },
+    {
       "asset": "knot",
       "method": "experiment:cacoder",
       "setting": "step=1/2048",
-      "bits_per_vertex": 3.7111,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.007813,
-      "hausdorff_pct": 0.068032,
-      "vertex_rms_pct": 0.014363,
-      "pinned": 96,
-      "bytes": 4597
+      "bits_per_vertex": 4.0472,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.005555,
+      "hausdorff_pct": 0.033462,
+      "vertex_rms_pct": 0.01052,
+      "geometry_bpv": 3.5875,
+      "pinned": 128,
+      "bytes": 2914
     },
     {
       "asset": "knot",
       "method": "experiment:cacoder",
       "setting": "step=1/4096",
-      "bits_per_vertex": 4.9694,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.004342,
-      "hausdorff_pct": 0.041437,
-      "vertex_rms_pct": 0.008471,
-      "pinned": 96,
-      "bytes": 5503
+      "bits_per_vertex": 5.0806,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.002824,
+      "hausdorff_pct": 0.016041,
+      "vertex_rms_pct": 0.005711,
+      "geometry_bpv": 4.6208,
+      "pinned": 128,
+      "bytes": 3658
     },
     {
       "asset": "knot",
       "method": "experiment:cacoder",
       "setting": "step=1/8192",
-      "bits_per_vertex": 6.5431,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.002484,
-      "hausdorff_pct": 0.024291,
-      "vertex_rms_pct": 0.004993,
-      "pinned": 96,
-      "bytes": 6636
+      "bits_per_vertex": 6.2667,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.001465,
+      "hausdorff_pct": 0.008551,
+      "vertex_rms_pct": 0.003031,
+      "geometry_bpv": 5.8069,
+      "pinned": 128,
+      "bytes": 4512
     },
     {
       "asset": "knot",
       "method": "experiment:cacoder",
       "setting": "step=1/16384",
-      "bits_per_vertex": 8.4875,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.001401,
-      "hausdorff_pct": 0.0114,
-      "vertex_rms_pct": 0.002904,
-      "pinned": 96,
-      "bytes": 8036
+      "bits_per_vertex": 7.5153,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000782,
+      "hausdorff_pct": 0.004025,
+      "vertex_rms_pct": 0.001612,
+      "geometry_bpv": 7.0556,
+      "pinned": 128,
+      "bytes": 5411
     },
     {
       "asset": "knot",
       "method": "experiment:cacoder",
       "setting": "step=1/32768",
-      "bits_per_vertex": 10.7486,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.000769,
-      "hausdorff_pct": 0.007966,
-      "vertex_rms_pct": 0.001661,
-      "pinned": 96,
-      "bytes": 9664
+      "bits_per_vertex": 8.8875,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000409,
+      "hausdorff_pct": 0.002005,
+      "vertex_rms_pct": 0.000835,
+      "geometry_bpv": 8.4278,
+      "pinned": 128,
+      "bytes": 6399
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=7",
-      "bits_per_vertex": 3.8319,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.119401,
+      "bits_per_vertex": 4.2222,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.119088,
       "hausdorff_pct": 0.438624,
-      "vertex_rms_pct": 0.272616
+      "vertex_rms_pct": 0.272616,
+      "geometry_bpv": 3.8958
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=8",
-      "bits_per_vertex": 4.2111,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.059213,
+      "bits_per_vertex": 4.4069,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.059285,
       "hausdorff_pct": 0.223806,
-      "vertex_rms_pct": 0.134607
+      "vertex_rms_pct": 0.134607,
+      "geometry_bpv": 4.0806
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=9",
-      "bits_per_vertex": 4.7083,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.030193,
+      "bits_per_vertex": 4.7292,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.03042,
       "hausdorff_pct": 0.10892,
-      "vertex_rms_pct": 0.068046
+      "vertex_rms_pct": 0.068046,
+      "geometry_bpv": 4.4028
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=10",
-      "bits_per_vertex": 5.7403,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.015111,
+      "bits_per_vertex": 5.6278,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.01513,
       "hausdorff_pct": 0.052315,
-      "vertex_rms_pct": 0.033803
+      "vertex_rms_pct": 0.033803,
+      "geometry_bpv": 5.3014
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=11",
-      "bits_per_vertex": 7.5181,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.00758,
+      "bits_per_vertex": 7.1333,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.007594,
       "hausdorff_pct": 0.025875,
-      "vertex_rms_pct": 0.016725
+      "vertex_rms_pct": 0.016725,
+      "geometry_bpv": 6.8069
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=12",
-      "bits_per_vertex": 9.8958,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.00377,
+      "bits_per_vertex": 9.2861,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.003772,
       "hausdorff_pct": 0.013837,
-      "vertex_rms_pct": 0.008404
+      "vertex_rms_pct": 0.008404,
+      "geometry_bpv": 8.9597
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=13",
-      "bits_per_vertex": 12.6458,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.001907,
+      "bits_per_vertex": 11.9083,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.001906,
       "hausdorff_pct": 0.006842,
-      "vertex_rms_pct": 0.004254
+      "vertex_rms_pct": 0.004254,
+      "geometry_bpv": 11.5819
     },
     {
       "asset": "knot",
       "method": "baseline:quantize_entropy",
       "setting": "bits=14",
-      "bits_per_vertex": 15.5375,
-      "connectivity_bpv": 2.5181,
-      "rms_pct": 0.000955,
+      "bits_per_vertex": 14.7472,
+      "connectivity_bpv": 0.2931,
+      "rms_pct": 0.000956,
       "hausdorff_pct": 0.003395,
-      "vertex_rms_pct": 0.002104
+      "vertex_rms_pct": 0.002104,
+      "geometry_bpv": 14.4208
     }
   ]
 }

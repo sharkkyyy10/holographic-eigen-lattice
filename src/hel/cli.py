@@ -151,11 +151,18 @@ def merge_cmd(
 @app.command("export-merge-demo")
 def export_merge_demo_cmd(
     out: Path = typer.Option(Path("site/public/data/merge-demo.bin"), "--out", help="Output .bin."),
+    results: Path = typer.Option(Path("results/merge.json"), "--results", help="Merge accuracy results."),
 ) -> None:
     """Write the band-merge scenarios (pose + sculpt, pose + counter-pose) for the site demo."""
+    import json
+
     from hel import mergedemo
 
     typer.echo(f"wrote {out}: {mergedemo.export(out)}")
+    results.parent.mkdir(parents=True, exist_ok=True)
+    doc = {"generated_by": "hel export-merge-demo", "cases": mergedemo.validation()}
+    results.write_text(json.dumps(doc, indent=2) + "\n")
+    typer.echo(f"wrote {results}")
 
 
 @app.command("similar", hidden=not config.MOONSHOT)

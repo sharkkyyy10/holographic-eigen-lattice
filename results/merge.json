@@ -1,0 +1,29 @@
+{
+  "generated_by": "hel export-merge-demo",
+  "cases": {
+    "tube": {
+      "vertices": 2304,
+      "patches": 4,
+      "pose_plus_sculpt": {
+        "merged_rms_pct": 0.00205,
+        "delta_sum_rms_pct": 0.100933,
+        "conflicts": 0
+      },
+      "pose_plus_counter_pose": {
+        "conflicts": 4
+      }
+    },
+    "creature": {
+      "vertices": 5656,
+      "patches": 9,
+      "pose_plus_sculpt": {
+        "merged_rms_pct": 0.054882,
+        "delta_sum_rms_pct": 0.075562,
+        "conflicts": 0
+      },
+      "pose_plus_counter_pose": {
+        "conflicts": 9
+      }
+    }
+  }
+}

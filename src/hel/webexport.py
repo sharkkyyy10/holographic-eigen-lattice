@@ -10,7 +10,8 @@ Layout (little-endian)::
     u32 n_vertices, u32 n_faces, u32 n_modes (features on, off), u32 n_layers, u32 n_crease_edges
     f32 centre xyz, f32 scale                      positions are stored as (p - centre) / scale
     u32 connectivity_bits
-    per mode, per layer: f32 geometry_bits, f32 rms_pct (symmetric surface RMS, % of diagonal)
+    per mode, per layer: f32 bits beyond connectivity (header + geometry) for that prefix, f32 rms_pct
+                         (symmetric surface RMS, % of diagonal); connectivity + this = whole stream
     u32 faces[n_faces * 3], u32 crease edge pairs[n_crease_edges * 2]
     per mode, per layer: f16 positions[n_vertices * 3]
     f16 reference positions[n_vertices * 3]
@@ -45,7 +46,7 @@ def export(mesh: Mesh, out: Path, step: float = 1 / 2048) -> dict[str, object]:
         for k in range(1, total + 1):
             dec = container.decode(enc.data, k, reuse=prep)
             rep = metrics.compare(ref, dec.mesh, samples=8000)
-            layers.append((enc.geometry_bits(k), rep.rms_pct, dec.mesh.vertices))
+            layers.append((enc.file_bits(k) - conn_bits, rep.rms_pct, dec.mesh.vertices))
         modes.append(layers)
     assert ref is not None
     lo, hi = ref.vertices.min(axis=0), ref.vertices.max(axis=0)
@@ -77,5 +78,5 @@ def export(mesh: Mesh, out: Path, step: float = 1 / 2048) -> dict[str, object]:
     return {
         "vertices": ref.n_vertices,
         "bytes": out.stat().st_size,
-        "layers": [[round(b / ref.n_vertices, 3), round(r, 4)] for b, r, _ in modes[0]],
+        "layers": [[round((b + conn_bits) / ref.n_vertices, 3), round(r, 4)] for b, r, _ in modes[0]],
     }

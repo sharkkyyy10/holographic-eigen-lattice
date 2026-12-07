@@ -16,6 +16,7 @@ Sources: 0 base, 1 ours, 2 theirs, 3 both (identical change), 4 conflict.
 from __future__ import annotations
 
 import struct
+from collections.abc import Callable
 from pathlib import Path
 
 import numpy as np
@@ -84,3 +85,48 @@ def export(out: Path) -> dict[str, object]:
         name: {"rms_pct": rms, "naive_pct": naive, "conflicts": len(res.conflicts)}
         for name, res, *_, rms, naive in results
     }
+
+
+def _tube_sculpt(mesh: Mesh) -> np.ndarray:
+    return assets.emboss(mesh.vertices, 0.02 * mesh.diagonal())
+
+
+def _creature_sculpt(mesh: Mesh) -> np.ndarray:
+    from hel.mesh import vertex_normals
+
+    v = mesh.vertices
+    pattern = np.sin(9 * v[:, 0]) * np.sin(11 * v[:, 1] + 0.5) * np.sin(13 * v[:, 2] + 0.3)
+    return np.asarray(v + 0.01 * mesh.diagonal() * pattern[:, None] * vertex_normals(mesh))
+
+
+def validation() -> dict[str, object]:
+    """Merge accuracy on the tube and on the creature against ground truth, and conflict counts."""
+    out: dict[str, object] = {}
+    cases: list[tuple[str, Mesh, float, Callable[[Mesh], np.ndarray], float]] = [
+        ("tube", assets.tube(), 1.2, _tube_sculpt, -1.5),
+        ("creature", assets.creature(), 1.6, _creature_sculpt, -2.0),
+    ]
+    for name, base, radius, sculpt, counter in cases:
+        d = base.diagonal()
+        band = low_band(base)
+        pose = base.with_vertices(assets.bend(base.vertices, radius))
+        carved = base.with_vertices(sculpt(base))
+        truth = assets.bend(sculpt(base), radius)
+        res = merge.merge(base, pose, carved, band=band)
+        naive = pose.vertices + carved.vertices - base.vertices
+
+        def rms(x: np.ndarray, truth: np.ndarray = truth, d: float = d) -> float:
+            return round(float(np.sqrt(np.mean(np.sum((x - truth) ** 2, axis=1)))) / d * 100, 6)
+
+        clash = merge.merge(base, pose, base.with_vertices(assets.bend(base.vertices, counter)), band=band)
+        out[name] = {
+            "vertices": base.n_vertices,
+            "patches": int(res.labels.max()) + 1,
+            "pose_plus_sculpt": {
+                "merged_rms_pct": rms(res.mesh.vertices),
+                "delta_sum_rms_pct": rms(naive),
+                "conflicts": len(res.conflicts),
+            },
+            "pose_plus_counter_pose": {"conflicts": len(clash.conflicts)},
+        }
+    return out

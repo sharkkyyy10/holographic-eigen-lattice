@@ -108,3 +108,41 @@ describe("merge demo colours", () => {
     expect(c[0]).toBeCloseTo((0.36 + 0.95) / 2, 6);
   });
 });
+
+describe("per-mesh detail", () => {
+  it("keeps ours, the baseline and the stress rows", async () => {
+    const { detailRows } = await import("../src/detail");
+    const rows = detailRows({
+      rows: [
+        {
+          asset: "a",
+          method: "ours",
+          setting: "s",
+          bits_per_vertex: 1,
+          rms_pct: 1,
+          hausdorff_pct: 1,
+          vertex_rms_pct: 1,
+        },
+        {
+          asset: "a",
+          method: "experiment:cacoder",
+          setting: "s",
+          bits_per_vertex: 1,
+          rms_pct: 1,
+          hausdorff_pct: 1,
+          vertex_rms_pct: 1,
+        },
+        {
+          asset: "r",
+          method: "stress:ours_relax",
+          setting: "s",
+          bits_per_vertex: 1,
+          rms_pct: 1,
+          hausdorff_pct: 1,
+          vertex_rms_pct: null,
+        },
+      ],
+    });
+    expect(rows.map((r) => r.method)).toEqual(["ours", "stress:ours_relax"]);
+  });
+});
