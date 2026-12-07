@@ -58,9 +58,12 @@ def encode_cmd(
     bits_per_vertex: float | None = typer.Option(None, "--bits-per-vertex", help="Geometry budget."),
     step: float = typer.Option(1 / 1024, "--step", help="Quantiser step as a fraction of the diagonal."),
     features: str = typer.Option("on", "--features", help="Pin sharp creases: on or off."),
+    relax: int = typer.Option(
+        0, "--relax", help="Rounds of tangential relaxation before coding (moves vertices along the surface)."
+    ),
 ) -> None:
     """Encode a mesh into a progressive .hel stream."""
-    settings = container.Settings(step=step, features=_onoff(features))
+    settings = container.Settings(step=step, features=_onoff(features), relax=relax)
     prep = container.prepare(load(src), settings)
     enc = (
         container.encode_prepared(prep)
@@ -71,7 +74,8 @@ def encode_cmd(
     n = prep.mesh.n_vertices
     typer.echo(
         f"{n} vertices: geometry {enc.geometry_bits() / n:.2f} bits/vertex, "
-        f"connectivity {enc.block_bits['connectivity'] / n:.2f} bits/vertex, {len(enc.data)} bytes -> {out}"
+        f"connectivity {enc.block_bits['connectivity'] / n:.2f} bits/vertex, "
+        f"whole file {enc.file_bits() / n:.2f} bits/vertex ({len(enc.data)} bytes) -> {out}"
     )
 
 

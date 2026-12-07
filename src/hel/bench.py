@@ -1,4 +1,4 @@
-"""Meaning Budget Benchmark (MBB): surface error against geometry bits per vertex.
+"""Meaning Budget Benchmark (MBB): surface error against whole-file bits per vertex.
 
 Methods
     ``ours``                           spectral layers + pinned seams and sharp features
@@ -7,9 +7,13 @@ Methods
                                        arithmetic coding (Draco-like, implemented locally)
     ``experiment:cacoder``             ``ours`` with the reversible-automaton residual coder
 
-Budget: geometry bits per vertex (base block plus coefficient layers, or the quantised positions).
-Connectivity is coded losslessly and identically for every method, so it is reported separately
-(``results/bench_detail.json``) rather than added to every budget.
+Budget: whole-file bits per vertex, everything a decoder needs: header, connectivity (the same
+lossless coder for every method), and geometry. Geometry-only bits are also recorded in
+``results/bench_detail.json``.
+
+Stress test (``--full`` only, kept out of the MBB average): the creature as raw marching-cubes output
+(irregular triangles), coded as is (``stress:ours``) and with the optional tangential pre-pass
+(``stress:ours_relax``), both measured against the original raw surface.
 
 Quality: ``1 - RMS``, where RMS is the symmetric surface distance as a fraction of the bounding-box
 diagonal, averaged over the assets. Confidence intervals: 95% percentile bootstrap (1,000 seeded
@@ -36,6 +40,7 @@ from hel.mesh import Mesh
 from hel.rng import rng
 
 PROTOCOL = "holographic-eigen-lattice"
+RELAX_ROUNDS = 4
 RESAMPLES = 1000
 
 
@@ -114,8 +119,60 @@ def config(quick: bool) -> Config:
     )
 
 
+def _spectral_rows(
+    name: str, method: str, prep: container.Prepared, cfg: Config, seed: int, progressive: bool
+) -> list[Measurement]:
+    ref = prep.original  # error is always measured against the input, before any pre-pass
+    n = ref.n_vertices
+    out = []
+    for step in cfg.steps:
+        enc = container.encode_prepared(prep, step=step)
+        dec = container.decode(enc.data, reuse=prep)
+        rep = metrics.compare(ref, dec.mesh, cfg.samples, seed)
+        extra: dict[str, Any] = {
+            "geometry_bpv": round(enc.geometry_bits() / n, 4),
+            "pinned": int(dec.pinned_mask.sum()),
+            "bytes": len(enc.data),
+        }
+        if progressive:
+            layers = []
+            for k in range(1, dec.layers_total + 1):
+                part = container.decode(enc.data, k, reuse=prep)
+                layers.append(
+                    {
+                        "layers": k,
+                        "bits_per_vertex": enc.file_bits(k) / n,
+                        "rms_pct": metrics.compare(ref, part.mesh, cfg.samples // 4, seed).rms_pct,
+                    }
+                )
+            extra["progressive"] = layers
+        conn = enc.block_bits["connectivity"] / n
+        out.append(
+            Measurement(
+                name,
+                method,
+                f"step=1/{round(1 / step)}",
+                enc.file_bits() / n,
+                conn,
+                rep.rms_pct,
+                rep.hausdorff_pct,
+                rep.vertex_rms_pct,
+                rep,
+                extra,
+            )
+        )
+    return out
+
+
 def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None) -> list[Measurement]:
     rows: list[Measurement] = []
+    if not cfg.quick:
+        t0 = time.perf_counter()
+        raw = assets.creature_raw()
+        for method, relax in (("stress:ours", 0), ("stress:ours_relax", RELAX_ROUNDS)):
+            prep = container.prepare(raw, container.Settings(relax=relax))
+            rows += _spectral_rows("creature_raw", method, prep, cfg, seed, progressive=False)
+        log(f"creature_raw: stress test measured in {time.perf_counter() - t0:.1f}s")
     for name, make in cfg.assets:
         t0 = time.perf_counter()
         mesh = make()
@@ -133,37 +190,10 @@ def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None
             ("baseline:spectral_no_features", prep_off),
             ("experiment:cacoder", prep_ca),
         ):
-            for step in cfg.steps:
-                enc = container.encode_prepared(prep, step=step)
-                dec = container.decode(enc.data, reuse=prep)
-                rep = metrics.compare(ref, dec.mesh, cfg.samples, seed)
-                extra: dict[str, Any] = {"pinned": int(dec.pinned_mask.sum()), "bytes": len(enc.data)}
-                if method == "ours":
-                    layers = []
-                    for k in range(1, dec.layers_total + 1):
-                        part = container.decode(enc.data, k, reuse=prep)
-                        layers.append(
-                            {
-                                "layers": k,
-                                "bits_per_vertex": enc.geometry_bits(k) / n,
-                                "rms_pct": metrics.compare(ref, part.mesh, cfg.samples // 4, seed).rms_pct,
-                            }
-                        )
-                    extra["progressive"] = layers
-                rows.append(
-                    Measurement(
-                        name,
-                        method,
-                        f"step=1/{round(1 / step)}",
-                        enc.geometry_bits() / n,
-                        conn,
-                        rep.rms_pct,
-                        rep.hausdorff_pct,
-                        rep.vertex_rms_pct,
-                        rep,
-                        extra,
-                    )
-                )
+            rows += _spectral_rows(name, method, prep, cfg, seed, progressive=method == "ours")
+        # The baseline pays for the same connectivity and a header (8-byte magic/version plus
+        # its grid origin and step), so its budget is a whole file too.
+        header_bits = 8 * 8 + 32 * 4
         for bits in cfg.bits:
             res = baselines.encode(ref.vertices, ref.faces, bits)
             rep = metrics.compare(ref, ref.with_vertices(res.positions), cfg.samples, seed)
@@ -172,12 +202,13 @@ def measure(cfg: Config, seed: int, log: Callable[[str], None] = lambda _m: None
                     name,
                     "baseline:quantize_entropy",
                     f"bits={bits}",
-                    res.bits / n,
+                    (len(res.data) * 8 + len(prep_on.conn) * 8 + header_bits) / n,
                     conn,
                     rep.rms_pct,
                     rep.hausdorff_pct,
                     rep.vertex_rms_pct,
                     rep,
+                    {"geometry_bpv": round(len(res.data) * 8 / n, 4)},
                 )
             )
         log(f"{name}: measured in {time.perf_counter() - t0:.1f}s")
@@ -229,7 +260,7 @@ def run(
         "protocol": PROTOCOL,
         "generated_by": command,
         "seconds": round(time.perf_counter() - t0, 1),
-        "budget": "geometry bits per vertex; connectivity reported separately",
+        "budget": "bits_per_vertex: whole file (header, connectivity, geometry); geometry_bpv: geometry only",
         "quality": "symmetric RMS and Hausdorff surface distance, percent of bounding-box diagonal",
         "rows": [
             {
@@ -258,7 +289,7 @@ def document(task: str, runs: list[tuple[str, list[Point]]], seed: int, command:
         "task": task,
         "quality_metric": "one_minus_rms_surface_distance_over_bbox_diagonal",
         "budget_unit": "bits",
-        "budget_note": "geometry bits per vertex (connectivity excluded, identical for every method)",
+        "budget_note": "whole-file bits per vertex: header, connectivity and geometry",
         "runs": [
             {"method": name, "points": [asdict(p) for p in sorted(points, key=lambda p: p.budget)]}
             for name, points in runs

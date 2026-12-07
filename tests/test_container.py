@@ -156,3 +156,18 @@ def test_decoder_basis_mismatch_is_reported(
     monkeypatch.setattr(spectral, "patch_basis", flipped)
     with pytest.raises(ValueError, match="differs from the encoder"):
         container.decode(data)
+
+
+def test_relax_prepass_keeps_the_surface_and_saves_bits() -> None:
+    from hel import assets, metrics
+
+    raw = assets._contour(assets.creature_field, -1.0, 1.0, 56, project=2, relax=0)
+    plain = container.prepare(raw, container.Settings())
+    relaxed = container.prepare(raw, container.Settings(relax=4))
+    np.testing.assert_array_equal(relaxed.original.vertices, plain.original.vertices)
+    moved = metrics.compare(relaxed.original, relaxed.mesh, samples=4000)
+    assert moved.rms_pct < 0.05  # vertices slide along the surface; the surface barely moves
+    assert moved.vertex_rms_pct is not None and moved.vertex_rms_pct > moved.rms_pct
+    a = container.encode_prepared(plain, step=1 / 512)
+    b = container.encode_prepared(relaxed, step=1 / 512)
+    assert b.file_bits() < 0.85 * a.file_bits()

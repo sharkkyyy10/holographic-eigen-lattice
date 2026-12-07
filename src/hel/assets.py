@@ -125,6 +125,11 @@ def _rotation(ax: float, ay: float, az: float) -> np.ndarray:
     return np.asarray(rz @ ry @ rx)
 
 
+def creature_raw(res: int = 72) -> Mesh:
+    """The creature straight out of marching cubes, without relaxation: an irregular triangulation."""
+    return _contour(creature_field, -1.0, 1.0, res, project=2, relax=0)
+
+
 def bracket(res: int = 72) -> Mesh:
     """The bracket, turned by a fixed generic rotation.
 

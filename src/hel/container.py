@@ -25,7 +25,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-from hel import cacoder, connectivity, progressive
+from hel import cacoder, connectivity, progressive, remesh
 from hel.coder import Decoder, Encoder
 from hel.features import DEFAULT_THRESHOLD, decode_mask, encode_mask, feature_mask
 from hel.mesh import Mesh, clean
@@ -62,12 +62,14 @@ class Settings:
     patch_target: int = TARGET_VERTICES
     seed: int = 0
     residual_coder: int = CODER_ARITHMETIC
+    relax: int = 0  # rounds of the optional tangential pre-pass (hel.remesh); 0 = off
 
 
 @dataclass
 class Encoded:
     data: bytes
-    mesh: Mesh  # the input in decoder vertex order (for metrics)
+    mesh: Mesh  # what was coded, in decoder vertex order
+    original: Mesh | None = None  # the input before any pre-pass, in decoder vertex order
     block_bits: dict[str, int] = field(default_factory=dict)
 
     def file_bits(self, layers: int | None = None) -> int:
@@ -93,17 +95,19 @@ class Prepared:
     bases: list[PatchBasis]
     grid: Grid
     settings: Settings
+    original: Mesh  # the input before the optional pre-pass, in decoder vertex order
 
 
 def prepare(mesh: Mesh, settings: Settings) -> Prepared:
     mesh = clean(mesh)
     conn, order, faces = connectivity.encode(mesh.faces, mesh.n_vertices)
-    m = Mesh(mesh.vertices[order], faces)
+    original = Mesh(mesh.vertices[order], faces)
+    m = remesh.relax_tangential(original, settings.relax)
     labels = partition(m.faces, m.n_vertices, settings.patch_target, settings.seed)
     feat = feature_mask(m, settings.threshold) if settings.features else np.zeros(m.n_vertices, dtype=bool)
     pinned = feat | seam_mask(m.faces, labels, m.n_vertices)
     bases = build_bases(m.faces, labels, pinned)
-    return Prepared(m, conn, labels, feat, pinned, bases, Grid.of(m.vertices), settings)
+    return Prepared(m, conn, labels, feat, pinned, bases, Grid.of(m.vertices), settings, original)
 
 
 def _block(data: bytes) -> bytes:
@@ -155,7 +159,7 @@ def encode_prepared(prep: Prepared, step: float | None = None, slope: float | No
     }
     for i, layer in enumerate(layers):
         bits[f"layer{i}"] = (len(layer) + BLOCK_OVERHEAD) * 8
-    return Encoded(b"".join(parts), m, bits)
+    return Encoded(b"".join(parts), m, original=prep.original, block_bits=bits)
 
 
 def _code_layer(q: list[np.ndarray], lo: int, hi: int, coder: int) -> bytes:
