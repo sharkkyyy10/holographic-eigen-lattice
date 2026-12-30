@@ -1,0 +1,146 @@
+# Research: merging 3D edits without knowing their order
+
+Status (30 Dec 2026): computational study done on synthetic edits of real, openly licensed meshes.
+**The artist-made dataset, the two-person labels and the artist study have not been done**; they
+need people. The go/stop result below is therefore provisional.
+
+## 1. The claim had to change: cSculpt already merges three files, without history or order
+
+The plan asked to read cSculpt (Calabrese, Salvati, Tarini & Pellacini, SIGGRAPH 2016) in full and
+to change the claim if it also works without edit history. It does:
+
+- Its merge "operates on triplets of shapes: a snapshot of the last shared mesh and the two (or more)
+  edited ones" (§2). It contrasts itself with MeshHisto, which needs the editing history (§1, §3.3).
+- It requires **commutativity** ("neither can be prioritized", §3.1): it never asks which edit came
+  first.
+- It is multiscale (a connectivity hierarchy) and rotation-aware (per-vertex isometries as dual
+  quaternions).
+
+So "three files, no history, no order" is **not new**. What cSculpt does *not* do, by its own text:
+
+- **It reports no conflicts.** It "overcomes the notion of conflict" and always merges (§3.3).
+- **Scaling edits** are its stated weak case (isometries, not similarities; §3.3).
+- **Connectivity changes** are left to future work (§3.3).
+
+## 2. What was built
+
+| Plan item | Status | Where |
+| --- | --- | --- |
+| Carry fine detail in local surface frames | done (`auto`, `auto_score`; the released `hel merge` still adds the low band as positions) | `methods.py` |
+| Choose the pose side automatically, patch by patch | done, two ways: by larger frame rotation (`auto`) and by a reference-free detail score (`auto_score`) | `methods.py` |
+| Compare with running the baseline both ways and keeping the better result | done (`lft_pick`: same score, one global choice) | `methods.py` |
+| Edits that change mesh connections | **excluded** from this study (all methods need shared connectivity); the released `hel merge` resamples a remeshed side onto the base when it fits, and refuses otherwise | — |
+| 30+ openly licensed meshes: characters, products, scans | done: 38 meshes (15 characters, 13 products, 10 scans) from Thingi10K under CC0, public domain, CC-BY or CC-BY-SA, remeshed to about 8,000 vertices; NC and ND models rejected | `build_dataset.py`, `dataset_manifest.json` |
+| Artist-made edit pairs in Blender with intended results | **not done** (needs artists); replaced by procedural pairs with exact intended results | `edits.py` |
+| Label every pair with two people | **not done**; labels come from how each pair is built | `edits.py` |
+| Twists, scaling, local sculpts, not only bends | done: bends, twists, local swell and pinch, fine relief, local brushes, and mixed-role pairs | `edits.py` |
+| Compare with offsets, local-frame transfer, a Laplacian method, cSculpt (rebuilt) | done; cSculpt rebuilt from the paper | `methods.py`, `csculpt.py` |
+| Position error, normal error, self-intersections, visual difference | done | `quality.py` |
+| Missed conflicts and false alarms, beyond opposite bends | done: opposite bends, bend vs twist, swell vs pinch, two reliefs, partial overlaps | `analyze.py` |
+| 8–12 artists choose between merges blind | **not done** (needs people and, depending on the institution, ethics approval) | — |
+
+### Edits and labels
+
+Every edit is placed in the base mesh's principal frame. Pose edits: bend (60°, 80°, 100°), twist
+(45°–90°), local swell ×1.3 and pinch ×0.75. Detail edits: fine relief along normals (wavelength
+0.07–0.1 of the diagonal, height 0.8 %) and local brushes. 20 pair types per mesh:
+
+- **compatible** (13 types): pose + detail, edits on disjoint regions, and two **mixed-role** pairs
+  where each side poses one region and sculpts another. Intended result: the poses applied to the
+  detailed mesh.
+- **partly conflicting** (3): overlapping brushes, overlapping reliefs, overlapping bends.
+- **conflicting** (4): bend vs opposite bend, bend vs twist, swell vs pinch, two different reliefs.
+
+### Methods
+
+- `offsets`: add both changes.
+- `lft_oracle`, `lft_wrong`: local-frame transfer told the right or the wrong pose side. For
+  mixed-role pairs, the better or worse of the two global orders.
+- `lft_pick`: transfer both ways, keep the result with the lower reference-free detail score.
+- `laplacian_oracle`: Laplacian detail transfer, told the order.
+- `csculpt`: the rebuild.
+- `band_add`: the released `hel merge`.
+- `auto`: per-patch order chosen by frame rotation.
+- `auto_score`: per-patch order chosen by the reference-free score.
+
+**cSculpt rebuild.** It satisfies the paper's properties (identity error 4·10⁻⁷, idempotence 8·10⁻¹⁵,
+exact commutativity), and its hierarchy shrinks by 0.25 per level, as the paper states. It does badly
+on pose + detail here (1.34 % against 0.096 % for transfer). Each fine-level residual is a rigid
+motion about the world origin applied after the coarse bend, so the small rotations of the detail act
+with the lever arm of the bend's displacement. The paper's formulas imply this composition; its own
+sessions (sculpt strokes, not large bends) would rarely show it. These are a rebuild's numbers, not
+the authors' code.
+
+## 3. Results
+
+From `results/merge_summary.json` (`run_eval.py`, then `analyze.py`): 37 meshes × 20 pair types =
+740 cases. The development mesh (`character_37384`), on which the relief frequency and the first
+conflict rule were set, is excluded. Errors are % of the bounding-box diagonal.
+
+**Pose + detail (259 cases)**
+
+| Method | Position | Normal (°) | Visual (°) | Self-intersections over truth (median) |
+| --- | --- | --- | --- | --- |
+| local-frame transfer, told the order | 0.096 | 1.25 | 8.01 | 1 |
+| both ways, keep better score (`lft_pick`) | 0.096 | 1.25 | 8.01 | 1 |
+| per patch, by score (`auto_score`) | 0.096 | 1.25 | 8.01 | 1 |
+| released band merge | 0.126 | 1.65 | 8.75 | 0 |
+| offsets | 0.151 | 2.02 | 9.07 | −1 |
+| Laplacian transfer, told the order | 0.402 | 6.02 | 15.81 | 0 |
+| cSculpt (rebuild) | 1.341 | 18.28 | 31.07 | 437 |
+
+**Go / stop**: mean position error divided by that of the transfer told the order (pass at ≤ 1.10):
+
+| Variant | Single-role pairs | All compatible pairs |
+| --- | --- | --- |
+| per patch, larger frame rotation (`auto`, the plan's wording) | 3.13 → **stop** | 2.09 → stop |
+| per patch, reference-free score (`auto_score`) | 1.0006 → go | 1.96 → stop |
+| both ways, keep better score (`lft_pick`) | 1.0005 → go | 1.47 → stop |
+
+- **"The side with the larger bend" fails.** A swell barely rotates the surface, a relief's
+  low-frequency content tilts it, and parts carried along by an edit elsewhere rotate without being
+  deformed.
+- **The version that passes adds nothing.** Running the baseline both ways and keeping the better
+  result matches the order-told baseline just as well on single-role pairs, and is better on mixed
+  roles.
+- **Mixed roles break every order-free method** (at least 1.47× the best global order). On one mixed
+  pair (twist one end, bend the other) every method is far off (best 5.7 %): both sides move the
+  same part a lot, and small frame errors multiply a large displacement.
+- On swell + relief, plain offsets beat even the told-order transfer (0.112 against 0.147):
+  rotation-only frames do not scale detail.
+
+**Conflicts**: thresholds tuned on 13 meshes, reported on the other 24 (168 cases that should be
+flagged, 312 that should not):
+
+| Detector | Missed | False alarms |
+| --- | --- | --- |
+| tuned (coarse 0.002, fine 0.012, comparable 0.75, at least 2 patches) | 32, all partial overlaps (0 of 96 full conflicts) | 25 (8 %) |
+| first rule, frozen from the development mesh | 1 | 200 (64 %) |
+| released band merge | 61 | 84 |
+| cSculpt (never flags) | 168 | 0 |
+
+## 4. Recommendation
+
+**Stop the "patch-by-patch automatic ordering" paper as planned.** The plan's rule (pick the side
+with the larger bend) misses the go bar by 3×, and the version that passes on single-role edits is
+matched by the simple baseline the plan asked to compare against. cSculpt already covers "three
+files, no history, no order".
+
+What might survive is a poster-sized observation: you do not need the order, because transferring
+detail both ways and keeping the result a reference-free detail score prefers matches the told
+order. Alongside it, an order-free conflict detector with measured rates, which cSculpt does not
+have. Both rest on synthetic edits and generator labels; they need the artist dataset, two-person
+labels and the blind study before any claim.
+
+## 5. Reproduce
+
+```bash
+python3 -m venv research/.venv
+research/.venv/bin/pip install thingi10k pymeshlab -e .
+research/.venv/bin/python research/build_dataset.py   # downloads Thingi10K (~10 GB) into research/data/
+research/.venv/bin/python research/run_eval.py --workers 12
+research/.venv/bin/python research/analyze.py
+```
+
+Mesh credits (author, licence, source URL) are in `dataset_manifest.json`. The remeshed meshes are
+derivatives under the same licences and are not committed.
