@@ -1,0 +1,7744 @@
+{
+ "generated_by": "research/family2.py",
+ "summary": {
+  "cases": 407,
+  "dropped_invalid_labels": 3,
+  "position_pct": {
+   "told_order": {
+    "mean": 0.1241,
+    "ci95": [
+     0.105,
+     0.1436
+    ]
+   },
+   "wrong_order": {
+    "mean": 1.5874,
+    "ci95": [
+     1.2851,
+     1.904
+    ]
+   },
+   "both_ways_pick": {
+    "mean": 0.124,
+    "ci95": [
+     0.105,
+     0.1436
+    ]
+   },
+   "per_patch_score": {
+    "mean": 0.1232,
+    "ci95": [
+     0.1042,
+     0.1428
+    ]
+   },
+   "offsets": {
+    "mean": 0.2187,
+    "ci95": [
+     0.2028,
+     0.2343
+    ]
+   },
+   "released": {
+    "mean": 0.2103,
+    "ci95": [
+     0.1935,
+     0.2271
+    ]
+   },
+   "csculpt": {
+    "mean": 0.7056,
+    "ci95": [
+     0.6455,
+     0.7792
+    ]
+   }
+  },
+  "detector_wrong": {
+   "flagged": {
+    "compatible": "27/221",
+    "partly": "29/72",
+    "conflicting": "24/111"
+   },
+   "released_flagged": {
+    "compatible": "10/221",
+    "partly": "6/72",
+    "conflicting": "27/111"
+   }
+  },
+  "per_pair_wrong": {
+   "skin35+stroke": "5/37",
+   "skin50+carved stroke": "6/37",
+   "skin35+smoothing": "2/37",
+   "skin25+medium relief": "5/37",
+   "one joint 60+stroke": "9/37",
+   "strokes apart": "0/36",
+   "strokes crossing": "19/37",
+   "strokes half shared": "10/35",
+   "two skin poses": "0/37",
+   "stroke vs opposite": "0/37",
+   "relief vs smoothing": "24/37"
+  }
+ },
+ "rows": [
+  {
+   "mesh": "character_101619",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.793,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11943,
+    "wrong_order": 1.67451,
+    "both_ways_pick": 0.11943,
+    "per_patch_score": 0.11938,
+    "offsets": 0.39433,
+    "released": 0.31614,
+    "csculpt": 0.79392
+   },
+   "normal_deg": {
+    "told_order": 0.24,
+    "wrong_order": 7.281,
+    "both_ways_pick": 0.24,
+    "per_patch_score": 0.238,
+    "offsets": 1.078,
+    "released": 1.214,
+    "csculpt": 2.2
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.783,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.13134,
+    "wrong_order": 0.84766,
+    "both_ways_pick": 0.13134,
+    "per_patch_score": 0.13125,
+    "offsets": 0.22919,
+    "released": 0.20939,
+    "csculpt": 0.83839
+   },
+   "normal_deg": {
+    "told_order": 0.721,
+    "wrong_order": 4.981,
+    "both_ways_pick": 0.721,
+    "per_patch_score": 0.719,
+    "offsets": 0.761,
+    "released": 1.357,
+    "csculpt": 3.463
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.992,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17799,
+    "wrong_order": 3.61213,
+    "both_ways_pick": 0.17799,
+    "per_patch_score": 0.17799,
+    "offsets": 0.41365,
+    "released": 0.42992,
+    "csculpt": 0.66068
+   },
+   "normal_deg": {
+    "told_order": 1.896,
+    "wrong_order": 25.599,
+    "both_ways_pick": 1.896,
+    "per_patch_score": 1.896,
+    "offsets": 5.676,
+    "released": 4.73,
+    "csculpt": 5.223
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.859,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05002,
+    "wrong_order": 1.63406,
+    "both_ways_pick": 0.05002,
+    "per_patch_score": 0.05002,
+    "offsets": 0.17655,
+    "released": 0.12506,
+    "csculpt": 0.63327
+   },
+   "normal_deg": {
+    "told_order": 0.361,
+    "wrong_order": 13.739,
+    "both_ways_pick": 0.361,
+    "per_patch_score": 0.361,
+    "offsets": 1.663,
+    "released": 1.169,
+    "csculpt": 4.366
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.578,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11267,
+    "wrong_order": 0.84592,
+    "both_ways_pick": 0.11267,
+    "per_patch_score": 0.11263,
+    "offsets": 0.32842,
+    "released": 0.26631,
+    "csculpt": 0.66352
+   },
+   "normal_deg": {
+    "told_order": 0.132,
+    "wrong_order": 4.131,
+    "both_ways_pick": 0.132,
+    "per_patch_score": 0.129,
+    "offsets": 0.573,
+    "released": 0.836,
+    "csculpt": 1.308
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 1e-05,
+    "wrong_order": 1e-05,
+    "both_ways_pick": 1e-05,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 2e-05,
+    "csculpt": 0.11247
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.099
+   }
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.492,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.892,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.997,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_101619",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.993,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.933,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.38504,
+    "wrong_order": 1.81974,
+    "both_ways_pick": 0.38504,
+    "per_patch_score": 0.38426,
+    "offsets": 0.29313,
+    "released": 0.28588,
+    "csculpt": 0.62129
+   },
+   "normal_deg": {
+    "told_order": 1.322,
+    "wrong_order": 5.731,
+    "both_ways_pick": 1.322,
+    "per_patch_score": 1.346,
+    "offsets": 1.109,
+    "released": 1.534,
+    "csculpt": 2.696
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.938,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.42008,
+    "wrong_order": 2.37555,
+    "both_ways_pick": 0.42008,
+    "per_patch_score": 0.42008,
+    "offsets": 0.2337,
+    "released": 0.23823,
+    "csculpt": 0.85025
+   },
+   "normal_deg": {
+    "told_order": 1.739,
+    "wrong_order": 6.722,
+    "both_ways_pick": 1.739,
+    "per_patch_score": 1.739,
+    "offsets": 0.893,
+    "released": 1.416,
+    "csculpt": 3.001
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.93,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.2751,
+    "wrong_order": 4.06194,
+    "both_ways_pick": 0.2751,
+    "per_patch_score": 0.2751,
+    "offsets": 0.33219,
+    "released": 0.41357,
+    "csculpt": 0.95356
+   },
+   "normal_deg": {
+    "told_order": 4.708,
+    "wrong_order": 26.508,
+    "both_ways_pick": 4.708,
+    "per_patch_score": 4.708,
+    "offsets": 5.308,
+    "released": 6.001,
+    "csculpt": 8.552
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.865,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.19803,
+    "wrong_order": 1.76194,
+    "both_ways_pick": 0.19803,
+    "per_patch_score": 0.19803,
+    "offsets": 0.16115,
+    "released": 0.18308,
+    "csculpt": 0.92807
+   },
+   "normal_deg": {
+    "told_order": 2.297,
+    "wrong_order": 19.328,
+    "both_ways_pick": 2.297,
+    "per_patch_score": 2.297,
+    "offsets": 1.746,
+    "released": 2.933,
+    "csculpt": 7.667
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.585,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.19092,
+    "wrong_order": 0.63842,
+    "both_ways_pick": 0.19092,
+    "per_patch_score": 0.19052,
+    "offsets": 0.2752,
+    "released": 0.25845,
+    "csculpt": 0.59078
+   },
+   "normal_deg": {
+    "told_order": 0.324,
+    "wrong_order": 2.035,
+    "both_ways_pick": 0.324,
+    "per_patch_score": 0.322,
+    "offsets": 0.436,
+    "released": 0.557,
+    "csculpt": 2.222
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01294,
+    "wrong_order": 0.00889,
+    "both_ways_pick": 0.00889,
+    "per_patch_score": 0.00081,
+    "offsets": 0.0,
+    "released": 0.00892,
+    "csculpt": 0.08424
+   },
+   "normal_deg": {
+    "told_order": 0.044,
+    "wrong_order": 0.007,
+    "both_ways_pick": 0.007,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.026,
+    "csculpt": 0.253
+   }
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.318,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.663,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_1356634",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.942,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.782,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10536,
+    "wrong_order": 1.14836,
+    "both_ways_pick": 0.10536,
+    "per_patch_score": 0.10536,
+    "offsets": 0.23051,
+    "released": 0.18027,
+    "csculpt": 0.53821
+   },
+   "normal_deg": {
+    "told_order": 0.347,
+    "wrong_order": 4.793,
+    "both_ways_pick": 0.347,
+    "per_patch_score": 0.347,
+    "offsets": 0.6,
+    "released": 0.662,
+    "csculpt": 1.934
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.776,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12388,
+    "wrong_order": 0.79337,
+    "both_ways_pick": 0.12388,
+    "per_patch_score": 0.12388,
+    "offsets": 0.21775,
+    "released": 0.19133,
+    "csculpt": 0.63034
+   },
+   "normal_deg": {
+    "told_order": 0.64,
+    "wrong_order": 3.82,
+    "both_ways_pick": 0.64,
+    "per_patch_score": 0.64,
+    "offsets": 0.682,
+    "released": 0.826,
+    "csculpt": 2.478
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.926,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.26524,
+    "wrong_order": 4.71027,
+    "both_ways_pick": 0.26524,
+    "per_patch_score": 0.26524,
+    "offsets": 0.46248,
+    "released": 0.53092,
+    "csculpt": 1.13121
+   },
+   "normal_deg": {
+    "told_order": 3.924,
+    "wrong_order": 36.177,
+    "both_ways_pick": 3.924,
+    "per_patch_score": 3.924,
+    "offsets": 6.194,
+    "released": 6.933,
+    "csculpt": 8.552
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.836,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12263,
+    "wrong_order": 1.46457,
+    "both_ways_pick": 0.12263,
+    "per_patch_score": 0.12263,
+    "offsets": 0.14413,
+    "released": 0.13158,
+    "csculpt": 0.78951
+   },
+   "normal_deg": {
+    "told_order": 1.348,
+    "wrong_order": 14.173,
+    "both_ways_pick": 1.348,
+    "per_patch_score": 1.348,
+    "offsets": 1.534,
+    "released": 1.936,
+    "csculpt": 5.835
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.577,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07545,
+    "wrong_order": 0.43644,
+    "both_ways_pick": 0.07545,
+    "per_patch_score": 0.07425,
+    "offsets": 0.26556,
+    "released": 0.22978,
+    "csculpt": 0.53205
+   },
+   "normal_deg": {
+    "told_order": 0.137,
+    "wrong_order": 1.526,
+    "both_ways_pick": 0.137,
+    "per_patch_score": 0.136,
+    "offsets": 0.425,
+    "released": 0.558,
+    "csculpt": 1.306
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.08393
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.112
+   }
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.247,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.529,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_255172",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.995,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.857,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.43038,
+    "wrong_order": 3.243,
+    "both_ways_pick": 0.43038,
+    "per_patch_score": 0.39535,
+    "offsets": 0.41917,
+    "released": 0.3976,
+    "csculpt": 0.38037
+   },
+   "normal_deg": {
+    "told_order": 1.705,
+    "wrong_order": 5.974,
+    "both_ways_pick": 1.705,
+    "per_patch_score": 1.489,
+    "offsets": 2.06,
+    "released": 2.14,
+    "csculpt": 1.768
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.86,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.44852,
+    "wrong_order": 6.33575,
+    "both_ways_pick": 0.44852,
+    "per_patch_score": 0.44852,
+    "offsets": 0.28913,
+    "released": 0.31131,
+    "csculpt": 1.3353
+   },
+   "normal_deg": {
+    "told_order": 2.134,
+    "wrong_order": 5.867,
+    "both_ways_pick": 2.134,
+    "per_patch_score": 2.134,
+    "offsets": 1.978,
+    "released": 2.394,
+    "csculpt": 3.884
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.951,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.22671,
+    "wrong_order": 5.01339,
+    "both_ways_pick": 0.22671,
+    "per_patch_score": 0.22671,
+    "offsets": 0.35084,
+    "released": 0.3684,
+    "csculpt": 1.0099
+   },
+   "normal_deg": {
+    "told_order": 9.099,
+    "wrong_order": 46.186,
+    "both_ways_pick": 9.099,
+    "per_patch_score": 9.099,
+    "offsets": 12.718,
+    "released": 12.892,
+    "csculpt": 11.393
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.927,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12723,
+    "wrong_order": 2.83578,
+    "both_ways_pick": 0.12723,
+    "per_patch_score": 0.12723,
+    "offsets": 0.18003,
+    "released": 0.16824,
+    "csculpt": 0.76514
+   },
+   "normal_deg": {
+    "told_order": 2.428,
+    "wrong_order": 31.319,
+    "both_ways_pick": 2.428,
+    "per_patch_score": 2.428,
+    "offsets": 3.906,
+    "released": 3.679,
+    "csculpt": 7.317
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.659,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.33144,
+    "wrong_order": 1.17888,
+    "both_ways_pick": 0.33144,
+    "per_patch_score": 0.33144,
+    "offsets": 0.37521,
+    "released": 0.35348,
+    "csculpt": 0.25454
+   },
+   "normal_deg": {
+    "told_order": 1.065,
+    "wrong_order": 4.187,
+    "both_ways_pick": 1.065,
+    "per_patch_score": 1.065,
+    "offsets": 1.461,
+    "released": 1.476,
+    "csculpt": 0.915
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.02538
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.039
+   }
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.32,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.558,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_32770",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.969,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.992,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.36745,
+    "wrong_order": 1.99592,
+    "both_ways_pick": 0.36745,
+    "per_patch_score": 0.36745,
+    "offsets": 0.36772,
+    "released": 0.3635,
+    "csculpt": 0.6707
+   },
+   "normal_deg": {
+    "told_order": 1.246,
+    "wrong_order": 10.035,
+    "both_ways_pick": 1.246,
+    "per_patch_score": 1.246,
+    "offsets": 1.372,
+    "released": 1.93,
+    "csculpt": 2.896
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.992,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.45632,
+    "wrong_order": 2.14839,
+    "both_ways_pick": 0.45632,
+    "per_patch_score": 0.45632,
+    "offsets": 0.31512,
+    "released": 0.34079,
+    "csculpt": 0.90711
+   },
+   "normal_deg": {
+    "told_order": 1.591,
+    "wrong_order": 10.863,
+    "both_ways_pick": 1.591,
+    "per_patch_score": 1.591,
+    "offsets": 0.95,
+    "released": 2.195,
+    "csculpt": 3.501
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.953,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16136,
+    "wrong_order": 1.24949,
+    "both_ways_pick": 0.16136,
+    "per_patch_score": 0.16136,
+    "offsets": 0.19918,
+    "released": 0.28615,
+    "csculpt": 0.50632
+   },
+   "normal_deg": {
+    "told_order": 3.123,
+    "wrong_order": 10.074,
+    "both_ways_pick": 3.123,
+    "per_patch_score": 3.123,
+    "offsets": 3.283,
+    "released": 2.928,
+    "csculpt": 3.674
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.888,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09611,
+    "wrong_order": 0.85098,
+    "both_ways_pick": 0.09611,
+    "per_patch_score": 0.09611,
+    "offsets": 0.15003,
+    "released": 0.11953,
+    "csculpt": 0.82186
+   },
+   "normal_deg": {
+    "told_order": 1.283,
+    "wrong_order": 8.148,
+    "both_ways_pick": 1.283,
+    "per_patch_score": 1.283,
+    "offsets": 1.042,
+    "released": 1.492,
+    "csculpt": 6.798
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.674,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18274,
+    "wrong_order": 0.80997,
+    "both_ways_pick": 0.18274,
+    "per_patch_score": 0.18274,
+    "offsets": 0.33282,
+    "released": 0.31945,
+    "csculpt": 0.66177
+   },
+   "normal_deg": {
+    "told_order": 0.407,
+    "wrong_order": 3.927,
+    "both_ways_pick": 0.407,
+    "per_patch_score": 0.407,
+    "offsets": 0.612,
+    "released": 1.322,
+    "csculpt": 2.608
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00664,
+    "wrong_order": 0.007,
+    "both_ways_pick": 0.007,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 0.00926,
+    "csculpt": 0.09042
+   },
+   "normal_deg": {
+    "told_order": 0.013,
+    "wrong_order": 0.01,
+    "both_ways_pick": 0.01,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.053,
+    "csculpt": 0.246
+   }
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.378,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.774,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_41360",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.917,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07007,
+    "wrong_order": 2.08529,
+    "both_ways_pick": 0.07007,
+    "per_patch_score": 0.07007,
+    "offsets": 0.32842,
+    "released": 0.30337,
+    "csculpt": 0.51896
+   },
+   "normal_deg": {
+    "told_order": 0.206,
+    "wrong_order": 8.255,
+    "both_ways_pick": 0.206,
+    "per_patch_score": 0.206,
+    "offsets": 1.187,
+    "released": 1.16,
+    "csculpt": 2.18
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09857,
+    "wrong_order": 1.77634,
+    "both_ways_pick": 0.09857,
+    "per_patch_score": 0.09857,
+    "offsets": 0.2605,
+    "released": 0.24173,
+    "csculpt": 0.57345
+   },
+   "normal_deg": {
+    "told_order": 0.481,
+    "wrong_order": 9.266,
+    "both_ways_pick": 0.481,
+    "per_patch_score": 0.481,
+    "offsets": 0.974,
+    "released": 1.396,
+    "csculpt": 2.882
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.917,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.21288,
+    "wrong_order": 6.27001,
+    "both_ways_pick": 0.21288,
+    "per_patch_score": 0.21288,
+    "offsets": 0.60409,
+    "released": 0.66609,
+    "csculpt": 2.02992
+   },
+   "normal_deg": {
+    "told_order": 2.777,
+    "wrong_order": 40.862,
+    "both_ways_pick": 2.777,
+    "per_patch_score": 2.777,
+    "offsets": 10.199,
+    "released": 9.749,
+    "csculpt": 8.159
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.889,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.03311,
+    "wrong_order": 3.98118,
+    "both_ways_pick": 0.03311,
+    "per_patch_score": 0.03311,
+    "offsets": 0.17204,
+    "released": 0.13939,
+    "csculpt": 1.27132
+   },
+   "normal_deg": {
+    "told_order": 0.302,
+    "wrong_order": 23.323,
+    "both_ways_pick": 0.302,
+    "per_patch_score": 0.302,
+    "offsets": 2.885,
+    "released": 2.496,
+    "csculpt": 4.741
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.67,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.03359,
+    "wrong_order": 1.10591,
+    "both_ways_pick": 0.03359,
+    "per_patch_score": 0.02756,
+    "offsets": 0.1995,
+    "released": 0.16774,
+    "csculpt": 0.54162
+   },
+   "normal_deg": {
+    "told_order": 0.065,
+    "wrong_order": 4.65,
+    "both_ways_pick": 0.065,
+    "per_patch_score": 0.061,
+    "offsets": 0.53,
+    "released": 0.755,
+    "csculpt": 1.745
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 2e-05,
+    "wrong_order": 1e-05,
+    "both_ways_pick": 1e-05,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 4e-05,
+    "csculpt": 0.0272
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.109
+   }
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.271,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.783,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_548871",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.988,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.733,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.14141,
+    "wrong_order": 1.06072,
+    "both_ways_pick": 0.14141,
+    "per_patch_score": 0.14141,
+    "offsets": 0.23991,
+    "released": 0.21643,
+    "csculpt": 0.65824
+   },
+   "normal_deg": {
+    "told_order": 0.179,
+    "wrong_order": 5.204,
+    "both_ways_pick": 0.179,
+    "per_patch_score": 0.179,
+    "offsets": 0.412,
+    "released": 0.767,
+    "csculpt": 2.087
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.739,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15689,
+    "wrong_order": 0.55439,
+    "both_ways_pick": 0.15689,
+    "per_patch_score": 0.15689,
+    "offsets": 0.16846,
+    "released": 0.19211,
+    "csculpt": 0.84345
+   },
+   "normal_deg": {
+    "told_order": 0.447,
+    "wrong_order": 2.953,
+    "both_ways_pick": 0.447,
+    "per_patch_score": 0.447,
+    "offsets": 0.213,
+    "released": 0.929,
+    "csculpt": 2.938
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.954,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.25876,
+    "wrong_order": 1.96454,
+    "both_ways_pick": 0.25876,
+    "per_patch_score": 0.25876,
+    "offsets": 0.34823,
+    "released": 0.42948,
+    "csculpt": 0.83287
+   },
+   "normal_deg": {
+    "told_order": 4.177,
+    "wrong_order": 19.065,
+    "both_ways_pick": 4.177,
+    "per_patch_score": 4.177,
+    "offsets": 4.592,
+    "released": 4.813,
+    "csculpt": 6.277
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.87,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15998,
+    "wrong_order": 0.99815,
+    "both_ways_pick": 0.15998,
+    "per_patch_score": 0.15998,
+    "offsets": 0.15978,
+    "released": 0.13722,
+    "csculpt": 0.73796
+   },
+   "normal_deg": {
+    "told_order": 1.528,
+    "wrong_order": 12.665,
+    "both_ways_pick": 1.528,
+    "per_patch_score": 1.528,
+    "offsets": 1.606,
+    "released": 1.839,
+    "csculpt": 6.735
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.571,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10516,
+    "wrong_order": 0.66229,
+    "both_ways_pick": 0.10516,
+    "per_patch_score": 0.10499,
+    "offsets": 0.12981,
+    "released": 0.13113,
+    "csculpt": 0.76069
+   },
+   "normal_deg": {
+    "told_order": 0.122,
+    "wrong_order": 2.974,
+    "both_ways_pick": 0.122,
+    "per_patch_score": 0.116,
+    "offsets": 0.168,
+    "released": 0.508,
+    "csculpt": 1.771
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.075,
+   "valid": false,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01672,
+    "wrong_order": 0.02317,
+    "both_ways_pick": 0.01672,
+    "per_patch_score": 0.01362,
+    "offsets": 0.0,
+    "released": 0.01441,
+    "csculpt": 0.13362
+   },
+   "normal_deg": {
+    "told_order": 0.015,
+    "wrong_order": 0.019,
+    "both_ways_pick": 0.015,
+    "per_patch_score": 0.012,
+    "offsets": 0.0,
+    "released": 0.041,
+    "csculpt": 0.462
+   }
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.41,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.729,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_58938",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.961,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.824,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04935,
+    "wrong_order": 7.21513,
+    "both_ways_pick": 0.04935,
+    "per_patch_score": 0.04804,
+    "offsets": 0.64091,
+    "released": 0.62387,
+    "csculpt": 1.61815
+   },
+   "normal_deg": {
+    "told_order": 0.384,
+    "wrong_order": 27.34,
+    "both_ways_pick": 0.384,
+    "per_patch_score": 0.387,
+    "offsets": 5.064,
+    "released": 4.957,
+    "csculpt": 3.535
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.823,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07299,
+    "wrong_order": 6.5899,
+    "both_ways_pick": 0.07299,
+    "per_patch_score": 0.07298,
+    "offsets": 0.5137,
+    "released": 0.51083,
+    "csculpt": 1.03504
+   },
+   "normal_deg": {
+    "told_order": 0.723,
+    "wrong_order": 29.973,
+    "both_ways_pick": 0.723,
+    "per_patch_score": 0.722,
+    "offsets": 4.68,
+    "released": 5.018,
+    "csculpt": 4.994
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.892,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04032,
+    "wrong_order": 4.11641,
+    "both_ways_pick": 0.04032,
+    "per_patch_score": 0.04032,
+    "offsets": 0.2105,
+    "released": 0.21979,
+    "csculpt": 0.36642
+   },
+   "normal_deg": {
+    "told_order": 0.468,
+    "wrong_order": 28.156,
+    "both_ways_pick": 0.468,
+    "per_patch_score": 0.468,
+    "offsets": 3.278,
+    "released": 3.127,
+    "csculpt": 2.538
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.844,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01949,
+    "wrong_order": 3.46135,
+    "both_ways_pick": 0.01949,
+    "per_patch_score": 0.01949,
+    "offsets": 0.13792,
+    "released": 0.13006,
+    "csculpt": 0.48055
+   },
+   "normal_deg": {
+    "told_order": 0.251,
+    "wrong_order": 31.122,
+    "both_ways_pick": 0.251,
+    "per_patch_score": 0.251,
+    "offsets": 2.235,
+    "released": 2.189,
+    "csculpt": 2.96
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.588,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04143,
+    "wrong_order": 4.20952,
+    "both_ways_pick": 0.04143,
+    "per_patch_score": 0.04143,
+    "offsets": 0.51733,
+    "released": 0.47887,
+    "csculpt": 1.16301
+   },
+   "normal_deg": {
+    "told_order": 0.253,
+    "wrong_order": 19.626,
+    "both_ways_pick": 0.253,
+    "per_patch_score": 0.253,
+    "offsets": 3.387,
+    "released": 3.206,
+    "csculpt": 2.777
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 9e-05,
+    "wrong_order": 9e-05,
+    "both_ways_pick": 9e-05,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 9e-05,
+    "csculpt": 0.16889
+   },
+   "normal_deg": {
+    "told_order": 0.001,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.001,
+    "csculpt": 0.181
+   }
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.656,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.563,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_635752",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.981,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.951,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16805,
+    "wrong_order": 1.29754,
+    "both_ways_pick": 0.16805,
+    "per_patch_score": 0.16805,
+    "offsets": 0.32004,
+    "released": 0.23004,
+    "csculpt": 0.5665
+   },
+   "normal_deg": {
+    "told_order": 0.444,
+    "wrong_order": 6.093,
+    "both_ways_pick": 0.444,
+    "per_patch_score": 0.444,
+    "offsets": 1.059,
+    "released": 1.635,
+    "csculpt": 2.622
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.957,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.2314,
+    "wrong_order": 0.83116,
+    "both_ways_pick": 0.2314,
+    "per_patch_score": 0.2314,
+    "offsets": 0.1997,
+    "released": 0.22076,
+    "csculpt": 0.64335
+   },
+   "normal_deg": {
+    "told_order": 0.799,
+    "wrong_order": 5.646,
+    "both_ways_pick": 0.799,
+    "per_patch_score": 0.799,
+    "offsets": 0.588,
+    "released": 1.665,
+    "csculpt": 2.976
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.911,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.24603,
+    "wrong_order": 1.91663,
+    "both_ways_pick": 0.24603,
+    "per_patch_score": 0.24603,
+    "offsets": 0.32871,
+    "released": 0.36256,
+    "csculpt": 0.82684
+   },
+   "normal_deg": {
+    "told_order": 2.483,
+    "wrong_order": 16.844,
+    "both_ways_pick": 2.483,
+    "per_patch_score": 2.483,
+    "offsets": 3.144,
+    "released": 3.46,
+    "csculpt": 6.153
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.856,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11332,
+    "wrong_order": 0.69905,
+    "both_ways_pick": 0.11332,
+    "per_patch_score": 0.11332,
+    "offsets": 0.16827,
+    "released": 0.13219,
+    "csculpt": 0.832
+   },
+   "normal_deg": {
+    "told_order": 1.147,
+    "wrong_order": 8.291,
+    "both_ways_pick": 1.147,
+    "per_patch_score": 1.147,
+    "offsets": 1.458,
+    "released": 1.599,
+    "csculpt": 6.544
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.641,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.1066,
+    "wrong_order": 0.51069,
+    "both_ways_pick": 0.1066,
+    "per_patch_score": 0.10525,
+    "offsets": 0.27161,
+    "released": 0.18762,
+    "csculpt": 0.48808
+   },
+   "normal_deg": {
+    "told_order": 0.15,
+    "wrong_order": 2.835,
+    "both_ways_pick": 0.15,
+    "per_patch_score": 0.149,
+    "offsets": 0.584,
+    "released": 0.906,
+    "csculpt": 1.559
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00055,
+    "wrong_order": 0.0007,
+    "both_ways_pick": 0.0007,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 0.00109,
+    "csculpt": 0.0735
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.007,
+    "csculpt": 0.161
+   }
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.281,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.609,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.996,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_64957",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.969,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.35984,
+    "wrong_order": 3.96333,
+    "both_ways_pick": 0.35984,
+    "per_patch_score": 0.35984,
+    "offsets": 0.48761,
+    "released": 0.43613,
+    "csculpt": 0.37196
+   },
+   "normal_deg": {
+    "told_order": 1.38,
+    "wrong_order": 9.103,
+    "both_ways_pick": 1.38,
+    "per_patch_score": 1.38,
+    "offsets": 2.469,
+    "released": 2.59,
+    "csculpt": 1.945
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.24469,
+    "wrong_order": 7.74084,
+    "both_ways_pick": 0.24469,
+    "per_patch_score": 0.24469,
+    "offsets": 0.3683,
+    "released": 0.38284,
+    "csculpt": 1.37914
+   },
+   "normal_deg": {
+    "told_order": 1.509,
+    "wrong_order": 10.057,
+    "both_ways_pick": 1.509,
+    "per_patch_score": 1.509,
+    "offsets": 3.018,
+    "released": 3.997,
+    "csculpt": 4.143
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.962,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.23792,
+    "wrong_order": 4.62874,
+    "both_ways_pick": 0.23792,
+    "per_patch_score": 0.23792,
+    "offsets": 0.35253,
+    "released": 0.37602,
+    "csculpt": 1.29221
+   },
+   "normal_deg": {
+    "told_order": 9.788,
+    "wrong_order": 44.437,
+    "both_ways_pick": 9.788,
+    "per_patch_score": 9.788,
+    "offsets": 14.631,
+    "released": 14.894,
+    "csculpt": 12.071
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.932,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.20483,
+    "wrong_order": 3.44889,
+    "both_ways_pick": 0.20483,
+    "per_patch_score": 0.20483,
+    "offsets": 0.17957,
+    "released": 0.18759,
+    "csculpt": 0.83539
+   },
+   "normal_deg": {
+    "told_order": 3.542,
+    "wrong_order": 35.023,
+    "both_ways_pick": 3.542,
+    "per_patch_score": 3.542,
+    "offsets": 3.683,
+    "released": 4.482,
+    "csculpt": 7.612
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.635,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0617,
+    "wrong_order": 1.43469,
+    "both_ways_pick": 0.0617,
+    "per_patch_score": 0.0617,
+    "offsets": 0.4673,
+    "released": 0.43408,
+    "csculpt": 0.18902
+   },
+   "normal_deg": {
+    "told_order": 0.087,
+    "wrong_order": 5.512,
+    "both_ways_pick": 0.087,
+    "per_patch_score": 0.087,
+    "offsets": 1.83,
+    "released": 1.851,
+    "csculpt": 0.633
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.03677
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.061
+   }
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.371,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.918,
+   "valid": false,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_69930",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.969,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.973,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.24919,
+    "wrong_order": 5.76482,
+    "both_ways_pick": 0.24919,
+    "per_patch_score": 0.24919,
+    "offsets": 0.54541,
+    "released": 0.49691,
+    "csculpt": 2.62898
+   },
+   "normal_deg": {
+    "told_order": 1.13,
+    "wrong_order": 24.473,
+    "both_ways_pick": 1.13,
+    "per_patch_score": 1.13,
+    "offsets": 3.308,
+    "released": 3.604,
+    "csculpt": 5.261
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.973,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.35997,
+    "wrong_order": 7.2116,
+    "both_ways_pick": 0.35997,
+    "per_patch_score": 0.35997,
+    "offsets": 0.44663,
+    "released": 0.44032,
+    "csculpt": 2.88298
+   },
+   "normal_deg": {
+    "told_order": 2.074,
+    "wrong_order": 23.803,
+    "both_ways_pick": 2.074,
+    "per_patch_score": 2.074,
+    "offsets": 3.35,
+    "released": 4.353,
+    "csculpt": 6.715
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.942,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.08144,
+    "wrong_order": 4.89344,
+    "both_ways_pick": 0.08144,
+    "per_patch_score": 0.08144,
+    "offsets": 0.26482,
+    "released": 0.26691,
+    "csculpt": 1.44678
+   },
+   "normal_deg": {
+    "told_order": 2.476,
+    "wrong_order": 38.915,
+    "both_ways_pick": 2.476,
+    "per_patch_score": 2.476,
+    "offsets": 5.669,
+    "released": 4.334,
+    "csculpt": 5.554
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.882,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04382,
+    "wrong_order": 5.37702,
+    "both_ways_pick": 0.04382,
+    "per_patch_score": 0.04382,
+    "offsets": 0.15141,
+    "released": 0.13411,
+    "csculpt": 1.09414
+   },
+   "normal_deg": {
+    "told_order": 0.565,
+    "wrong_order": 28.609,
+    "both_ways_pick": 0.565,
+    "per_patch_score": 0.565,
+    "offsets": 2.069,
+    "released": 1.768,
+    "csculpt": 4.601
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.698,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18548,
+    "wrong_order": 2.47385,
+    "both_ways_pick": 0.18548,
+    "per_patch_score": 0.18548,
+    "offsets": 0.55513,
+    "released": 0.52518,
+    "csculpt": 1.61824
+   },
+   "normal_deg": {
+    "told_order": 0.854,
+    "wrong_order": 14.236,
+    "both_ways_pick": 0.854,
+    "per_patch_score": 0.854,
+    "offsets": 2.468,
+    "released": 2.895,
+    "csculpt": 5.051
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00073,
+    "wrong_order": 0.00196,
+    "both_ways_pick": 0.00073,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.00151,
+    "csculpt": 0.13331
+   },
+   "normal_deg": {
+    "told_order": 0.003,
+    "wrong_order": 0.006,
+    "both_ways_pick": 0.003,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.012,
+    "csculpt": 0.198
+   }
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.405,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.766,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_75984",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.929,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.871,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18639,
+    "wrong_order": 1.5646,
+    "both_ways_pick": 0.18639,
+    "per_patch_score": 0.17859,
+    "offsets": 0.33141,
+    "released": 0.1983,
+    "csculpt": 0.70426
+   },
+   "normal_deg": {
+    "told_order": 0.464,
+    "wrong_order": 8.55,
+    "both_ways_pick": 0.464,
+    "per_patch_score": 0.445,
+    "offsets": 1.304,
+    "released": 1.045,
+    "csculpt": 2.694
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.871,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18743,
+    "wrong_order": 1.20822,
+    "both_ways_pick": 0.18743,
+    "per_patch_score": 0.18743,
+    "offsets": 0.2763,
+    "released": 0.27825,
+    "csculpt": 0.66282
+   },
+   "normal_deg": {
+    "told_order": 1.05,
+    "wrong_order": 8.378,
+    "both_ways_pick": 1.05,
+    "per_patch_score": 1.05,
+    "offsets": 1.328,
+    "released": 1.638,
+    "csculpt": 3.83
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.888,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16121,
+    "wrong_order": 2.11042,
+    "both_ways_pick": 0.16121,
+    "per_patch_score": 0.16121,
+    "offsets": 0.24907,
+    "released": 0.33826,
+    "csculpt": 0.55049
+   },
+   "normal_deg": {
+    "told_order": 2.503,
+    "wrong_order": 17.636,
+    "both_ways_pick": 2.503,
+    "per_patch_score": 2.503,
+    "offsets": 3.779,
+    "released": 3.543,
+    "csculpt": 4.467
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.852,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.13703,
+    "wrong_order": 1.77318,
+    "both_ways_pick": 0.13703,
+    "per_patch_score": 0.13703,
+    "offsets": 0.13197,
+    "released": 0.11293,
+    "csculpt": 0.93628
+   },
+   "normal_deg": {
+    "told_order": 1.129,
+    "wrong_order": 14.765,
+    "both_ways_pick": 1.129,
+    "per_patch_score": 1.129,
+    "offsets": 1.242,
+    "released": 1.567,
+    "csculpt": 5.483
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.579,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05849,
+    "wrong_order": 0.73786,
+    "both_ways_pick": 0.05849,
+    "per_patch_score": 0.05849,
+    "offsets": 0.36105,
+    "released": 0.28155,
+    "csculpt": 0.63174
+   },
+   "normal_deg": {
+    "told_order": 0.122,
+    "wrong_order": 2.96,
+    "both_ways_pick": 0.122,
+    "per_patch_score": 0.122,
+    "offsets": 0.905,
+    "released": 0.915,
+    "csculpt": 1.58
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00275,
+    "wrong_order": 0.00304,
+    "both_ways_pick": 0.00275,
+    "per_patch_score": 0.00139,
+    "offsets": 0.0,
+    "released": 0.00314,
+    "csculpt": 0.1107
+   },
+   "normal_deg": {
+    "told_order": 0.006,
+    "wrong_order": 0.003,
+    "both_ways_pick": 0.006,
+    "per_patch_score": 0.003,
+    "offsets": 0.0,
+    "released": 0.013,
+    "csculpt": 0.101
+   }
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.354,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.77,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_79741",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.932,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.954,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.14156,
+    "wrong_order": 1.06085,
+    "both_ways_pick": 0.14156,
+    "per_patch_score": 0.14156,
+    "offsets": 0.22153,
+    "released": 0.20568,
+    "csculpt": 0.64832
+   },
+   "normal_deg": {
+    "told_order": 0.192,
+    "wrong_order": 4.809,
+    "both_ways_pick": 0.192,
+    "per_patch_score": 0.192,
+    "offsets": 0.371,
+    "released": 0.905,
+    "csculpt": 2.397
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.954,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.19366,
+    "wrong_order": 0.89293,
+    "both_ways_pick": 0.19366,
+    "per_patch_score": 0.19366,
+    "offsets": 0.19099,
+    "released": 0.1971,
+    "csculpt": 0.75342
+   },
+   "normal_deg": {
+    "told_order": 0.366,
+    "wrong_order": 4.081,
+    "both_ways_pick": 0.366,
+    "per_patch_score": 0.366,
+    "offsets": 0.24,
+    "released": 1.278,
+    "csculpt": 2.733
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.934,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.21026,
+    "wrong_order": 1.56255,
+    "both_ways_pick": 0.21026,
+    "per_patch_score": 0.21026,
+    "offsets": 0.26141,
+    "released": 0.3589,
+    "csculpt": 0.62605
+   },
+   "normal_deg": {
+    "told_order": 2.78,
+    "wrong_order": 11.395,
+    "both_ways_pick": 2.78,
+    "per_patch_score": 2.78,
+    "offsets": 3.603,
+    "released": 3.609,
+    "csculpt": 4.599
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.846,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11598,
+    "wrong_order": 0.92656,
+    "both_ways_pick": 0.11598,
+    "per_patch_score": 0.11598,
+    "offsets": 0.13981,
+    "released": 0.11637,
+    "csculpt": 0.83259
+   },
+   "normal_deg": {
+    "told_order": 1.313,
+    "wrong_order": 7.926,
+    "both_ways_pick": 1.313,
+    "per_patch_score": 1.313,
+    "offsets": 1.166,
+    "released": 1.501,
+    "csculpt": 6.637
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.62,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07038,
+    "wrong_order": 0.4009,
+    "both_ways_pick": 0.07038,
+    "per_patch_score": 0.07038,
+    "offsets": 0.15602,
+    "released": 0.1525,
+    "csculpt": 0.64366
+   },
+   "normal_deg": {
+    "told_order": 0.064,
+    "wrong_order": 1.74,
+    "both_ways_pick": 0.064,
+    "per_patch_score": 0.064,
+    "offsets": 0.14,
+    "released": 0.523,
+    "csculpt": 2.025
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00346,
+    "wrong_order": 0.00643,
+    "both_ways_pick": 0.00346,
+    "per_patch_score": 0.00085,
+    "offsets": 0.0,
+    "released": 0.00451,
+    "csculpt": 0.17336
+   },
+   "normal_deg": {
+    "told_order": 0.003,
+    "wrong_order": 0.006,
+    "both_ways_pick": 0.003,
+    "per_patch_score": 0.001,
+    "offsets": 0.0,
+    "released": 0.02,
+    "csculpt": 0.285
+   }
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.309,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.68,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_81148",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.957,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.882,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.037,
+    "wrong_order": 1.49543,
+    "both_ways_pick": 0.037,
+    "per_patch_score": 0.037,
+    "offsets": 0.21731,
+    "released": 0.17601,
+    "csculpt": 0.43501
+   },
+   "normal_deg": {
+    "told_order": 0.061,
+    "wrong_order": 4.873,
+    "both_ways_pick": 0.061,
+    "per_patch_score": 0.061,
+    "offsets": 0.407,
+    "released": 0.684,
+    "csculpt": 1.616
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.872,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04522,
+    "wrong_order": 0.7756,
+    "both_ways_pick": 0.04522,
+    "per_patch_score": 0.04522,
+    "offsets": 0.18947,
+    "released": 0.17811,
+    "csculpt": 0.42667
+   },
+   "normal_deg": {
+    "told_order": 0.145,
+    "wrong_order": 4.252,
+    "both_ways_pick": 0.145,
+    "per_patch_score": 0.145,
+    "offsets": 0.436,
+    "released": 0.783,
+    "csculpt": 1.908
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.97,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.19581,
+    "wrong_order": 2.62613,
+    "both_ways_pick": 0.19581,
+    "per_patch_score": 0.19581,
+    "offsets": 0.39557,
+    "released": 0.44976,
+    "csculpt": 0.8968
+   },
+   "normal_deg": {
+    "told_order": 2.81,
+    "wrong_order": 30.612,
+    "both_ways_pick": 2.81,
+    "per_patch_score": 2.81,
+    "offsets": 5.131,
+    "released": 4.308,
+    "csculpt": 6.605
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.86,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06419,
+    "wrong_order": 1.01729,
+    "both_ways_pick": 0.06419,
+    "per_patch_score": 0.06419,
+    "offsets": 0.1422,
+    "released": 0.09944,
+    "csculpt": 0.6525
+   },
+   "normal_deg": {
+    "told_order": 0.756,
+    "wrong_order": 13.615,
+    "both_ways_pick": 0.756,
+    "per_patch_score": 0.756,
+    "offsets": 1.179,
+    "released": 1.29,
+    "csculpt": 5.535
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.447,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00782,
+    "wrong_order": 0.63912,
+    "both_ways_pick": 0.00782,
+    "per_patch_score": 0.00782,
+    "offsets": 0.17262,
+    "released": 0.13082,
+    "csculpt": 0.30336
+   },
+   "normal_deg": {
+    "told_order": 0.008,
+    "wrong_order": 2.372,
+    "both_ways_pick": 0.008,
+    "per_patch_score": 0.008,
+    "offsets": 0.211,
+    "released": 0.314,
+    "csculpt": 0.806
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00026,
+    "wrong_order": 0.00191,
+    "both_ways_pick": 0.00026,
+    "per_patch_score": 0.00013,
+    "offsets": 0.0,
+    "released": 0.00132,
+    "csculpt": 0.04693
+   },
+   "normal_deg": {
+    "told_order": 0.001,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.006,
+    "csculpt": 0.031
+   }
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.293,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.883,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "character_95037",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.983,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.943,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16285,
+    "wrong_order": 1.17029,
+    "both_ways_pick": 0.16285,
+    "per_patch_score": 0.16285,
+    "offsets": 0.28918,
+    "released": 0.26894,
+    "csculpt": 0.58665
+   },
+   "normal_deg": {
+    "told_order": 0.44,
+    "wrong_order": 3.786,
+    "both_ways_pick": 0.44,
+    "per_patch_score": 0.44,
+    "offsets": 0.911,
+    "released": 0.726,
+    "csculpt": 2.006
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.935,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.19164,
+    "wrong_order": 1.02278,
+    "both_ways_pick": 0.19164,
+    "per_patch_score": 0.19164,
+    "offsets": 0.19014,
+    "released": 0.18294,
+    "csculpt": 0.61977
+   },
+   "normal_deg": {
+    "told_order": 0.526,
+    "wrong_order": 3.213,
+    "both_ways_pick": 0.526,
+    "per_patch_score": 0.526,
+    "offsets": 0.446,
+    "released": 0.702,
+    "csculpt": 1.843
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.909,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.55659,
+    "wrong_order": 5.92225,
+    "both_ways_pick": 0.55659,
+    "per_patch_score": 0.55659,
+    "offsets": 0.55496,
+    "released": 0.64115,
+    "csculpt": 1.49552
+   },
+   "normal_deg": {
+    "told_order": 10.036,
+    "wrong_order": 51.425,
+    "both_ways_pick": 10.036,
+    "per_patch_score": 10.036,
+    "offsets": 8.655,
+    "released": 10.871,
+    "csculpt": 16.072
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.845,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.23164,
+    "wrong_order": 1.39569,
+    "both_ways_pick": 0.23164,
+    "per_patch_score": 0.23164,
+    "offsets": 0.15548,
+    "released": 0.17494,
+    "csculpt": 0.87125
+   },
+   "normal_deg": {
+    "told_order": 3.463,
+    "wrong_order": 17.671,
+    "both_ways_pick": 3.463,
+    "per_patch_score": 3.463,
+    "offsets": 1.977,
+    "released": 2.92,
+    "csculpt": 8.469
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.593,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12667,
+    "wrong_order": 0.49775,
+    "both_ways_pick": 0.12667,
+    "per_patch_score": 0.12667,
+    "offsets": 0.2271,
+    "released": 0.22779,
+    "csculpt": 0.83533
+   },
+   "normal_deg": {
+    "told_order": 0.17,
+    "wrong_order": 1.661,
+    "both_ways_pick": 0.17,
+    "per_patch_score": 0.17,
+    "offsets": 0.27,
+    "released": 0.285,
+    "csculpt": 1.679
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 5e-05,
+    "wrong_order": 4e-05,
+    "both_ways_pick": 4e-05,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 9e-05,
+    "csculpt": 0.07114
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.197
+   }
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.394,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.742,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_105761",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.994,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.955,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12055,
+    "wrong_order": 2.38717,
+    "both_ways_pick": 0.12055,
+    "per_patch_score": 0.12055,
+    "offsets": 0.34984,
+    "released": 0.28969,
+    "csculpt": 0.53442
+   },
+   "normal_deg": {
+    "told_order": 0.131,
+    "wrong_order": 6.805,
+    "both_ways_pick": 0.131,
+    "per_patch_score": 0.131,
+    "offsets": 0.935,
+    "released": 0.928,
+    "csculpt": 2.127
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.946,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17079,
+    "wrong_order": 2.03172,
+    "both_ways_pick": 0.17079,
+    "per_patch_score": 0.17079,
+    "offsets": 0.22776,
+    "released": 0.20291,
+    "csculpt": 0.74701
+   },
+   "normal_deg": {
+    "told_order": 0.395,
+    "wrong_order": 7.602,
+    "both_ways_pick": 0.395,
+    "per_patch_score": 0.395,
+    "offsets": 0.847,
+    "released": 0.986,
+    "csculpt": 3.096
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.927,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18182,
+    "wrong_order": 1.73859,
+    "both_ways_pick": 0.18182,
+    "per_patch_score": 0.18182,
+    "offsets": 0.25706,
+    "released": 0.29618,
+    "csculpt": 0.67552
+   },
+   "normal_deg": {
+    "told_order": 2.262,
+    "wrong_order": 17.757,
+    "both_ways_pick": 2.262,
+    "per_patch_score": 2.262,
+    "offsets": 2.937,
+    "released": 2.947,
+    "csculpt": 5.462
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.859,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.08544,
+    "wrong_order": 1.36532,
+    "both_ways_pick": 0.08544,
+    "per_patch_score": 0.08544,
+    "offsets": 0.1585,
+    "released": 0.12796,
+    "csculpt": 0.60786
+   },
+   "normal_deg": {
+    "told_order": 0.594,
+    "wrong_order": 14.756,
+    "both_ways_pick": 0.594,
+    "per_patch_score": 0.594,
+    "offsets": 1.107,
+    "released": 1.095,
+    "csculpt": 5.084
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.608,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10508,
+    "wrong_order": 1.25039,
+    "both_ways_pick": 0.10508,
+    "per_patch_score": 0.10487,
+    "offsets": 0.29984,
+    "released": 0.25757,
+    "csculpt": 0.51287
+   },
+   "normal_deg": {
+    "told_order": 0.113,
+    "wrong_order": 3.667,
+    "both_ways_pick": 0.113,
+    "per_patch_score": 0.114,
+    "offsets": 0.633,
+    "released": 0.677,
+    "csculpt": 1.843
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0027,
+    "wrong_order": 0.00332,
+    "both_ways_pick": 0.0027,
+    "per_patch_score": 0.00129,
+    "offsets": 0.0,
+    "released": 0.00369,
+    "csculpt": 0.08663
+   },
+   "normal_deg": {
+    "told_order": 0.005,
+    "wrong_order": 0.004,
+    "both_ways_pick": 0.005,
+    "per_patch_score": 0.001,
+    "offsets": 0.0,
+    "released": 0.018,
+    "csculpt": 0.211
+   }
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.291,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.672,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_131453",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.982,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.922,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.33703,
+    "wrong_order": 2.38324,
+    "both_ways_pick": 0.33703,
+    "per_patch_score": 0.33703,
+    "offsets": 0.34608,
+    "released": 0.31348,
+    "csculpt": 0.76531
+   },
+   "normal_deg": {
+    "told_order": 1.541,
+    "wrong_order": 8.217,
+    "both_ways_pick": 1.541,
+    "per_patch_score": 1.541,
+    "offsets": 1.895,
+    "released": 2.471,
+    "csculpt": 3.964
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.925,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.39267,
+    "wrong_order": 1.35635,
+    "both_ways_pick": 0.39267,
+    "per_patch_score": 0.39267,
+    "offsets": 0.26646,
+    "released": 0.3663,
+    "csculpt": 0.84432
+   },
+   "normal_deg": {
+    "told_order": 2.048,
+    "wrong_order": 7.507,
+    "both_ways_pick": 2.048,
+    "per_patch_score": 2.048,
+    "offsets": 1.06,
+    "released": 2.673,
+    "csculpt": 3.716
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.919,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.32132,
+    "wrong_order": 2.32521,
+    "both_ways_pick": 0.32132,
+    "per_patch_score": 0.32132,
+    "offsets": 0.31063,
+    "released": 0.39893,
+    "csculpt": 0.96392
+   },
+   "normal_deg": {
+    "told_order": 5.158,
+    "wrong_order": 20.79,
+    "both_ways_pick": 5.158,
+    "per_patch_score": 5.158,
+    "offsets": 4.282,
+    "released": 4.874,
+    "csculpt": 6.303
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.854,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15105,
+    "wrong_order": 1.42529,
+    "both_ways_pick": 0.15105,
+    "per_patch_score": 0.15105,
+    "offsets": 0.13422,
+    "released": 0.12597,
+    "csculpt": 0.94997
+   },
+   "normal_deg": {
+    "told_order": 1.701,
+    "wrong_order": 14.25,
+    "both_ways_pick": 1.701,
+    "per_patch_score": 1.701,
+    "offsets": 1.351,
+    "released": 1.808,
+    "csculpt": 6.776
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.608,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16987,
+    "wrong_order": 0.66045,
+    "both_ways_pick": 0.16987,
+    "per_patch_score": 0.16987,
+    "offsets": 0.3067,
+    "released": 0.28249,
+    "csculpt": 0.76686
+   },
+   "normal_deg": {
+    "told_order": 0.352,
+    "wrong_order": 3.074,
+    "both_ways_pick": 0.352,
+    "per_patch_score": 0.352,
+    "offsets": 0.717,
+    "released": 1.097,
+    "csculpt": 2.945
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00078,
+    "wrong_order": 0.00088,
+    "both_ways_pick": 0.00078,
+    "per_patch_score": 0.00075,
+    "offsets": 0.0,
+    "released": 0.00151,
+    "csculpt": 0.08856
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.002,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.002,
+    "offsets": 0.0,
+    "released": 0.009,
+    "csculpt": 0.201
+   }
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.339,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.726,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_136634",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.977,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.932,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17517,
+    "wrong_order": 1.37097,
+    "both_ways_pick": 0.17517,
+    "per_patch_score": 0.17659,
+    "offsets": 0.28847,
+    "released": 0.29753,
+    "csculpt": 0.63959
+   },
+   "normal_deg": {
+    "told_order": 0.974,
+    "wrong_order": 5.555,
+    "both_ways_pick": 0.974,
+    "per_patch_score": 0.999,
+    "offsets": 1.216,
+    "released": 1.514,
+    "csculpt": 3.36
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.931,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.25834,
+    "wrong_order": 1.34121,
+    "both_ways_pick": 0.25834,
+    "per_patch_score": 0.25834,
+    "offsets": 0.21964,
+    "released": 0.23038,
+    "csculpt": 0.60447
+   },
+   "normal_deg": {
+    "told_order": 1.317,
+    "wrong_order": 5.542,
+    "both_ways_pick": 1.317,
+    "per_patch_score": 1.317,
+    "offsets": 0.734,
+    "released": 1.248,
+    "csculpt": 2.767
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.903,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.45384,
+    "wrong_order": 3.15351,
+    "both_ways_pick": 0.45384,
+    "per_patch_score": 0.45384,
+    "offsets": 0.40206,
+    "released": 0.42098,
+    "csculpt": 1.02506
+   },
+   "normal_deg": {
+    "told_order": 5.452,
+    "wrong_order": 21.578,
+    "both_ways_pick": 5.452,
+    "per_patch_score": 5.452,
+    "offsets": 4.571,
+    "released": 4.859,
+    "csculpt": 7.669
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.858,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.194,
+    "wrong_order": 1.28768,
+    "both_ways_pick": 0.194,
+    "per_patch_score": 0.194,
+    "offsets": 0.14093,
+    "released": 0.13992,
+    "csculpt": 0.8007
+   },
+   "normal_deg": {
+    "told_order": 1.741,
+    "wrong_order": 14.184,
+    "both_ways_pick": 1.741,
+    "per_patch_score": 1.741,
+    "offsets": 1.239,
+    "released": 1.468,
+    "csculpt": 5.733
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.592,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.08287,
+    "wrong_order": 0.43238,
+    "both_ways_pick": 0.08287,
+    "per_patch_score": 0.08287,
+    "offsets": 0.14014,
+    "released": 0.15969,
+    "csculpt": 0.67241
+   },
+   "normal_deg": {
+    "told_order": 0.215,
+    "wrong_order": 2.122,
+    "both_ways_pick": 0.215,
+    "per_patch_score": 0.215,
+    "offsets": 0.292,
+    "released": 0.528,
+    "csculpt": 2.155
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 4e-05,
+    "wrong_order": 5e-05,
+    "both_ways_pick": 5e-05,
+    "per_patch_score": 5e-05,
+    "offsets": 0.0,
+    "released": 8e-05,
+    "csculpt": 0.04817
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.104
+   }
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.319,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.725,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_161461",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.973,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.978,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15516,
+    "wrong_order": 1.73883,
+    "both_ways_pick": 0.15516,
+    "per_patch_score": 0.15516,
+    "offsets": 0.26048,
+    "released": 0.21432,
+    "csculpt": 0.4505
+   },
+   "normal_deg": {
+    "told_order": 0.395,
+    "wrong_order": 3.538,
+    "both_ways_pick": 0.395,
+    "per_patch_score": 0.395,
+    "offsets": 0.796,
+    "released": 0.808,
+    "csculpt": 1.584
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.971,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.18289,
+    "wrong_order": 1.47136,
+    "both_ways_pick": 0.18289,
+    "per_patch_score": 0.18289,
+    "offsets": 0.20786,
+    "released": 0.21675,
+    "csculpt": 0.51923
+   },
+   "normal_deg": {
+    "told_order": 0.653,
+    "wrong_order": 4.206,
+    "both_ways_pick": 0.653,
+    "per_patch_score": 0.653,
+    "offsets": 0.849,
+    "released": 1.402,
+    "csculpt": 2.155
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.92,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.64864,
+    "wrong_order": 3.8589,
+    "both_ways_pick": 0.64864,
+    "per_patch_score": 0.64864,
+    "offsets": 0.51764,
+    "released": 0.64685,
+    "csculpt": 2.37854
+   },
+   "normal_deg": {
+    "told_order": 7.94,
+    "wrong_order": 31.92,
+    "both_ways_pick": 7.94,
+    "per_patch_score": 7.94,
+    "offsets": 8.468,
+    "released": 9.557,
+    "csculpt": 11.529
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.861,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11943,
+    "wrong_order": 2.37658,
+    "both_ways_pick": 0.11943,
+    "per_patch_score": 0.11943,
+    "offsets": 0.15032,
+    "released": 0.12988,
+    "csculpt": 2.38031
+   },
+   "normal_deg": {
+    "told_order": 1.324,
+    "wrong_order": 16.815,
+    "both_ways_pick": 1.324,
+    "per_patch_score": 1.324,
+    "offsets": 1.525,
+    "released": 1.707,
+    "csculpt": 7.166
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.694,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.08167,
+    "wrong_order": 0.61676,
+    "both_ways_pick": 0.08167,
+    "per_patch_score": 0.08167,
+    "offsets": 0.20531,
+    "released": 0.17381,
+    "csculpt": 0.4404
+   },
+   "normal_deg": {
+    "told_order": 0.097,
+    "wrong_order": 1.644,
+    "both_ways_pick": 0.097,
+    "per_patch_score": 0.097,
+    "offsets": 0.44,
+    "released": 0.536,
+    "csculpt": 1.176
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00062,
+    "wrong_order": 0.00157,
+    "both_ways_pick": 0.00157,
+    "per_patch_score": 0.00121,
+    "offsets": 0.0,
+    "released": 0.00162,
+    "csculpt": 0.03823
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.002,
+    "offsets": 0.0,
+    "released": 0.004,
+    "csculpt": 0.085
+   }
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.304,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.733,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.997,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_390936",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.988,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.885,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04134,
+    "wrong_order": 1.68032,
+    "both_ways_pick": 0.04134,
+    "per_patch_score": 0.04134,
+    "offsets": 0.21852,
+    "released": 0.1513,
+    "csculpt": 0.76388
+   },
+   "normal_deg": {
+    "told_order": 0.106,
+    "wrong_order": 5.765,
+    "both_ways_pick": 0.106,
+    "per_patch_score": 0.106,
+    "offsets": 0.644,
+    "released": 0.789,
+    "csculpt": 2.399
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.883,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06925,
+    "wrong_order": 1.36684,
+    "both_ways_pick": 0.06925,
+    "per_patch_score": 0.06925,
+    "offsets": 0.23548,
+    "released": 0.21655,
+    "csculpt": 0.92024
+   },
+   "normal_deg": {
+    "told_order": 0.217,
+    "wrong_order": 5.606,
+    "both_ways_pick": 0.217,
+    "per_patch_score": 0.217,
+    "offsets": 0.561,
+    "released": 1.104,
+    "csculpt": 3.075
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.782,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09831,
+    "wrong_order": 1.75123,
+    "both_ways_pick": 0.09831,
+    "per_patch_score": 0.08931,
+    "offsets": 0.20382,
+    "released": 0.2222,
+    "csculpt": 0.66277
+   },
+   "normal_deg": {
+    "told_order": 0.996,
+    "wrong_order": 10.657,
+    "both_ways_pick": 0.996,
+    "per_patch_score": 0.898,
+    "offsets": 2.022,
+    "released": 1.661,
+    "csculpt": 4.563
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.846,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06642,
+    "wrong_order": 0.8395,
+    "both_ways_pick": 0.06642,
+    "per_patch_score": 0.06628,
+    "offsets": 0.13111,
+    "released": 0.09422,
+    "csculpt": 0.70074
+   },
+   "normal_deg": {
+    "told_order": 0.487,
+    "wrong_order": 8.702,
+    "both_ways_pick": 0.487,
+    "per_patch_score": 0.482,
+    "offsets": 1.046,
+    "released": 0.929,
+    "csculpt": 4.795
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.619,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04106,
+    "wrong_order": 0.78364,
+    "both_ways_pick": 0.04106,
+    "per_patch_score": 0.04089,
+    "offsets": 0.22539,
+    "released": 0.16689,
+    "csculpt": 0.61206
+   },
+   "normal_deg": {
+    "told_order": 0.057,
+    "wrong_order": 3.467,
+    "both_ways_pick": 0.057,
+    "per_patch_score": 0.054,
+    "offsets": 0.514,
+    "released": 0.516,
+    "csculpt": 1.644
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00092,
+    "wrong_order": 0.00122,
+    "both_ways_pick": 0.00092,
+    "per_patch_score": 0.00092,
+    "offsets": 0.0,
+    "released": 0.00133,
+    "csculpt": 0.09414
+   },
+   "normal_deg": {
+    "told_order": 0.001,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.001,
+    "offsets": 0.0,
+    "released": 0.006,
+    "csculpt": 0.121
+   }
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.211,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.678,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_490704",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.97,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.926,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0488,
+    "wrong_order": 1.79917,
+    "both_ways_pick": 0.0488,
+    "per_patch_score": 0.0488,
+    "offsets": 0.36021,
+    "released": 0.23613,
+    "csculpt": 1.43093
+   },
+   "normal_deg": {
+    "told_order": 0.219,
+    "wrong_order": 13.229,
+    "both_ways_pick": 0.219,
+    "per_patch_score": 0.219,
+    "offsets": 1.462,
+    "released": 1.586,
+    "csculpt": 3.581
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.921,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07274,
+    "wrong_order": 1.69657,
+    "both_ways_pick": 0.07274,
+    "per_patch_score": 0.07274,
+    "offsets": 0.33513,
+    "released": 0.27078,
+    "csculpt": 1.40095
+   },
+   "normal_deg": {
+    "told_order": 0.414,
+    "wrong_order": 11.218,
+    "both_ways_pick": 0.414,
+    "per_patch_score": 0.414,
+    "offsets": 1.388,
+    "released": 1.571,
+    "csculpt": 4.654
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.941,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.03931,
+    "wrong_order": 0.70934,
+    "both_ways_pick": 0.03931,
+    "per_patch_score": 0.03931,
+    "offsets": 0.20615,
+    "released": 0.18559,
+    "csculpt": 0.47411
+   },
+   "normal_deg": {
+    "told_order": 0.311,
+    "wrong_order": 6.561,
+    "both_ways_pick": 0.311,
+    "per_patch_score": 0.311,
+    "offsets": 1.851,
+    "released": 1.22,
+    "csculpt": 2.96
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.837,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.023,
+    "wrong_order": 0.78443,
+    "both_ways_pick": 0.023,
+    "per_patch_score": 0.023,
+    "offsets": 0.12613,
+    "released": 0.08448,
+    "csculpt": 0.78175
+   },
+   "normal_deg": {
+    "told_order": 0.178,
+    "wrong_order": 6.607,
+    "both_ways_pick": 0.178,
+    "per_patch_score": 0.178,
+    "offsets": 0.98,
+    "released": 0.6,
+    "csculpt": 3.572
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.597,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04383,
+    "wrong_order": 1.08988,
+    "both_ways_pick": 0.04383,
+    "per_patch_score": 0.04383,
+    "offsets": 0.30944,
+    "released": 0.23111,
+    "csculpt": 1.04947
+   },
+   "normal_deg": {
+    "told_order": 0.136,
+    "wrong_order": 7.298,
+    "both_ways_pick": 0.136,
+    "per_patch_score": 0.136,
+    "offsets": 0.798,
+    "released": 1.23,
+    "csculpt": 2.683
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00891,
+    "wrong_order": 0.00991,
+    "both_ways_pick": 0.00891,
+    "per_patch_score": 3e-05,
+    "offsets": 0.0,
+    "released": 0.00824,
+    "csculpt": 0.39462
+   },
+   "normal_deg": {
+    "told_order": 0.039,
+    "wrong_order": 0.024,
+    "both_ways_pick": 0.039,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.109,
+    "csculpt": 0.329
+   }
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.466,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.689,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.997,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55039",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.957,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.875,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.03292,
+    "wrong_order": 1.98625,
+    "both_ways_pick": 0.03292,
+    "per_patch_score": 0.03289,
+    "offsets": 0.23235,
+    "released": 0.20156,
+    "csculpt": 0.33694
+   },
+   "normal_deg": {
+    "told_order": 0.037,
+    "wrong_order": 2.964,
+    "both_ways_pick": 0.037,
+    "per_patch_score": 0.037,
+    "offsets": 0.445,
+    "released": 0.715,
+    "csculpt": 1.078
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.875,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04261,
+    "wrong_order": 1.34825,
+    "both_ways_pick": 0.04261,
+    "per_patch_score": 0.0426,
+    "offsets": 0.19573,
+    "released": 0.16384,
+    "csculpt": 0.44659
+   },
+   "normal_deg": {
+    "told_order": 0.084,
+    "wrong_order": 2.975,
+    "both_ways_pick": 0.084,
+    "per_patch_score": 0.084,
+    "offsets": 0.246,
+    "released": 0.628,
+    "csculpt": 1.258
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.903,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16387,
+    "wrong_order": 4.27069,
+    "both_ways_pick": 0.16387,
+    "per_patch_score": 0.16387,
+    "offsets": 0.22577,
+    "released": 0.25192,
+    "csculpt": 1.07645
+   },
+   "normal_deg": {
+    "told_order": 2.16,
+    "wrong_order": 11.588,
+    "both_ways_pick": 2.16,
+    "per_patch_score": 2.16,
+    "offsets": 3.749,
+    "released": 3.266,
+    "csculpt": 5.225
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.844,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05221,
+    "wrong_order": 2.23834,
+    "both_ways_pick": 0.05221,
+    "per_patch_score": 0.05221,
+    "offsets": 0.13634,
+    "released": 0.07643,
+    "csculpt": 0.73033
+   },
+   "normal_deg": {
+    "told_order": 0.432,
+    "wrong_order": 8.963,
+    "both_ways_pick": 0.432,
+    "per_patch_score": 0.432,
+    "offsets": 0.901,
+    "released": 0.774,
+    "csculpt": 4.113
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.292,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00017,
+    "wrong_order": 0.59385,
+    "both_ways_pick": 0.00017,
+    "per_patch_score": 0.0,
+    "offsets": 0.15407,
+    "released": 0.13349,
+    "csculpt": 0.15601
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 1.332,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.18,
+    "released": 0.225,
+    "csculpt": 0.384
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.05313
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.0,
+    "csculpt": 0.071
+   }
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.376,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.581,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_55177",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.942,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.825,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10544,
+    "wrong_order": 2.39638,
+    "both_ways_pick": 0.10544,
+    "per_patch_score": 0.10544,
+    "offsets": 0.38199,
+    "released": 0.33338,
+    "csculpt": 0.66411
+   },
+   "normal_deg": {
+    "told_order": 0.378,
+    "wrong_order": 6.177,
+    "both_ways_pick": 0.378,
+    "per_patch_score": 0.378,
+    "offsets": 1.061,
+    "released": 1.131,
+    "csculpt": 2.199
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.823,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.13216,
+    "wrong_order": 3.64383,
+    "both_ways_pick": 0.13216,
+    "per_patch_score": 0.13216,
+    "offsets": 0.34347,
+    "released": 0.33617,
+    "csculpt": 0.87143
+   },
+   "normal_deg": {
+    "told_order": 0.522,
+    "wrong_order": 6.566,
+    "both_ways_pick": 0.522,
+    "per_patch_score": 0.522,
+    "offsets": 1.716,
+    "released": 2.179,
+    "csculpt": 3.721
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.938,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17429,
+    "wrong_order": 4.10115,
+    "both_ways_pick": 0.17429,
+    "per_patch_score": 0.17429,
+    "offsets": 0.29707,
+    "released": 0.35764,
+    "csculpt": 0.77735
+   },
+   "normal_deg": {
+    "told_order": 2.436,
+    "wrong_order": 20.699,
+    "both_ways_pick": 2.436,
+    "per_patch_score": 2.436,
+    "offsets": 4.568,
+    "released": 4.259,
+    "csculpt": 4.146
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.833,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09018,
+    "wrong_order": 2.41741,
+    "both_ways_pick": 0.09018,
+    "per_patch_score": 0.09018,
+    "offsets": 0.13783,
+    "released": 0.10991,
+    "csculpt": 0.63012
+   },
+   "normal_deg": {
+    "told_order": 0.675,
+    "wrong_order": 15.868,
+    "both_ways_pick": 0.675,
+    "per_patch_score": 0.675,
+    "offsets": 1.491,
+    "released": 1.391,
+    "csculpt": 4.644
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.401,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01167,
+    "wrong_order": 0.9994,
+    "both_ways_pick": 0.01167,
+    "per_patch_score": 0.01167,
+    "offsets": 0.27284,
+    "released": 0.26886,
+    "csculpt": 0.45926
+   },
+   "normal_deg": {
+    "told_order": 0.021,
+    "wrong_order": 3.186,
+    "both_ways_pick": 0.021,
+    "per_patch_score": 0.021,
+    "offsets": 0.503,
+    "released": 0.606,
+    "csculpt": 1.456
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00034,
+    "wrong_order": 0.0002,
+    "both_ways_pick": 0.0002,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.00039,
+    "csculpt": 0.07523
+   },
+   "normal_deg": {
+    "told_order": 0.001,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.002,
+    "csculpt": 0.068
+   }
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.31,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.816,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_66773",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.898,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.934,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.38805,
+    "wrong_order": 1.26038,
+    "both_ways_pick": 0.38805,
+    "per_patch_score": 0.38805,
+    "offsets": 0.43149,
+    "released": 0.39916,
+    "csculpt": 0.66787
+   },
+   "normal_deg": {
+    "told_order": 0.947,
+    "wrong_order": 6.988,
+    "both_ways_pick": 0.947,
+    "per_patch_score": 0.947,
+    "offsets": 1.459,
+    "released": 2.157,
+    "csculpt": 2.528
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.934,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.38575,
+    "wrong_order": 0.96532,
+    "both_ways_pick": 0.38575,
+    "per_patch_score": 0.38575,
+    "offsets": 0.29786,
+    "released": 0.36821,
+    "csculpt": 0.81137
+   },
+   "normal_deg": {
+    "told_order": 1.673,
+    "wrong_order": 7.49,
+    "both_ways_pick": 1.673,
+    "per_patch_score": 1.673,
+    "offsets": 1.198,
+    "released": 3.104,
+    "csculpt": 3.748
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.942,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.2487,
+    "wrong_order": 0.92139,
+    "both_ways_pick": 0.2487,
+    "per_patch_score": 0.2487,
+    "offsets": 0.25829,
+    "released": 0.3222,
+    "csculpt": 0.65967
+   },
+   "normal_deg": {
+    "told_order": 3.369,
+    "wrong_order": 9.029,
+    "both_ways_pick": 3.369,
+    "per_patch_score": 3.369,
+    "offsets": 3.139,
+    "released": 3.425,
+    "csculpt": 4.56
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.848,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.14133,
+    "wrong_order": 0.54388,
+    "both_ways_pick": 0.14133,
+    "per_patch_score": 0.14133,
+    "offsets": 0.14388,
+    "released": 0.13872,
+    "csculpt": 0.85077
+   },
+   "normal_deg": {
+    "told_order": 1.756,
+    "wrong_order": 5.544,
+    "both_ways_pick": 1.756,
+    "per_patch_score": 1.756,
+    "offsets": 1.306,
+    "released": 1.996,
+    "csculpt": 7.121
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.618,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17283,
+    "wrong_order": 0.54106,
+    "both_ways_pick": 0.17283,
+    "per_patch_score": 0.17283,
+    "offsets": 0.3288,
+    "released": 0.29869,
+    "csculpt": 0.5962
+   },
+   "normal_deg": {
+    "told_order": 0.255,
+    "wrong_order": 2.525,
+    "both_ways_pick": 0.255,
+    "per_patch_score": 0.255,
+    "offsets": 0.473,
+    "released": 0.922,
+    "csculpt": 2.06
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00159,
+    "wrong_order": 0.00148,
+    "both_ways_pick": 0.00148,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 0.00338,
+    "csculpt": 0.09897
+   },
+   "normal_deg": {
+    "told_order": 0.007,
+    "wrong_order": 0.002,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.02,
+    "csculpt": 0.291
+   }
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.391,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.766,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_72581",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.898,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.879,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07049,
+    "wrong_order": 4.0285,
+    "both_ways_pick": 0.07049,
+    "per_patch_score": 0.07049,
+    "offsets": 0.58935,
+    "released": 0.63074,
+    "csculpt": 1.44635
+   },
+   "normal_deg": {
+    "told_order": 0.442,
+    "wrong_order": 27.183,
+    "both_ways_pick": 0.442,
+    "per_patch_score": 0.442,
+    "offsets": 3.285,
+    "released": 3.638,
+    "csculpt": 4.813
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.88,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10837,
+    "wrong_order": 4.75416,
+    "both_ways_pick": 0.10837,
+    "per_patch_score": 0.10837,
+    "offsets": 0.53231,
+    "released": 0.52063,
+    "csculpt": 1.34663
+   },
+   "normal_deg": {
+    "told_order": 0.676,
+    "wrong_order": 29.178,
+    "both_ways_pick": 0.676,
+    "per_patch_score": 0.676,
+    "offsets": 3.022,
+    "released": 3.15,
+    "csculpt": 5.955
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.945,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04157,
+    "wrong_order": 2.90008,
+    "both_ways_pick": 0.04157,
+    "per_patch_score": 0.04157,
+    "offsets": 0.24008,
+    "released": 0.27228,
+    "csculpt": 0.56325
+   },
+   "normal_deg": {
+    "told_order": 0.455,
+    "wrong_order": 21.239,
+    "both_ways_pick": 0.455,
+    "per_patch_score": 0.455,
+    "offsets": 3.037,
+    "released": 2.396,
+    "csculpt": 3.199
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.866,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01839,
+    "wrong_order": 1.71154,
+    "both_ways_pick": 0.01839,
+    "per_patch_score": 0.01839,
+    "offsets": 0.14481,
+    "released": 0.10754,
+    "csculpt": 0.46576
+   },
+   "normal_deg": {
+    "told_order": 0.183,
+    "wrong_order": 17.287,
+    "both_ways_pick": 0.183,
+    "per_patch_score": 0.183,
+    "offsets": 1.094,
+    "released": 0.819,
+    "csculpt": 3.34
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.591,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05392,
+    "wrong_order": 2.43615,
+    "both_ways_pick": 0.05392,
+    "per_patch_score": 0.05392,
+    "offsets": 0.43408,
+    "released": 0.45543,
+    "csculpt": 1.15172
+   },
+   "normal_deg": {
+    "told_order": 0.295,
+    "wrong_order": 16.845,
+    "both_ways_pick": 0.295,
+    "per_patch_score": 0.295,
+    "offsets": 2.252,
+    "released": 2.023,
+    "csculpt": 3.473
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00575,
+    "wrong_order": 0.00641,
+    "both_ways_pick": 0.00641,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.00549,
+    "csculpt": 0.53173
+   },
+   "normal_deg": {
+    "told_order": 0.019,
+    "wrong_order": 0.015,
+    "both_ways_pick": 0.015,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.07,
+    "csculpt": 0.547
+   }
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.756,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.64,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_799437",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.984,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.965,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07024,
+    "wrong_order": 0.99866,
+    "both_ways_pick": 0.07024,
+    "per_patch_score": 0.07024,
+    "offsets": 0.30137,
+    "released": 0.26902,
+    "csculpt": 0.86348
+   },
+   "normal_deg": {
+    "told_order": 0.09,
+    "wrong_order": 5.209,
+    "both_ways_pick": 0.09,
+    "per_patch_score": 0.09,
+    "offsets": 0.466,
+    "released": 1.235,
+    "csculpt": 2.686
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.958,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12188,
+    "wrong_order": 0.90039,
+    "both_ways_pick": 0.12188,
+    "per_patch_score": 0.12188,
+    "offsets": 0.19405,
+    "released": 0.21929,
+    "csculpt": 0.88455
+   },
+   "normal_deg": {
+    "told_order": 0.187,
+    "wrong_order": 5.166,
+    "both_ways_pick": 0.187,
+    "per_patch_score": 0.187,
+    "offsets": 0.241,
+    "released": 2.063,
+    "csculpt": 3.291
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.91,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.1362,
+    "wrong_order": 0.39778,
+    "both_ways_pick": 0.1362,
+    "per_patch_score": 0.1362,
+    "offsets": 0.23785,
+    "released": 0.24642,
+    "csculpt": 0.56853
+   },
+   "normal_deg": {
+    "told_order": 1.302,
+    "wrong_order": 3.522,
+    "both_ways_pick": 1.302,
+    "per_patch_score": 1.302,
+    "offsets": 2.548,
+    "released": 1.911,
+    "csculpt": 2.263
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.88,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0843,
+    "wrong_order": 0.40073,
+    "both_ways_pick": 0.0843,
+    "per_patch_score": 0.0843,
+    "offsets": 0.15127,
+    "released": 0.1013,
+    "csculpt": 0.87882
+   },
+   "normal_deg": {
+    "told_order": 0.492,
+    "wrong_order": 2.925,
+    "both_ways_pick": 0.492,
+    "per_patch_score": 0.492,
+    "offsets": 0.746,
+    "released": 0.743,
+    "csculpt": 5.666
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.602,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07227,
+    "wrong_order": 0.38776,
+    "both_ways_pick": 0.07227,
+    "per_patch_score": 0.07227,
+    "offsets": 0.1525,
+    "released": 0.14844,
+    "csculpt": 0.91337
+   },
+   "normal_deg": {
+    "told_order": 0.073,
+    "wrong_order": 1.558,
+    "both_ways_pick": 0.073,
+    "per_patch_score": 0.073,
+    "offsets": 0.125,
+    "released": 0.907,
+    "csculpt": 2.381
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00375,
+    "wrong_order": 0.00218,
+    "both_ways_pick": 0.00218,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.00331,
+    "csculpt": 0.12694
+   },
+   "normal_deg": {
+    "told_order": 0.003,
+    "wrong_order": 0.002,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.021,
+    "csculpt": 0.38
+   }
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.298,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.689,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.994,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_80353",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.987,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.905,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.23248,
+    "wrong_order": 4.85129,
+    "both_ways_pick": 0.23248,
+    "per_patch_score": 0.23248,
+    "offsets": 0.40901,
+    "released": 0.32889,
+    "csculpt": 1.03496
+   },
+   "normal_deg": {
+    "told_order": 0.552,
+    "wrong_order": 11.537,
+    "both_ways_pick": 0.552,
+    "per_patch_score": 0.552,
+    "offsets": 2.133,
+    "released": 1.852,
+    "csculpt": 3.405
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.906,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.26207,
+    "wrong_order": 5.27862,
+    "both_ways_pick": 0.26207,
+    "per_patch_score": 0.26207,
+    "offsets": 0.33594,
+    "released": 0.29777,
+    "csculpt": 2.49118
+   },
+   "normal_deg": {
+    "told_order": 1.433,
+    "wrong_order": 11.219,
+    "both_ways_pick": 1.433,
+    "per_patch_score": 1.433,
+    "offsets": 2.291,
+    "released": 2.386,
+    "csculpt": 7.963
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.915,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10748,
+    "wrong_order": 2.38588,
+    "both_ways_pick": 0.10748,
+    "per_patch_score": 0.10748,
+    "offsets": 0.16951,
+    "released": 0.19054,
+    "csculpt": 0.69213
+   },
+   "normal_deg": {
+    "told_order": 1.244,
+    "wrong_order": 11.469,
+    "both_ways_pick": 1.244,
+    "per_patch_score": 1.244,
+    "offsets": 2.468,
+    "released": 1.841,
+    "csculpt": 2.996
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.847,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06165,
+    "wrong_order": 1.96987,
+    "both_ways_pick": 0.06165,
+    "per_patch_score": 0.06165,
+    "offsets": 0.12861,
+    "released": 0.07082,
+    "csculpt": 0.96773
+   },
+   "normal_deg": {
+    "told_order": 0.459,
+    "wrong_order": 17.618,
+    "both_ways_pick": 0.459,
+    "per_patch_score": 0.459,
+    "offsets": 0.953,
+    "released": 0.836,
+    "csculpt": 5.148
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.619,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11351,
+    "wrong_order": 2.12303,
+    "both_ways_pick": 0.11351,
+    "per_patch_score": 0.11351,
+    "offsets": 0.4021,
+    "released": 0.34214,
+    "csculpt": 0.83528
+   },
+   "normal_deg": {
+    "told_order": 0.156,
+    "wrong_order": 5.788,
+    "both_ways_pick": 0.156,
+    "per_patch_score": 0.156,
+    "offsets": 1.058,
+    "released": 1.092,
+    "csculpt": 2.713
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00219,
+    "wrong_order": 0.0032,
+    "both_ways_pick": 0.00219,
+    "per_patch_score": 0.00031,
+    "offsets": 0.0,
+    "released": 0.00278,
+    "csculpt": 0.22967
+   },
+   "normal_deg": {
+    "told_order": 0.013,
+    "wrong_order": 0.003,
+    "both_ways_pick": 0.013,
+    "per_patch_score": 0.001,
+    "offsets": 0.0,
+    "released": 0.016,
+    "csculpt": 0.465
+   }
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.359,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.638,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "product_88991",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.849,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.907,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09886,
+    "wrong_order": 0.88001,
+    "both_ways_pick": 0.09886,
+    "per_patch_score": 0.09886,
+    "offsets": 0.26026,
+    "released": 0.23868,
+    "csculpt": 0.75182
+   },
+   "normal_deg": {
+    "told_order": 0.201,
+    "wrong_order": 4.526,
+    "both_ways_pick": 0.201,
+    "per_patch_score": 0.201,
+    "offsets": 0.584,
+    "released": 1.872,
+    "csculpt": 2.675
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.905,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10928,
+    "wrong_order": 0.65449,
+    "both_ways_pick": 0.10928,
+    "per_patch_score": 0.10928,
+    "offsets": 0.19399,
+    "released": 0.25841,
+    "csculpt": 0.81609
+   },
+   "normal_deg": {
+    "told_order": 0.278,
+    "wrong_order": 3.803,
+    "both_ways_pick": 0.278,
+    "per_patch_score": 0.278,
+    "offsets": 0.351,
+    "released": 2.223,
+    "csculpt": 2.766
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.926,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.12781,
+    "wrong_order": 0.41589,
+    "both_ways_pick": 0.12781,
+    "per_patch_score": 0.12781,
+    "offsets": 0.19222,
+    "released": 0.19242,
+    "csculpt": 0.65516
+   },
+   "normal_deg": {
+    "told_order": 2.277,
+    "wrong_order": 4.633,
+    "both_ways_pick": 2.277,
+    "per_patch_score": 2.277,
+    "offsets": 2.808,
+    "released": 2.629,
+    "csculpt": 5.33
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.87,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12507,
+    "wrong_order": 0.41476,
+    "both_ways_pick": 0.12507,
+    "per_patch_score": 0.12507,
+    "offsets": 0.15051,
+    "released": 0.13314,
+    "csculpt": 0.96446
+   },
+   "normal_deg": {
+    "told_order": 1.236,
+    "wrong_order": 4.228,
+    "both_ways_pick": 1.236,
+    "per_patch_score": 1.236,
+    "offsets": 1.121,
+    "released": 1.661,
+    "csculpt": 7.908
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.595,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07824,
+    "wrong_order": 0.33765,
+    "both_ways_pick": 0.07824,
+    "per_patch_score": 0.07824,
+    "offsets": 0.17319,
+    "released": 0.16434,
+    "csculpt": 0.75685
+   },
+   "normal_deg": {
+    "told_order": 0.075,
+    "wrong_order": 1.57,
+    "both_ways_pick": 0.075,
+    "per_patch_score": 0.075,
+    "offsets": 0.188,
+    "released": 0.974,
+    "csculpt": 1.796
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00546,
+    "wrong_order": 0.00389,
+    "both_ways_pick": 0.00389,
+    "per_patch_score": 0.00025,
+    "offsets": 0.0,
+    "released": 0.00578,
+    "csculpt": 0.07507
+   },
+   "normal_deg": {
+    "told_order": 0.005,
+    "wrong_order": 0.003,
+    "both_ways_pick": 0.003,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.02,
+    "csculpt": 0.232
+   }
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.324,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.69,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_119247",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.987,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.977,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.1215,
+    "wrong_order": 1.71676,
+    "both_ways_pick": 0.1215,
+    "per_patch_score": 0.1215,
+    "offsets": 0.35102,
+    "released": 0.28026,
+    "csculpt": 0.57061
+   },
+   "normal_deg": {
+    "told_order": 0.378,
+    "wrong_order": 7.892,
+    "both_ways_pick": 0.378,
+    "per_patch_score": 0.378,
+    "offsets": 1.04,
+    "released": 1.76,
+    "csculpt": 2.547
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.98,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15759,
+    "wrong_order": 1.21286,
+    "both_ways_pick": 0.15759,
+    "per_patch_score": 0.15759,
+    "offsets": 0.17299,
+    "released": 0.17352,
+    "csculpt": 0.76863
+   },
+   "normal_deg": {
+    "told_order": 0.384,
+    "wrong_order": 6.645,
+    "both_ways_pick": 0.384,
+    "per_patch_score": 0.384,
+    "offsets": 0.627,
+    "released": 1.309,
+    "csculpt": 3.267
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.895,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.14266,
+    "wrong_order": 1.81517,
+    "both_ways_pick": 0.14266,
+    "per_patch_score": 0.14266,
+    "offsets": 0.32631,
+    "released": 0.30649,
+    "csculpt": 0.82292
+   },
+   "normal_deg": {
+    "told_order": 1.314,
+    "wrong_order": 15.575,
+    "both_ways_pick": 1.314,
+    "per_patch_score": 1.314,
+    "offsets": 3.664,
+    "released": 2.282,
+    "csculpt": 5.057
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.852,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10866,
+    "wrong_order": 0.82464,
+    "both_ways_pick": 0.10866,
+    "per_patch_score": 0.10808,
+    "offsets": 0.1549,
+    "released": 0.12673,
+    "csculpt": 0.81518
+   },
+   "normal_deg": {
+    "told_order": 0.882,
+    "wrong_order": 8.54,
+    "both_ways_pick": 0.882,
+    "per_patch_score": 0.869,
+    "offsets": 1.381,
+    "released": 1.337,
+    "csculpt": 5.489
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.64,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0736,
+    "wrong_order": 0.63245,
+    "both_ways_pick": 0.0736,
+    "per_patch_score": 0.0736,
+    "offsets": 0.29051,
+    "released": 0.2212,
+    "csculpt": 0.57583
+   },
+   "normal_deg": {
+    "told_order": 0.184,
+    "wrong_order": 4.179,
+    "both_ways_pick": 0.184,
+    "per_patch_score": 0.184,
+    "offsets": 0.765,
+    "released": 1.201,
+    "csculpt": 1.81
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00104,
+    "wrong_order": 0.00106,
+    "both_ways_pick": 0.00106,
+    "per_patch_score": 0.00105,
+    "offsets": 0.0,
+    "released": 0.00107,
+    "csculpt": 0.08901
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.003,
+    "both_ways_pick": 0.003,
+    "per_patch_score": 0.003,
+    "offsets": 0.0,
+    "released": 0.006,
+    "csculpt": 0.162
+   }
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.246,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.699,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.999,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_441708",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.977,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05506,
+    "wrong_order": 1.27899,
+    "both_ways_pick": 0.05506,
+    "per_patch_score": 0.05506,
+    "offsets": 0.24061,
+    "released": 0.19146,
+    "csculpt": 0.62628
+   },
+   "normal_deg": {
+    "told_order": 0.126,
+    "wrong_order": 5.888,
+    "both_ways_pick": 0.126,
+    "per_patch_score": 0.126,
+    "offsets": 0.716,
+    "released": 0.651,
+    "csculpt": 2.335
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.989,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09781,
+    "wrong_order": 1.28776,
+    "both_ways_pick": 0.09781,
+    "per_patch_score": 0.09781,
+    "offsets": 0.2542,
+    "released": 0.23239,
+    "csculpt": 0.87312
+   },
+   "normal_deg": {
+    "told_order": 0.326,
+    "wrong_order": 5.962,
+    "both_ways_pick": 0.326,
+    "per_patch_score": 0.326,
+    "offsets": 0.62,
+    "released": 0.98,
+    "csculpt": 3.183
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.875,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.17572,
+    "wrong_order": 4.30607,
+    "both_ways_pick": 0.17572,
+    "per_patch_score": 0.17572,
+    "offsets": 0.36086,
+    "released": 0.33432,
+    "csculpt": 1.0208
+   },
+   "normal_deg": {
+    "told_order": 2.292,
+    "wrong_order": 34.946,
+    "both_ways_pick": 2.292,
+    "per_patch_score": 2.292,
+    "offsets": 4.646,
+    "released": 4.036,
+    "csculpt": 6.949
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.865,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10097,
+    "wrong_order": 1.84259,
+    "both_ways_pick": 0.10097,
+    "per_patch_score": 0.10097,
+    "offsets": 0.15767,
+    "released": 0.12837,
+    "csculpt": 0.88568
+   },
+   "normal_deg": {
+    "told_order": 0.832,
+    "wrong_order": 22.151,
+    "both_ways_pick": 0.832,
+    "per_patch_score": 0.832,
+    "offsets": 1.577,
+    "released": 1.536,
+    "csculpt": 5.483
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.646,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06613,
+    "wrong_order": 0.72375,
+    "both_ways_pick": 0.06613,
+    "per_patch_score": 0.06594,
+    "offsets": 0.19351,
+    "released": 0.15625,
+    "csculpt": 0.66168
+   },
+   "normal_deg": {
+    "told_order": 0.078,
+    "wrong_order": 2.811,
+    "both_ways_pick": 0.078,
+    "per_patch_score": 0.075,
+    "offsets": 0.359,
+    "released": 0.458,
+    "csculpt": 1.744
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00214,
+    "wrong_order": 0.00194,
+    "both_ways_pick": 0.00194,
+    "per_patch_score": 2e-05,
+    "offsets": 0.0,
+    "released": 0.00189,
+    "csculpt": 0.07923
+   },
+   "normal_deg": {
+    "told_order": 0.003,
+    "wrong_order": 0.002,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.007,
+    "csculpt": 0.135
+   }
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.248,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.695,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_68380",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.981,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07679,
+    "wrong_order": 1.06959,
+    "both_ways_pick": 0.07679,
+    "per_patch_score": 0.07679,
+    "offsets": 0.21438,
+    "released": 0.16577,
+    "csculpt": 0.53561
+   },
+   "normal_deg": {
+    "told_order": 0.163,
+    "wrong_order": 4.717,
+    "both_ways_pick": 0.163,
+    "per_patch_score": 0.163,
+    "offsets": 0.549,
+    "released": 0.726,
+    "csculpt": 1.703
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10213,
+    "wrong_order": 0.74495,
+    "both_ways_pick": 0.10213,
+    "per_patch_score": 0.10213,
+    "offsets": 0.16691,
+    "released": 0.16786,
+    "csculpt": 0.72931
+   },
+   "normal_deg": {
+    "told_order": 0.543,
+    "wrong_order": 4.317,
+    "both_ways_pick": 0.543,
+    "per_patch_score": 0.543,
+    "offsets": 0.779,
+    "released": 1.27,
+    "csculpt": 2.781
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.922,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.22378,
+    "wrong_order": 2.12217,
+    "both_ways_pick": 0.22378,
+    "per_patch_score": 0.22378,
+    "offsets": 0.32044,
+    "released": 0.37638,
+    "csculpt": 0.99192
+   },
+   "normal_deg": {
+    "told_order": 3.488,
+    "wrong_order": 23.994,
+    "both_ways_pick": 3.488,
+    "per_patch_score": 3.488,
+    "offsets": 4.428,
+    "released": 4.738,
+    "csculpt": 8.268
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.856,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09993,
+    "wrong_order": 0.83139,
+    "both_ways_pick": 0.09993,
+    "per_patch_score": 0.09993,
+    "offsets": 0.14199,
+    "released": 0.11543,
+    "csculpt": 0.74749
+   },
+   "normal_deg": {
+    "told_order": 1.163,
+    "wrong_order": 11.382,
+    "both_ways_pick": 1.163,
+    "per_patch_score": 1.163,
+    "offsets": 1.383,
+    "released": 1.487,
+    "csculpt": 6.492
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.627,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06524,
+    "wrong_order": 0.51221,
+    "both_ways_pick": 0.06524,
+    "per_patch_score": 0.05379,
+    "offsets": 0.18072,
+    "released": 0.13422,
+    "csculpt": 0.6633
+   },
+   "normal_deg": {
+    "told_order": 0.104,
+    "wrong_order": 2.319,
+    "both_ways_pick": 0.104,
+    "per_patch_score": 0.088,
+    "offsets": 0.303,
+    "released": 0.502,
+    "csculpt": 1.578
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00108,
+    "wrong_order": 0.00063,
+    "both_ways_pick": 0.00063,
+    "per_patch_score": 2e-05,
+    "offsets": 0.0,
+    "released": 0.00106,
+    "csculpt": 0.09695
+   },
+   "normal_deg": {
+    "told_order": 0.004,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.008,
+    "csculpt": 0.2
+   }
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.276,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.565,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_72881",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.966,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.969,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04957,
+    "wrong_order": 0.53362,
+    "both_ways_pick": 0.04957,
+    "per_patch_score": 0.04957,
+    "offsets": 0.12676,
+    "released": 0.1245,
+    "csculpt": 0.47789
+   },
+   "normal_deg": {
+    "told_order": 0.066,
+    "wrong_order": 2.378,
+    "both_ways_pick": 0.066,
+    "per_patch_score": 0.066,
+    "offsets": 0.156,
+    "released": 0.745,
+    "csculpt": 1.55
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.969,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06557,
+    "wrong_order": 0.39186,
+    "both_ways_pick": 0.06557,
+    "per_patch_score": 0.06557,
+    "offsets": 0.12277,
+    "released": 0.13596,
+    "csculpt": 0.49281
+   },
+   "normal_deg": {
+    "told_order": 0.126,
+    "wrong_order": 1.882,
+    "both_ways_pick": 0.126,
+    "per_patch_score": 0.126,
+    "offsets": 0.133,
+    "released": 0.839,
+    "csculpt": 1.557
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.924,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.2516,
+    "wrong_order": 1.63058,
+    "both_ways_pick": 0.2516,
+    "per_patch_score": 0.2516,
+    "offsets": 0.2352,
+    "released": 0.31164,
+    "csculpt": 0.88856
+   },
+   "normal_deg": {
+    "told_order": 3.073,
+    "wrong_order": 11.045,
+    "both_ways_pick": 3.073,
+    "per_patch_score": 3.073,
+    "offsets": 2.557,
+    "released": 3.647,
+    "csculpt": 5.877
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.854,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0993,
+    "wrong_order": 0.88262,
+    "both_ways_pick": 0.0993,
+    "per_patch_score": 0.0993,
+    "offsets": 0.12399,
+    "released": 0.11969,
+    "csculpt": 0.8305
+   },
+   "normal_deg": {
+    "told_order": 0.942,
+    "wrong_order": 5.107,
+    "both_ways_pick": 0.942,
+    "per_patch_score": 0.942,
+    "offsets": 1.016,
+    "released": 1.438,
+    "csculpt": 6.814
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.598,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.03514,
+    "wrong_order": 0.23457,
+    "both_ways_pick": 0.03514,
+    "per_patch_score": 0.03514,
+    "offsets": 0.07757,
+    "released": 0.07627,
+    "csculpt": 0.58066
+   },
+   "normal_deg": {
+    "told_order": 0.035,
+    "wrong_order": 1.144,
+    "both_ways_pick": 0.035,
+    "per_patch_score": 0.035,
+    "offsets": 0.059,
+    "released": 0.43,
+    "csculpt": 1.234
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00246,
+    "wrong_order": 0.00217,
+    "both_ways_pick": 0.00217,
+    "per_patch_score": 5e-05,
+    "offsets": 0.0,
+    "released": 0.00294,
+    "csculpt": 0.08453
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.002,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.009,
+    "csculpt": 0.184
+   }
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.282,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.714,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_74690",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.949,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.903,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.13299,
+    "wrong_order": 1.18957,
+    "both_ways_pick": 0.13299,
+    "per_patch_score": 0.13299,
+    "offsets": 0.26714,
+    "released": 0.19332,
+    "csculpt": 0.58752
+   },
+   "normal_deg": {
+    "told_order": 0.366,
+    "wrong_order": 4.069,
+    "both_ways_pick": 0.366,
+    "per_patch_score": 0.366,
+    "offsets": 0.892,
+    "released": 0.768,
+    "csculpt": 2.045
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.899,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15043,
+    "wrong_order": 1.19997,
+    "both_ways_pick": 0.15043,
+    "per_patch_score": 0.15043,
+    "offsets": 0.22908,
+    "released": 0.21015,
+    "csculpt": 0.70351
+   },
+   "normal_deg": {
+    "told_order": 0.658,
+    "wrong_order": 4.232,
+    "both_ways_pick": 0.658,
+    "per_patch_score": 0.658,
+    "offsets": 0.896,
+    "released": 1.165,
+    "csculpt": 2.815
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.902,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.21648,
+    "wrong_order": 1.91981,
+    "both_ways_pick": 0.21648,
+    "per_patch_score": 0.21648,
+    "offsets": 0.26458,
+    "released": 0.29051,
+    "csculpt": 1.01054
+   },
+   "normal_deg": {
+    "told_order": 3.981,
+    "wrong_order": 18.693,
+    "both_ways_pick": 3.981,
+    "per_patch_score": 3.981,
+    "offsets": 3.58,
+    "released": 4.496,
+    "csculpt": 7.261
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.856,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.16676,
+    "wrong_order": 0.86014,
+    "both_ways_pick": 0.16676,
+    "per_patch_score": 0.16676,
+    "offsets": 0.1427,
+    "released": 0.14094,
+    "csculpt": 0.96713
+   },
+   "normal_deg": {
+    "told_order": 2.117,
+    "wrong_order": 11.061,
+    "both_ways_pick": 2.117,
+    "per_patch_score": 2.117,
+    "offsets": 1.409,
+    "released": 2.295,
+    "csculpt": 7.789
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.597,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06388,
+    "wrong_order": 0.49601,
+    "both_ways_pick": 0.06388,
+    "per_patch_score": 0.06388,
+    "offsets": 0.16979,
+    "released": 0.12391,
+    "csculpt": 0.58584
+   },
+   "normal_deg": {
+    "told_order": 0.091,
+    "wrong_order": 1.874,
+    "both_ways_pick": 0.091,
+    "per_patch_score": 0.091,
+    "offsets": 0.385,
+    "released": 0.36,
+    "csculpt": 1.447
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00014,
+    "wrong_order": 9e-05,
+    "both_ways_pick": 9e-05,
+    "per_patch_score": 0.00014,
+    "offsets": 0.0,
+    "released": 0.00017,
+    "csculpt": 0.08142
+   },
+   "normal_deg": {
+    "told_order": 0.0,
+    "wrong_order": 0.0,
+    "both_ways_pick": 0.0,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.001,
+    "csculpt": 0.144
+   }
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.285,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.701,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75359",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.975,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.12839,
+    "wrong_order": 1.02597,
+    "both_ways_pick": 0.12839,
+    "per_patch_score": 0.12839,
+    "offsets": 0.22159,
+    "released": 0.17189,
+    "csculpt": 0.64417
+   },
+   "normal_deg": {
+    "told_order": 0.512,
+    "wrong_order": 6.636,
+    "both_ways_pick": 0.512,
+    "per_patch_score": 0.512,
+    "offsets": 0.826,
+    "released": 1.289,
+    "csculpt": 2.652
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.2079,
+    "wrong_order": 0.81569,
+    "both_ways_pick": 0.2079,
+    "per_patch_score": 0.2079,
+    "offsets": 0.21541,
+    "released": 0.25392,
+    "csculpt": 0.73129
+   },
+   "normal_deg": {
+    "told_order": 1.019,
+    "wrong_order": 5.02,
+    "both_ways_pick": 1.019,
+    "per_patch_score": 1.019,
+    "offsets": 0.695,
+    "released": 2.215,
+    "csculpt": 3.465
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.849,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.17199,
+    "wrong_order": 1.00492,
+    "both_ways_pick": 0.17199,
+    "per_patch_score": 0.13902,
+    "offsets": 0.2762,
+    "released": 0.22648,
+    "csculpt": 0.83054
+   },
+   "normal_deg": {
+    "told_order": 2.433,
+    "wrong_order": 9.881,
+    "both_ways_pick": 2.433,
+    "per_patch_score": 1.702,
+    "offsets": 2.89,
+    "released": 2.465,
+    "csculpt": 7.183
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.857,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.08403,
+    "wrong_order": 0.65343,
+    "both_ways_pick": 0.08403,
+    "per_patch_score": 0.07942,
+    "offsets": 0.1538,
+    "released": 0.10215,
+    "csculpt": 0.76715
+   },
+   "normal_deg": {
+    "told_order": 0.867,
+    "wrong_order": 5.859,
+    "both_ways_pick": 0.867,
+    "per_patch_score": 0.791,
+    "offsets": 1.214,
+    "released": 1.226,
+    "csculpt": 6.436
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.637,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0477,
+    "wrong_order": 0.44655,
+    "both_ways_pick": 0.0477,
+    "per_patch_score": 0.04709,
+    "offsets": 0.19636,
+    "released": 0.15427,
+    "csculpt": 0.49507
+   },
+   "normal_deg": {
+    "told_order": 0.113,
+    "wrong_order": 2.476,
+    "both_ways_pick": 0.113,
+    "per_patch_score": 0.104,
+    "offsets": 0.541,
+    "released": 0.875,
+    "csculpt": 1.618
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00043,
+    "wrong_order": 0.00058,
+    "both_ways_pick": 0.00043,
+    "per_patch_score": 0.00041,
+    "offsets": 0.0,
+    "released": 0.00095,
+    "csculpt": 0.03282
+   },
+   "normal_deg": {
+    "told_order": 0.002,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.002,
+    "per_patch_score": 0.001,
+    "offsets": 0.0,
+    "released": 0.009,
+    "csculpt": 0.04
+   }
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.636,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 1.0,
+   "valid": false,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.997,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_75652",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.962,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.935,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.06918,
+    "wrong_order": 1.21258,
+    "both_ways_pick": 0.06918,
+    "per_patch_score": 0.06918,
+    "offsets": 0.28557,
+    "released": 0.24887,
+    "csculpt": 0.8849
+   },
+   "normal_deg": {
+    "told_order": 0.154,
+    "wrong_order": 6.646,
+    "both_ways_pick": 0.154,
+    "per_patch_score": 0.154,
+    "offsets": 0.631,
+    "released": 1.112,
+    "csculpt": 2.581
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.921,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07862,
+    "wrong_order": 1.19356,
+    "both_ways_pick": 0.07862,
+    "per_patch_score": 0.07862,
+    "offsets": 0.25504,
+    "released": 0.2412,
+    "csculpt": 1.02624
+   },
+   "normal_deg": {
+    "told_order": 0.264,
+    "wrong_order": 6.69,
+    "both_ways_pick": 0.264,
+    "per_patch_score": 0.264,
+    "offsets": 0.531,
+    "released": 1.787,
+    "csculpt": 3.83
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.901,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.15879,
+    "wrong_order": 2.6896,
+    "both_ways_pick": 0.15879,
+    "per_patch_score": 0.15879,
+    "offsets": 0.31912,
+    "released": 0.3522,
+    "csculpt": 0.75837
+   },
+   "normal_deg": {
+    "told_order": 2.369,
+    "wrong_order": 16.037,
+    "both_ways_pick": 2.369,
+    "per_patch_score": 2.369,
+    "offsets": 4.386,
+    "released": 3.376,
+    "csculpt": 6.007
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.878,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05867,
+    "wrong_order": 1.06261,
+    "both_ways_pick": 0.05867,
+    "per_patch_score": 0.05867,
+    "offsets": 0.16121,
+    "released": 0.10885,
+    "csculpt": 0.7883
+   },
+   "normal_deg": {
+    "told_order": 0.419,
+    "wrong_order": 9.815,
+    "both_ways_pick": 0.419,
+    "per_patch_score": 0.419,
+    "offsets": 0.948,
+    "released": 0.829,
+    "csculpt": 5.285
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.621,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.04503,
+    "wrong_order": 0.5686,
+    "both_ways_pick": 0.04503,
+    "per_patch_score": 0.03126,
+    "offsets": 0.15878,
+    "released": 0.13403,
+    "csculpt": 0.81451
+   },
+   "normal_deg": {
+    "told_order": 0.058,
+    "wrong_order": 2.502,
+    "both_ways_pick": 0.058,
+    "per_patch_score": 0.057,
+    "offsets": 0.261,
+    "released": 0.887,
+    "csculpt": 2.127
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.0022,
+    "wrong_order": 0.00282,
+    "both_ways_pick": 0.00282,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.00295,
+    "csculpt": 0.09953
+   },
+   "normal_deg": {
+    "told_order": 0.003,
+    "wrong_order": 0.003,
+    "both_ways_pick": 0.003,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.022,
+    "csculpt": 0.181
+   }
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.242,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.609,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.997,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_76947",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.982,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.917,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.07026,
+    "wrong_order": 2.2075,
+    "both_ways_pick": 0.07026,
+    "per_patch_score": 0.07026,
+    "offsets": 0.24714,
+    "released": 0.27632,
+    "csculpt": 0.83471
+   },
+   "normal_deg": {
+    "told_order": 0.147,
+    "wrong_order": 6.862,
+    "both_ways_pick": 0.147,
+    "per_patch_score": 0.147,
+    "offsets": 0.493,
+    "released": 0.942,
+    "csculpt": 2.888
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.908,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11064,
+    "wrong_order": 1.5608,
+    "both_ways_pick": 0.11064,
+    "per_patch_score": 0.11064,
+    "offsets": 0.25937,
+    "released": 0.27525,
+    "csculpt": 0.83798
+   },
+   "normal_deg": {
+    "told_order": 0.27,
+    "wrong_order": 5.447,
+    "both_ways_pick": 0.27,
+    "per_patch_score": 0.27,
+    "offsets": 0.455,
+    "released": 1.09,
+    "csculpt": 2.985
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.932,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.28446,
+    "wrong_order": 3.46498,
+    "both_ways_pick": 0.28446,
+    "per_patch_score": 0.28446,
+    "offsets": 0.376,
+    "released": 0.40139,
+    "csculpt": 0.92725
+   },
+   "normal_deg": {
+    "told_order": 3.981,
+    "wrong_order": 29.023,
+    "both_ways_pick": 3.981,
+    "per_patch_score": 3.981,
+    "offsets": 5.03,
+    "released": 5.542,
+    "csculpt": 7.406
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.846,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.10023,
+    "wrong_order": 1.4979,
+    "both_ways_pick": 0.10023,
+    "per_patch_score": 0.10023,
+    "offsets": 0.15377,
+    "released": 0.11546,
+    "csculpt": 0.80684
+   },
+   "normal_deg": {
+    "told_order": 1.245,
+    "wrong_order": 14.343,
+    "both_ways_pick": 1.245,
+    "per_patch_score": 1.245,
+    "offsets": 1.548,
+    "released": 1.65,
+    "csculpt": 6.755
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.618,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.05974,
+    "wrong_order": 1.04329,
+    "both_ways_pick": 0.05974,
+    "per_patch_score": 0.05974,
+    "offsets": 0.24332,
+    "released": 0.23405,
+    "csculpt": 0.85943
+   },
+   "normal_deg": {
+    "told_order": 0.06,
+    "wrong_order": 3.379,
+    "both_ways_pick": 0.06,
+    "per_patch_score": 0.06,
+    "offsets": 0.414,
+    "released": 0.636,
+    "csculpt": 2.375
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.01086,
+    "wrong_order": 0.00743,
+    "both_ways_pick": 0.01086,
+    "per_patch_score": 0.00022,
+    "offsets": 0.0,
+    "released": 0.0095,
+    "csculpt": 0.11634
+   },
+   "normal_deg": {
+    "told_order": 0.019,
+    "wrong_order": 0.007,
+    "both_ways_pick": 0.019,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.034,
+    "csculpt": 0.243
+   }
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.268,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.65,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_87355",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.949,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "skin35+stroke",
+   "label": "compatible",
+   "overlap": 0.814,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09472,
+    "wrong_order": 1.69531,
+    "both_ways_pick": 0.09472,
+    "per_patch_score": 0.09472,
+    "offsets": 0.24577,
+    "released": 0.19887,
+    "csculpt": 0.6744
+   },
+   "normal_deg": {
+    "told_order": 0.382,
+    "wrong_order": 6.105,
+    "both_ways_pick": 0.382,
+    "per_patch_score": 0.382,
+    "offsets": 0.994,
+    "released": 1.178,
+    "csculpt": 2.61
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "skin50+carved stroke",
+   "label": "compatible",
+   "overlap": 0.818,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.11969,
+    "wrong_order": 1.29163,
+    "both_ways_pick": 0.11969,
+    "per_patch_score": 0.11969,
+    "offsets": 0.22964,
+    "released": 0.22566,
+    "csculpt": 0.80948
+   },
+   "normal_deg": {
+    "told_order": 0.68,
+    "wrong_order": 5.581,
+    "both_ways_pick": 0.68,
+    "per_patch_score": 0.68,
+    "offsets": 0.84,
+    "released": 1.477,
+    "csculpt": 3.304
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "skin35+smoothing",
+   "label": "compatible",
+   "overlap": 0.888,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true,
+   "position_pct": {
+    "told_order": 0.15739,
+    "wrong_order": 1.95909,
+    "both_ways_pick": 0.15739,
+    "per_patch_score": 0.15739,
+    "offsets": 0.25643,
+    "released": 0.23898,
+    "csculpt": 0.7179
+   },
+   "normal_deg": {
+    "told_order": 2.408,
+    "wrong_order": 20.834,
+    "both_ways_pick": 2.408,
+    "per_patch_score": 2.408,
+    "offsets": 3.443,
+    "released": 3.235,
+    "csculpt": 6.528
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "skin25+medium relief",
+   "label": "compatible",
+   "overlap": 0.854,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.09119,
+    "wrong_order": 1.02303,
+    "both_ways_pick": 0.09119,
+    "per_patch_score": 0.09119,
+    "offsets": 0.13729,
+    "released": 0.11138,
+    "csculpt": 0.75797
+   },
+   "normal_deg": {
+    "told_order": 1.427,
+    "wrong_order": 13.243,
+    "both_ways_pick": 1.427,
+    "per_patch_score": 1.427,
+    "offsets": 1.4,
+    "released": 1.702,
+    "csculpt": 6.407
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "one joint 60+stroke",
+   "label": "compatible",
+   "overlap": 0.592,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.039,
+    "wrong_order": 0.53341,
+    "both_ways_pick": 0.039,
+    "per_patch_score": 0.039,
+    "offsets": 0.17328,
+    "released": 0.17408,
+    "csculpt": 0.64544
+   },
+   "normal_deg": {
+    "told_order": 0.079,
+    "wrong_order": 2.755,
+    "both_ways_pick": 0.079,
+    "per_patch_score": 0.079,
+    "offsets": 0.564,
+    "released": 0.656,
+    "csculpt": 1.912
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "strokes apart",
+   "label": "compatible",
+   "overlap": 0.0,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": false,
+   "position_pct": {
+    "told_order": 0.00027,
+    "wrong_order": 0.00137,
+    "both_ways_pick": 0.00027,
+    "per_patch_score": 1e-05,
+    "offsets": 0.0,
+    "released": 0.00093,
+    "csculpt": 0.03194
+   },
+   "normal_deg": {
+    "told_order": 0.001,
+    "wrong_order": 0.001,
+    "both_ways_pick": 0.001,
+    "per_patch_score": 0.0,
+    "offsets": 0.0,
+    "released": 0.005,
+    "csculpt": 0.059
+   }
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "strokes crossing",
+   "label": "partly",
+   "overlap": 0.432,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "strokes half shared",
+   "label": "partly",
+   "overlap": 0.662,
+   "valid": true,
+   "flagged": false,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "two skin poses",
+   "label": "conflicting",
+   "overlap": 0.998,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "stroke vs opposite",
+   "label": "conflicting",
+   "overlap": 1.0,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": true
+  },
+  {
+   "mesh": "scan_98480",
+   "pair": "relief vs smoothing",
+   "label": "conflicting",
+   "overlap": 0.978,
+   "valid": true,
+   "flagged": true,
+   "released_flagged": false
+  }
+ ]
+}

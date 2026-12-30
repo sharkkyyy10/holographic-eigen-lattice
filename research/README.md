@@ -126,20 +126,39 @@ The rates hold for edit types the thresholds never saw (`unseen_types.py`, leave
 again 32 of 168 missed and 25 of 312 false alarms. The weak spot is overlapping brushes (16 of 24
 missed).
 
-## 4. Recommendation
+## 4. Second study: is the order in the three files?
 
-**Stop the "patch-by-patch automatic ordering" paper as planned.** The plan's rule (pick the side
-with the larger bend) misses the go bar by 3×, and the version that passes on single-role edits is
-matched by the simple baseline the plan asked to compare against. cSculpt already covers "three
-files, no history, no order".
+The first study's surprise was that running the transfer both ways and keeping the better-scoring
+result (`lft_pick`) needs no order. Follow-up tests, all on the same 37 meshes:
 
-What might survive is a poster-sized observation: you do not need the order, because transferring
-detail both ways and keeping the result a reference-free detail score prefers matches the told
-order. Alongside it, an order-free conflict detector with measured rates, which cSculpt does not
-have. Both rest on synthetic edits and generator labels; they need the artist dataset, two-person
-labels and the blind study before any claim.
+- **Untouched edit family** (`family2.py`: skinned bone-chain poses, dab strokes, smoothing, medium
+  relief; every threshold frozen, run once). Error 0.124 % against 0.124 % when told the order,
+  1.587 % in the wrong order, 0.219 % for offsets, 0.706 % for the cSculpt rebuild. The right order
+  was chosen in all 185 pose + detail cases, as in all 259 of the first family.
+- **Against the obvious cues** (`order_sweep.py`, 1,110 cases, pose 2° to 40° × six sculpts): the
+  score is right in 1,110, "the edit that moves further is the pose" in 89.8 %, "the edit that
+  rotates more" in 70.5 %. The displacement cue is always right from 10° up, and always wrong for a
+  2° pose against a relief of 3 % or 6 % of the diagonal. The gain is specific to small poses with
+  strong all-over sculpts.
+- **No ties, some noise** (`score_margin.py`): right in 888 of 888 under strict comparison, with
+  vertex noise up to 0.1 % of the diagonal.
 
-## 5. Reproduce
+**The conflict detector did not replicate.** On the second family it missed 24 of 111 full conflicts
+(all relief vs smoothing) and 29 of 72 partial ones, with 27 false alarms in 221. The rule already in
+`hel merge` did better there overall (27, 6 and 10). The "no full conflict missed" result above is
+specific to the first family; reliable conflict detection remains open.
+
+## 5. Recommendation
+
+**Stop the "patch-by-patch automatic ordering" paper as planned**: the plan's rule misses the go bar
+by 3×, and cSculpt already merges three files without history or order.
+
+**Go for a narrower result**: for one pose and one sculpt, the order can be recovered from the three
+meshes with a reference-free score, so directed detail transfer becomes a symmetric three-way merge.
+It does not cover edits with mixed roles, two poses of one part, or changed connectivity, and it
+rests on synthetic edits until artists provide real pairs.
+
+## 6. Reproduce
 
 ```bash
 python3 -m venv research/.venv
@@ -147,6 +166,10 @@ research/.venv/bin/pip install thingi10k pymeshlab -e .
 research/.venv/bin/python research/build_dataset.py   # downloads Thingi10K (~10 GB) into research/data/
 research/.venv/bin/python research/run_eval.py --workers 12
 research/.venv/bin/python research/analyze.py
+research/.venv/bin/python research/unseen_types.py
+research/.venv/bin/python research/family2.py
+research/.venv/bin/python research/order_sweep.py
+research/.venv/bin/python research/score_margin.py
 ```
 
 Mesh credits (author, licence, source URL) are in `dataset_manifest.json`. The remeshed meshes are

@@ -1,0 +1,7106 @@
+[
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 30.94224538629959,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 36.1433384064572,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 54.27468972613319,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 36.5003110784607,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 266.47893435960054,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 219.79974852100145,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 85.76295720444642,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 12.665172316647016,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 27.448017873510395,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 32.35791972310811,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 61.91895260357784,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 321.2082938962215,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 155.97514534216322,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 153.53157651908833,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 138.90398013253986,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 109.51919085164762,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 17.888825822635063,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 22.32622929764211,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 53.969543339779705,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 259.4764504392163,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 83.71018650478948,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 83.60338019674904,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 83.09084906726672,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_101619",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 82.37742804116277,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 27.492361377833713,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 31.89002912036276,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 48.44715965733407,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 22.996229406016738,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 184.46451419841458,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 127.69428300883217,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 52.412213724677336,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 10.278422953848432,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 29.926318639089054,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 34.36649695135588,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 85.15777989651681,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 360.1179574096884,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 117.18485467732123,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 115.78954866947842,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 108.61735624156724,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 59.34445838224524,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 35.302986804952376,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 38.01793829343117,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 71.40017510049888,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 371.2655180999566,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 72.13426821446758,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 71.9080648831211,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 71.42322328212954,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_1356634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 67.99090199035645,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 18.59715138298603,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 43.7710776077974,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 69.98823415371976,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 27.22521083571207,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 57.54200615572864,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 59.38928385875354,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 54.70861212031659,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 11.303357727715088,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 16.196857258723465,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 35.94435398098062,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 118.47086630542123,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 313.5169509095064,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 95.0138105974409,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 95.67374888126268,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 96.37075334101593,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 69.76977190516298,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 12.913951338680993,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 26.886945153584477,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 100.35640162006251,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 394.24859793331143,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 74.11525471404838,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 73.94173982575481,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 74.0527665546593,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_255172",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 71.44361498255331,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 317.2602840180779,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 319.0617950502802,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 94.54309751540616,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 17.83472629994414,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 258.95860902293987,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 118.53542956991976,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 28.724761109771197,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 2.9542047152941713,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 342.3108004254866,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 480.3358237031238,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 432.9565841827528,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 334.16948276666017,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 181.86199592586382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 173.2775146108748,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 130.63331387397264,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 38.877934298368416,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 300.1961437550749,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 424.47586647979335,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 499.4234770316205,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 930.9308043489683,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 150.10985242508644,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 149.79344051003295,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 147.6345900135103,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_32770",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 125.93663957593003,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 39.41682996343044,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 38.16297314661831,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 39.342673866960396,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 19.90361848895586,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 57.800004158257416,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 54.699728280498974,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 35.14561635275726,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 10.279434696258983,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 40.48325635254294,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 41.124963711154955,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 43.889799090335146,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 147.38450596744812,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 37.18370329166868,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 37.216904811533446,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 38.01944805918522,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 33.3803448463382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 54.838315365753864,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 54.40234964235516,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 62.87131635791829,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 158.61512921593828,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 35.52426399374227,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 35.57920983191072,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 35.54287243654956,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_41360",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 34.8137299975215,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 212.83530587012564,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 561.9090660872029,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 113.65911641653062,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 14.878113813217128,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 941.0606420997196,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 5.716416467004858,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 2.4699977926439733,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 1.420175590877853,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 201.148694594627,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1876.7992337656353,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 2193.35658090859,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 402.74008638221954,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 619.9496834045598,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 103.16000008244839,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 52.44429815405139,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 23.11434149869241,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 136.2772196788164,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 2035.5824915708229,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 5188.417257227941,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 3525.16797785343,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 323.4933671781395,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 249.64483935464563,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 208.04677921418795,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_548871",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 132.17479936928868,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 11.315245605934367,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 12.518030022518163,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 21.15930474378387,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 13.456892092693959,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 77.62314322351784,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 71.87799905862236,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 40.226263091246594,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 5.711376450775536,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 9.440438310988458,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 11.393071422700507,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 26.718454163828834,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 106.26509094628165,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 65.22830285628636,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 65.49268560868104,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 62.83885347521568,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 47.048025966639685,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 3.491833419539044,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 4.175356315621341,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 9.630672613619042,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 69.58252070471934,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 53.26268880185539,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 53.16922507240584,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 53.11708636930833,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_58938",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 51.09068102327998,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 228.75276333079623,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 192.10562126634574,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 26.627027220425013,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 10.915447201113821,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 1645.891628156507,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 113.83097651217126,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 13.13526595638525,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 3.0314935722772787,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 827.0198231032383,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1765.6313532149873,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 552.8895836599382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 160.11268561679373,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 1387.9067505261364,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 717.4983704362777,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 142.93314052312735,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 47.11840243690476,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 2223.66464297656,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 2085.4373384680657,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 2458.445828314752,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 1894.851963701293,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 1648.799142637514,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 1429.5278621617363,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 934.4365084319978,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_635752",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 384.86923378117217,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 20.11946105251135,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 21.18717501028484,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 27.43206521112456,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 15.202570221781558,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 65.63700860101382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 61.39304730785279,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 37.506705147109365,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 7.544517767276083,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 16.65999196607675,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 17.99430644910022,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 33.34084522100709,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 92.48979926752757,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 63.16402269144654,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 62.856939395008816,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 59.657435847242446,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 48.60472539158115,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 6.562514778086272,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 7.231572170027948,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 12.650111097438813,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 76.6992715156311,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 21.17034299480987,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 21.16372539333576,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 21.108122256180415,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_64957",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 20.94173559896977,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 188.36811581170537,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 147.28190787375786,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 67.96367633441851,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 17.83315406529716,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 131.89681950772766,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 93.18439773698233,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 34.1490703154174,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 3.475656280792648,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 270.696563330804,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 277.2302732086582,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 339.21075315182765,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 246.1000953458374,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 121.63419600050936,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 118.67493168307396,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 96.79728196387221,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 41.30189513511897,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 367.2305764170279,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 365.44149227556835,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 485.01646144153335,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 1059.496727721177,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 119.12337035538526,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 118.68938419142485,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 116.8965658959578,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_69930",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 103.26304917098754,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 4003.4225412400565,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 78.31408624268326,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 27.230528225290684,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 12.722056895876877,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 1584.2801439048367,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 51.13828286705885,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 11.981294768745851,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 2.1365329187948965,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 3969.6131603893004,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 2573.5724208877355,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 363.70608401741856,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 172.946270530732,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 838.8428600214171,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 255.85485680790777,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 96.78777724516385,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 29.62124858294065,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 3644.8010096136927,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 3146.4559461133686,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 2411.235182608134,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 2222.0922889709373,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 504.6518748684686,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 476.43139371140927,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 412.70661753612166,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_75984",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 197.71908961840884,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 32.45703213943868,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 91.66550561662001,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 72.32618252631515,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 30.693602455977643,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 239.73969065642493,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 183.60930497663256,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 76.6270598630155,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 9.292049979170816,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 30.77299108613956,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 44.857168572031746,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 224.6336940388652,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 370.2709509171531,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 164.15630052436657,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 159.5424514933971,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 144.90103652869686,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 97.55884585691092,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 22.348692903047397,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 32.49837137640898,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 115.1555222109998,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 312.6063204431353,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 119.05126300821574,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 119.21746225298979,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 117.82785925561751,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_79741",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 113.48156007849232,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.458888812913067,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 16.772065274713857,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 32.51244134075695,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 39.49656088903479,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 186.83781607427392,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 175.52578533952155,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 112.00565896072936,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 24.97272893778203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.123677490082475,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 17.552290621970883,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 58.81739670561736,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 390.2153725198731,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 87.58643857488116,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 88.18517486674213,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 87.01297874569958,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 75.68610876246537,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 5.5048504264997735,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 8.856269440143008,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 34.170711680368946,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 175.12348649096427,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 56.02153220189765,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 55.93672325977013,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 55.898533724963315,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_81148",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 55.66600768491414,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 54.502541288709494,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 64.45658904972443,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 82.93741363375464,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 33.77041218116595,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 44.01005035780759,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 44.262839549195576,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 28.904306252635187,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 9.864393422366685,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 45.52305453830895,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 59.327301087759764,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 159.50353365001072,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 428.6637812468576,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 53.112694982408584,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 53.00485390480387,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 52.18076826867968,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 47.85991101546821,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 20.680565185453204,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 33.079197491513476,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 128.8215059994504,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 466.2542217075233,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 48.38103634358806,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 48.44963072034561,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 48.43418353320197,
+  "strictly_right": true
+ },
+ {
+  "mesh": "character_95037",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 47.73993522667447,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 34.64813943773961,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 88.79877029540857,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 216.84526545073317,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 52.639541490030815,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 103.04845716236987,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 83.83372246554265,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 47.877052530772,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 7.270713688238418,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 30.357463241324563,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 41.74067390596868,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 91.77409855424918,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 260.6884910904286,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 45.143844294344525,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 45.187804336986424,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 42.57842013596615,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 30.96718210562608,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 11.129655671965528,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 64.60856590557717,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 73.01320696457336,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 178.66330127412957,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 33.02445291882603,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 33.00123202960866,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 33.05682642818765,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_105761",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 32.789686756982306,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 425.88007064801036,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 338.4653947708114,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 170.1632027753644,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 26.99878268836254,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 506.82908829434217,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 345.77826520678053,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 120.76619304595137,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 15.744356828204477,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 392.9564482143967,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 383.8583557121868,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 511.92022651036586,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 590.7692241101231,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 304.132272047645,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 298.3932568512938,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 255.6336846237751,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 155.06595184292547,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 203.07404286584654,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 193.44009115280846,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 296.7040081947367,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 649.726734797679,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 102.022448493046,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 101.80867352134203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 100.92111957668016,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_131453",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 97.24839977924474,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 36.30779531734825,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 39.38115189409064,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 42.918190909734605,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 23.255202377581146,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 254.73304048362155,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 208.57624219602627,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 111.17897789225043,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 17.83957554459541,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 31.777231124206583,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 37.7991238938042,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 65.39082863716872,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 196.98788980517844,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 176.31413620362915,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 172.35504027996106,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 170.84655216906845,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 114.28147547513984,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 15.963376501184634,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 18.655198491887298,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 28.4319551171678,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 147.387343329733,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 122.06025880742766,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 121.83327478026231,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 121.86853316858821,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_136634",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 120.1920835374939,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 12.235891010064504,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 14.242943721298982,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 24.523481010206254,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 18.6073157338826,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 206.70727744886338,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 176.2836563761727,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 95.72949333293067,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 13.03831872612566,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 11.010802210264458,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 14.981259206518459,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 38.244196393708904,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 167.00477683870204,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 129.37992509213657,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 128.52088581451298,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 120.20251147789986,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 75.99232896763681,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 2.3563461269596635,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 2.9397938269374113,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 7.9049572622300115,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 64.45275116237586,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 71.7613589866771,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 71.71169863309976,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 71.43465771708583,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_161461",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 71.19494776351745,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 21.312430787040046,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 802.8737938325927,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 129.31709632539773,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 14.039414269988082,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 207.55134939108973,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 114.68050571967997,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 28.76380692488362,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 4.898577718538849,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 19.144895824312687,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1104.7482925381491,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 1148.2334530472872,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 149.61304885559352,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 165.52373075350675,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 148.28466140809184,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 121.244049417337,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 70.70497272386058,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 10.10506603525594,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 249.77409386044704,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 1367.5792842247959,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 1347.0704255393578,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 129.87966803204355,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 129.55078571238963,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 127.24595575586453,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_390936",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 117.66075252788086,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 53.1101649035731,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 49.996989897911924,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 44.014581211977394,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 19.78558566391653,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 190.39282479624458,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 168.9364469833647,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 89.56989355391379,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 12.24499784818068,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 49.13395127036948,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 54.242949756897055,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 96.26720706455482,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 255.57592798968437,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 118.58322094492071,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 117.85687621069377,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 111.01182768832209,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 82.78009757240203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 32.46285113269769,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 36.75047964708062,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 71.67928476025739,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 350.9229730262379,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 57.59774821975889,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 57.54774793534898,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 56.91551328595026,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_490704",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 55.34983158235236,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 68.40486594882803,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 67.12386206467387,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 45.5789238260511,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 26.629603986919577,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 377.6268860703763,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 202.04384045170374,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 54.564708784058816,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 4.509415817126518,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 67.57729183090511,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 69.81571055018999,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 123.55231627680635,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 265.2605287635214,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 286.56623807145525,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 280.4743560382204,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 222.95735767066466,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 64.5351126962502,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 62.148457580787245,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 65.79263551448757,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 82.33488017782302,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 410.12748219432524,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 170.89100164553747,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 169.30155826385774,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 168.63031505889327,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55039",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 138.64000197735646,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 390.2578639881493,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 14244.591843307284,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 1866.0617943680986,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 262.04866661450257,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 80.38776081588534,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 69.97187424043751,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 44.0160282856764,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 10.376799366365903,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 338.1852569456952,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 34672.08239478713,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 26240.749369454075,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 5292.8050653345335,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 136.09028751614815,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 134.88026936602694,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 125.8486638515694,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 76.64944273955864,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 306.0223456350708,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 33215.380484191905,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 32788.996561153406,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 17514.943166832192,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 208.3214574267196,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 207.94560811306096,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 208.80752430936235,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_55177",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 199.81475986356077,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 278.6868772105682,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 265.7441274892783,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 137.88246958883093,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 43.34256479613423,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 288.37528547846614,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 393.3053793006675,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 139.06570261523768,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 24.729902271714845,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 282.3605696041638,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 502.9837492100778,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 424.35294827244235,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 730.2952620710233,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 482.94127601574854,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 478.846674212596,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 451.3069566054248,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 243.58749910364676,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 129.92616257585107,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 170.06698416636073,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 212.2896961585959,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 925.817882979012,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 298.75811216599277,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 299.45273024372807,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 292.32604685257655,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_66773",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 280.7882948721831,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 9.530540772700384,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 9.608314892395617,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 11.351016974778883,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 7.847067581633305,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 49.222461349955566,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 48.11111560685265,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 40.77211716504422,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 11.35101261550446,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.492828695712864,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 8.640318262469943,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 13.1326388451777,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 35.830508000969466,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 44.69450340087918,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 44.77990649693603,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 43.56525611035532,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 35.894584206689146,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 3.3906843493394367,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 3.5267167254192695,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 4.443242641862691,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 15.538435641244547,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 41.59277753832278,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 41.65155594938621,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 41.43910006647995,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_72581",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 40.59985238160716,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1436.445966473088,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 347.64486760580667,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 69.76487633061771,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 12.871656440502974,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 1159.486691573941,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 682.035970972801,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 157.00881458939193,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 18.069626223182862,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1180.6859481760346,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1234.7016058368552,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 824.3183716848565,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 171.52864785837946,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 714.1358828524087,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 684.6660888765599,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 630.986248257054,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 151.71740463133588,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1033.9987009659299,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1034.277487931377,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 1004.331423690702,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 1153.4450141812688,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 444.5228346663899,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 444.51319124327523,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 447.02247303846576,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_799437",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 385.91074661056774,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 12.520844710304829,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 13.433871228768746,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 17.729442578243116,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 25.901641771790754,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 53.610313225145504,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 52.740141177235266,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 48.091157415277486,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 17.827427390480928,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 12.261313494506746,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 13.81497979646343,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 25.762023546651857,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 121.1264365815421,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 49.352267591885564,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 49.30488664668974,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 49.38351647064066,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 46.89000641837483,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.363098234123756,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 9.081295841343389,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 15.999027860573527,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 83.321083205296,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 22.20470837269319,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 22.221659584792842,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 22.17685986707962,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_80353",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 22.276711317326225,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1408.3361963021669,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 9936.541577522903,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 709.8055876416304,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 61.866581637480515,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 936.3766807035182,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 136.02247251034717,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 37.115801387932265,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 15.455259927275675,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1322.636643892419,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 31229.848004287585,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 10511.291252738578,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 2047.4617533517135,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 689.2121020528584,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 509.7710125909351,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 352.2233654990627,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 234.0816892174252,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 500.57623734314143,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 2318.3480774102127,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 10437.478645323252,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 10060.850130569734,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 347.6410707774115,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 345.40921708969324,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 347.31036268909855,
+  "strictly_right": true
+ },
+ {
+  "mesh": "product_88991",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 318.2386846799854,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 7.247141077579915,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 7.712745575309416,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 9.933533801026243,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 11.369756493632138,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 35.459300629602915,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 34.924252730774015,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 31.27720057461454,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 15.159710033023316,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 6.84088142033169,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 7.563311836731062,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 14.744406585846558,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 56.82879501747447,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 34.38778953151381,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 34.37996903768404,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 34.02377907718881,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 31.68296021246348,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 3.5282167110394385,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 3.417344411410322,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 5.476905204115706,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 21.285706620886202,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 14.01604084093556,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 14.01520721790007,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 14.016103469778008,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_119247",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 13.966643165789893,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 51.52012702170392,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 43.36802015165003,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 55.8813695565089,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 13.142338080948631,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 37.71306803139682,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 35.33076046533708,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 29.765037482437748,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 8.157132194774734,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 50.1915442385017,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 54.88160393486693,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 92.05037538889555,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 177.11070148478902,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 28.144938648547292,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 28.152594030888775,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 28.00556449582731,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 24.75436595814503,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 34.78210458556381,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 41.36997670899407,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 57.222653565301734,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 264.50373748998123,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 28.35418367391874,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 28.369331663498617,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 28.37073339697793,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_441708",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 28.036632848204047,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 71.97813403069014,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 98.68287722804892,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 86.14914677801009,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 32.8320294550748,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 423.2127944221203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 216.51080854254593,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 64.55049757267803,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 9.20267132169674,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 63.58149915280373,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 89.43057525521067,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 234.20155505007077,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 490.3963738350578,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 257.97036227083777,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 257.5789543813794,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 205.15650953087186,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 97.90649239598476,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 34.98256966041679,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 50.251306790085756,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 193.9458847521801,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 849.9644415244557,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 205.79644884654516,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 200.16701102209953,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 207.79747626645604,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_68380",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 190.97338225859954,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 25.004282733518597,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 27.85464615049571,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 36.46648298372731,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 19.91747782741333,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 106.13562741044028,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 96.63375288470738,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 52.82117822556125,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 13.610765601235283,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 19.30912361451851,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 23.355454959740246,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 58.591202639198194,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 181.02435886593597,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 88.3994897974009,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 87.11008795888243,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 87.74252855520095,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 69.15167062703827,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 1.3274588058367893,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 1.491261513478363,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 3.9120163823554512,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 36.34079377599866,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 47.10962917477409,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 46.960610086615524,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 46.999523663714335,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_72881",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 45.82299438276726,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.342657011677817,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 10.922458928117155,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 26.154378935393286,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 25.67062961449075,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 118.59225363917547,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 114.5869630296559,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 77.24324696830676,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 21.205206210104503,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.207118802906797,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 10.728658698279903,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 38.11209311681268,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 160.81651540578193,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 94.2037573576743,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 93.94379882924778,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 91.20763655557367,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 80.66408669010133,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 6.3310318682821505,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 8.077621503472697,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 19.699084315770047,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 79.87677647892673,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 41.06875857525212,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 41.125058086983955,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 41.042797770565514,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_74690",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 40.85701740677823,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 29.208967413136467,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 32.7262504677603,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 21.36711618997659,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 13.406815418449431,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 100.86668452572027,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 89.63803632518908,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 52.06999495231123,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 10.519341998079613,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 23.5794751926382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 29.749774698581803,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 78.68719811325717,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 153.59365327436217,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 79.60119079106806,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 79.02320157025628,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 75.60390171267188,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 56.03618580896456,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 6.109688549185245,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 7.111944678795291,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 17.353512631564328,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 81.98301068342239,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 21.448052643912412,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 21.489849161455222,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 21.307681812394893,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75359",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 21.345665632006924,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.187576659332086,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 8.373118757446969,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 9.162924254814738,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 12.419912876977408,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 74.30588227344136,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 61.84156693923981,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 34.81345864332427,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 5.104434227176932,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.651464348951917,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 8.807063338631473,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 13.806096108347093,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 54.102633107002795,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 75.94495439228761,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 74.9830715489968,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 68.40625962410117,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 56.986686501782735,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 8.825648757002936,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 9.30880915211444,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 14.385295777572537,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 73.31747118599924,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 31.000314241153557,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 31.029286944179844,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 30.774985711340104,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_75652",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 30.431315782795938,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 29.3490573525688,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 34.91196243826349,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 44.321090763543864,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 23.718094785423233,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 199.06178303203382,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 152.1926962376363,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 86.23296804020947,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 10.586713777636598,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 28.546920942263196,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 34.4905604283181,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 84.40989514396736,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 312.80501901221845,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 136.8423456294853,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 137.20338841143223,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 136.05071711818707,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 84.702938934003,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 18.868654931266345,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 23.026662362452345,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 69.26770990229812,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 327.32791808798737,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 88.28913852308025,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 88.21092894136372,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 87.33848742166391,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_76947",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 87.8451535859809,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 62.65562624645138,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 61.91679710560678,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 59.98744715329467,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 19.616563127219486,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 150.27752106081115,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 141.73462136797582,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 35.81994531501356,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 6.40124700473752,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 54.97037483055672,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 59.163360087730844,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 98.5427268730203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 269.1818200412996,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 103.07066726045203,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 101.64585122750277,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 99.22722510058009,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 65.0453033118976,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 20.875026649261947,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 24.70081377798365,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 52.190951973591865,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 301.6282802849069,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 46.330539491751324,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 46.32021266351506,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 45.87677518728601,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_87355",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 45.42121901341775,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 82.75352300527467,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 63.48097462225096,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 38.71743485566549,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 17.979703796061592,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 183.11615360642233,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 140.78897234864306,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 51.81272249440063,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 2,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 7.89453264416833,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 74.14351100090411,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 77.16321191888439,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 153.28851369811707,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 210.49864961394985,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 153.76908107998364,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 150.65116660501968,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 127.36980023108232,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 10,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 80.36158094531837,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0,
+  "ratio": 23.744602707190385,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0001,
+  "ratio": 28.951648134839655,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.0003,
+  "ratio": 56.81021406372136,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "stroke 0.01",
+  "noise": 0.001,
+  "ratio": 289.72439551015816,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0,
+  "ratio": 71.92016484697746,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0001,
+  "ratio": 72.31049244500903,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.0003,
+  "ratio": 71.25735674529919,
+  "strictly_right": true
+ },
+ {
+  "mesh": "scan_98480",
+  "angle": 40,
+  "detail": "relief 0.06",
+  "noise": 0.001,
+  "ratio": 69.76952655789925,
+  "strictly_right": true
+ }
+]
