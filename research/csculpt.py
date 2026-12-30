@@ -9,10 +9,16 @@ Rebuilt from the paper's text; no code was released with it. What follows the pa
   set of the finer one; every node gets up to K = 7 parents with weights smoothed over neighbours
   and renormalised;
 * each edit's isometries are decomposed level by level (a parent's isometry is the normalised
-  weighted average of its children's; each node keeps the residual ``q_f * q_p^-1``);
+  weighted average of its children's; each node keeps its residual relative to its parents);
 * merge: at every node, ``normalize(m(q0) q0 + m(q1) q1)`` with ``m(q) = |q - 1|`` and the sign of
   each operand chosen so its real primal part is positive; reconstruction from coarsest to finest;
   the merged per-vertex isometry is applied to the snapshot vertices.
+
+Composition order: the paper writes the residual as ``q_f * q_p^-1`` without fixing the product
+convention. Read as "parent first, then residual in world space", detail does not turn with a
+concurrent bend, which contradicts the rotational invariance the paper claims. This rebuild applies
+the residual in the parent's frame (``q_f = q_p * q_r``): same identity, idempotence and
+commutativity, detail rides the coarse edit, and errors are lower.
 
 Simplifications (documented in research/README.md): the greedy selection visits nodes in index
 order; the per-node average and residual use the same blended parents for both decomposition and
@@ -185,7 +191,7 @@ class Hierarchy:
         residuals = []
         for i, w in enumerate(self.parents):
             blended = dq_normalize(w @ positive(levels[i + 1]))  # parent transform seen by each node
-            residuals.append(dq_mul(levels[i], dq_inv(blended)))
+            residuals.append(dq_mul(dq_inv(blended), levels[i]))
         residuals.append(levels[-1])
         return residuals
 
@@ -193,7 +199,7 @@ class Hierarchy:
         cur = residuals[-1]
         for i in range(len(self.parents) - 1, -1, -1):
             blended = dq_normalize(self.parents[i] @ positive(cur))
-            cur = dq_normalize(dq_mul(residuals[i], blended))
+            cur = dq_normalize(dq_mul(blended, residuals[i]))
         return cur
 
 

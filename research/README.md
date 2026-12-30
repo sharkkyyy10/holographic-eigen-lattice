@@ -63,13 +63,16 @@ Every edit is placed in the base mesh's principal frame. Pose edits: bend (60°,
 - `auto`: per-patch order chosen by frame rotation.
 - `auto_score`: per-patch order chosen by the reference-free score.
 
-**cSculpt rebuild.** It satisfies the paper's properties (identity error 4·10⁻⁷, idempotence 8·10⁻¹⁵,
-exact commutativity), and its hierarchy shrinks by 0.25 per level, as the paper states. It does badly
-on pose + detail here (1.34 % against 0.096 % for transfer). Each fine-level residual is a rigid
-motion about the world origin applied after the coarse bend, so the small rotations of the detail act
-with the lever arm of the bend's displacement. The paper's formulas imply this composition; its own
-sessions (sculpt strokes, not large bends) would rarely show it. These are a rebuild's numbers, not
-the authors' code.
+**cSculpt rebuild.** It satisfies the paper's properties (identity error 4·10⁻⁷, idempotence 9·10⁻¹⁵,
+exact commutativity), and its hierarchy shrinks by 0.25 per level, within the range the paper states.
+The paper does not fix the product convention of its residuals. The rebuild applies each residual in
+its parent's frame, which gives the rotational invariance the paper claims.
+
+> **Correction (30 Dec 2026).** The first version of this file reported 1.34 % for cSculpt and said the
+> paper's formulas implied that weakness. That was a misreading: residuals were applied in world space,
+> so detail did not turn with a concurrent bend. The corrected rebuild scores 0.61 %. These are still a
+> rebuild's numbers, not the authors' code, and cSculpt was designed for frequent small strokes, not
+> for one large bend per merge.
 
 ## 3. Results
 
@@ -87,7 +90,7 @@ conflict rule were set, is excluded. Errors are % of the bounding-box diagonal.
 | released band merge | 0.126 | 1.65 | 8.75 | 0 |
 | offsets | 0.151 | 2.02 | 9.07 | −1 |
 | Laplacian transfer, told the order | 0.402 | 6.02 | 15.81 | 0 |
-| cSculpt (rebuild) | 1.341 | 18.28 | 31.07 | 437 |
+| cSculpt (rebuild) | 0.609 | 3.34 | 16.23 | −14 |
 
 **Go / stop**: mean position error divided by that of the transfer told the order (pass at ≤ 1.10):
 
@@ -118,6 +121,10 @@ flagged, 312 that should not):
 | first rule, frozen from the development mesh | 1 | 200 (64 %) |
 | released band merge | 61 | 84 |
 | cSculpt (never flags) | 168 | 0 |
+
+The rates hold for edit types the thresholds never saw (`unseen_types.py`, leave one pair type out):
+again 32 of 168 missed and 25 of 312 false alarms. The weak spot is overlapping brushes (16 of 24
+missed).
 
 ## 4. Recommendation
 

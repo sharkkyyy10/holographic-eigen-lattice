@@ -106,15 +106,57 @@ def evaluate_mesh(path: str) -> list[dict[str, object]]:
     return rows
 
 
+def rescore_csculpt(path: str) -> dict[tuple[str, str], dict[str, float]]:
+    """Recompute only the cSculpt column (used after a change to the rebuild)."""
+    import csculpt
+    import edits
+    import quality
+
+    from hel.mesh import load
+
+    base = load(path)
+    hierarchy, frame, out = csculpt.Hierarchy(base), edits.Frame.of(base), {}
+    for pr in edits.pairs():
+        if pr.truth is None:
+            continue
+        a, b = (base.with_vertices(e(base, frame)) for e in (pr.a, pr.b))
+        truth = pr.truth(base, frame)
+        mask = pr.region(base) if pr.region is not None else None
+        res = csculpt.merge(base, a, b, hierarchy)
+        out[(Path(path).stem, pr.name)] = {
+            "position_pct": round(quality.position_error(res, truth, mask), 6),
+            "normal_deg": round(quality.normal_error(res, truth, mask), 4),
+            "self_intersections": quality.self_intersections(res),
+            "visual_deg": round(quality.visual_difference(res, base.with_vertices(truth)), 4),
+        }
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--only-csculpt", action="store_true", help="refresh only the cSculpt column")
     args = ap.parse_args()
     meshes = sorted(str(p) for p in (HERE / "data" / "meshes").glob("*.ply") if p.stem != DEV_MESH)
     if args.limit:
         meshes = meshes[: args.limit]
     t0 = time.perf_counter()
+    if args.only_csculpt:
+        path = HERE / "results" / "merge_eval.json"
+        doc = json.loads(path.read_text())
+        new: dict[tuple[str, str], dict[str, float]] = {}
+        with ProcessPoolExecutor(max_workers=args.workers, initializer=_init) as pool:
+            for part in pool.map(rescore_csculpt, meshes):
+                new |= part
+        scored = [r for r in doc["rows"] if "metrics" in r]
+        if {(r["mesh"], r["pair"]) for r in scored} != set(new):
+            raise SystemExit("case list differs from the stored evaluation; run the full evaluation")
+        for r in scored:
+            r["metrics"]["csculpt"] = new[(r["mesh"], r["pair"])]
+        path.write_text(json.dumps(doc, indent=1) + "\n")
+        print(f"refreshed cSculpt on {len(new)} cases")
+        return 0
     rows: list[dict[str, object]] = []
     with ProcessPoolExecutor(max_workers=args.workers, initializer=_init) as pool:
         for i, part in enumerate(pool.map(evaluate_mesh, meshes), 1):

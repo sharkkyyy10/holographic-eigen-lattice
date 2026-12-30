@@ -1,0 +1,108 @@
+{
+ "total": {
+  "missed": "32/168",
+  "false_alarms": "25/312"
+ },
+ "types": {
+  "bend vs opposite bend": {
+   "should_flag": true,
+   "wrong": 0,
+   "of": 24
+  },
+  "bend vs twist": {
+   "should_flag": true,
+   "wrong": 0,
+   "of": 24
+  },
+  "bend+bend overlap": {
+   "should_flag": true,
+   "wrong": 9,
+   "of": 24
+  },
+  "bend+scale apart": {
+   "should_flag": false,
+   "wrong": 0,
+   "of": 24
+  },
+  "bend100+relief": {
+   "should_flag": false,
+   "wrong": 2,
+   "of": 24
+  },
+  "bend60+brush": {
+   "should_flag": false,
+   "wrong": 1,
+   "of": 24
+  },
+  "bend60+relief": {
+   "should_flag": false,
+   "wrong": 7,
+   "of": 24
+  },
+  "bend80+twist45": {
+   "should_flag": false,
+   "wrong": 1,
+   "of": 24
+  },
+  "brush+brush far": {
+   "should_flag": false,
+   "wrong": 0,
+   "of": 24
+  },
+  "brush+brush overlap": {
+   "should_flag": true,
+   "wrong": 16,
+   "of": 24
+  },
+  "mixed bend+relief | relief+twist": {
+   "should_flag": false,
+   "wrong": 5,
+   "of": 24
+  },
+  "mixed twist+brush | brush+bend": {
+   "should_flag": false,
+   "wrong": 3,
+   "of": 24
+  },
+  "relief left+right": {
+   "should_flag": false,
+   "wrong": 0,
+   "of": 24
+  },
+  "relief overlap": {
+   "should_flag": true,
+   "wrong": 7,
+   "of": 24
+  },
+  "relief vs relief": {
+   "should_flag": true,
+   "wrong": 0,
+   "of": 24
+  },
+  "scale up vs down": {
+   "should_flag": true,
+   "wrong": 0,
+   "of": 24
+  },
+  "scale0.75+relief": {
+   "should_flag": false,
+   "wrong": 2,
+   "of": 24
+  },
+  "scale1.3+relief": {
+   "should_flag": false,
+   "wrong": 2,
+   "of": 24
+  },
+  "twist60+brush": {
+   "should_flag": false,
+   "wrong": 0,
+   "of": 24
+  },
+  "twist90+relief": {
+   "should_flag": false,
+   "wrong": 2,
+   "of": 24
+  }
+ }
+}
