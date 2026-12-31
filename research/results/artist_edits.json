@@ -1,0 +1,6270 @@
+{
+ "generated_by": "research/artist_edits.py",
+ "source": "github.com/makehumancommunity/makehuman at a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+ "rows": [
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.71019,
+    "wrong_order": 2.7405,
+    "both_ways_pick": 0.71019,
+    "offsets": 1.64698,
+    "released": 1.18828,
+    "csculpt": 1.22655
+   },
+   "move_pct": [
+    26.6349,
+    0.6219
+   ],
+   "turn_deg": [
+    64.26,
+    1.781
+   ],
+   "score": [
+    4.296496989893588e-07,
+    0.0002506466528416997
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00357,
+    "wrong_order": 0.34146,
+    "both_ways_pick": 0.00357,
+    "offsets": 0.04827,
+    "released": 0.04589,
+    "csculpt": 0.07932
+   },
+   "move_pct": [
+    26.6349,
+    0.0198
+   ],
+   "turn_deg": [
+    64.26,
+    0.557
+   ],
+   "score": [
+    6.7190067591704826e-09,
+    6.6541168386018405e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.05973,
+    "wrong_order": 0.62629,
+    "both_ways_pick": 0.05973,
+    "offsets": 0.13505,
+    "released": 0.11028,
+    "csculpt": 0.58263
+   },
+   "move_pct": [
+    26.6349,
+    0.0345
+   ],
+   "turn_deg": [
+    64.26,
+    1.398
+   ],
+   "score": [
+    2.7763452980535796e-08,
+    3.983861426285782e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.20584,
+    "wrong_order": 3.60645,
+    "both_ways_pick": 0.20584,
+    "offsets": 1.30971,
+    "released": 0.80159,
+    "csculpt": 0.93479
+   },
+   "move_pct": [
+    26.6349,
+    0.3852
+   ],
+   "turn_deg": [
+    64.26,
+    1.831
+   ],
+   "score": [
+    2.9624183607489515e-08,
+    0.0005097940244791351
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.09009,
+    "wrong_order": 0.62584,
+    "both_ways_pick": 0.09009,
+    "offsets": 0.18943,
+    "released": 0.16612,
+    "csculpt": 0.60064
+   },
+   "move_pct": [
+    26.6349,
+    0.0955
+   ],
+   "turn_deg": [
+    64.26,
+    1.21
+   ],
+   "score": [
+    2.131877060418033e-07,
+    3.169803843084877e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.12297,
+    "wrong_order": 0.33719,
+    "both_ways_pick": 0.12297,
+    "offsets": 0.16529,
+    "released": 0.15312,
+    "csculpt": 0.24351
+   },
+   "move_pct": [
+    26.6349,
+    0.0838
+   ],
+   "turn_deg": [
+    64.26,
+    0.718
+   ],
+   "score": [
+    1.7826905126758329e-07,
+    7.075260459649555e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.24977,
+    "wrong_order": 1.07983,
+    "both_ways_pick": 0.24977,
+    "offsets": 0.66995,
+    "released": 0.66858,
+    "csculpt": 1.13341
+   },
+   "move_pct": [
+    10.5709,
+    0.6219
+   ],
+   "turn_deg": [
+    22.182,
+    1.781
+   ],
+   "score": [
+    5.270950105048934e-08,
+    3.6661487422845385e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00129,
+    "wrong_order": 0.12386,
+    "both_ways_pick": 0.00129,
+    "offsets": 0.01688,
+    "released": 0.01607,
+    "csculpt": 0.065
+   },
+   "move_pct": [
+    10.5709,
+    0.0198
+   ],
+   "turn_deg": [
+    22.182,
+    0.557
+   ],
+   "score": [
+    8.45834124983453e-10,
+    9.522491598430448e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.02081,
+    "wrong_order": 0.25825,
+    "both_ways_pick": 0.02081,
+    "offsets": 0.05195,
+    "released": 0.04178,
+    "csculpt": 0.5211
+   },
+   "move_pct": [
+    10.5709,
+    0.0345
+   ],
+   "turn_deg": [
+    22.182,
+    1.398
+   ],
+   "score": [
+    3.7251206645022896e-09,
+    6.990539872147388e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.07191,
+    "wrong_order": 1.384,
+    "both_ways_pick": 0.07191,
+    "offsets": 0.59176,
+    "released": 0.58869,
+    "csculpt": 0.9205
+   },
+   "move_pct": [
+    10.5709,
+    0.3852
+   ],
+   "turn_deg": [
+    22.182,
+    1.831
+   ],
+   "score": [
+    3.6722058040219556e-09,
+    6.864662461126369e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.03199,
+    "wrong_order": 0.25728,
+    "both_ways_pick": 0.03199,
+    "offsets": 0.07251,
+    "released": 0.06131,
+    "csculpt": 0.47828
+   },
+   "move_pct": [
+    10.5709,
+    0.0955
+   ],
+   "turn_deg": [
+    22.182,
+    1.21
+   ],
+   "score": [
+    2.464431237183082e-08,
+    5.476922556775503e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.04247,
+    "wrong_order": 0.12682,
+    "both_ways_pick": 0.04247,
+    "offsets": 0.06362,
+    "released": 0.10858,
+    "csculpt": 0.1949
+   },
+   "move_pct": [
+    10.5709,
+    0.0838
+   ],
+   "turn_deg": [
+    22.182,
+    0.718
+   ],
+   "score": [
+    1.9084234017156996e-08,
+    9.111166744918623e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.17786,
+    "wrong_order": 1.04868,
+    "both_ways_pick": 0.17786,
+    "offsets": 0.65713,
+    "released": 0.6158,
+    "csculpt": 0.97672
+   },
+   "move_pct": [
+    7.7937,
+    0.6219
+   ],
+   "turn_deg": [
+    23.756,
+    1.781
+   ],
+   "score": [
+    8.217088436082991e-08,
+    3.922530335401571e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00851,
+    "wrong_order": 0.12231,
+    "both_ways_pick": 0.00851,
+    "offsets": 0.02145,
+    "released": 0.02116,
+    "csculpt": 0.14871
+   },
+   "move_pct": [
+    7.7937,
+    0.0198
+   ],
+   "turn_deg": [
+    23.756,
+    0.557
+   ],
+   "score": [
+    4.41787142204192e-10,
+    1.0093280437836014e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.00459,
+    "wrong_order": 0.08247,
+    "both_ways_pick": 0.00459,
+    "offsets": 0.03168,
+    "released": 0.02282,
+    "csculpt": 0.82064
+   },
+   "move_pct": [
+    7.7937,
+    0.0345
+   ],
+   "turn_deg": [
+    23.756,
+    1.398
+   ],
+   "score": [
+    4.575514630607813e-09,
+    5.258139928325781e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.32747,
+    "wrong_order": 0.82103,
+    "both_ways_pick": 0.32747,
+    "offsets": 0.7821,
+    "released": 0.78565,
+    "csculpt": 0.86421
+   },
+   "move_pct": [
+    7.7937,
+    0.3852
+   ],
+   "turn_deg": [
+    23.756,
+    1.831
+   ],
+   "score": [
+    2.0746015249263698e-07,
+    6.043198388845125e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.01436,
+    "wrong_order": 0.14441,
+    "both_ways_pick": 0.01436,
+    "offsets": 0.04344,
+    "released": 0.03331,
+    "csculpt": 0.43155
+   },
+   "move_pct": [
+    7.7937,
+    0.0955
+   ],
+   "turn_deg": [
+    23.756,
+    1.21
+   ],
+   "score": [
+    1.503687766790844e-08,
+    1.8023655352212354e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01306,
+    "wrong_order": 0.09456,
+    "both_ways_pick": 0.01306,
+    "offsets": 0.04747,
+    "released": 0.03602,
+    "csculpt": 0.18861
+   },
+   "move_pct": [
+    7.7937,
+    0.0838
+   ],
+   "turn_deg": [
+    23.756,
+    0.718
+   ],
+   "score": [
+    2.0346168332542034e-08,
+    7.678878391211802e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.06538,
+    "wrong_order": 0.37517,
+    "both_ways_pick": 0.06538,
+    "offsets": 0.24565,
+    "released": 0.24511,
+    "csculpt": 0.84659
+   },
+   "move_pct": [
+    2.5925,
+    0.6219
+   ],
+   "turn_deg": [
+    7.898,
+    1.781
+   ],
+   "score": [
+    6.855811952206346e-09,
+    3.964779517568593e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00313,
+    "wrong_order": 0.04543,
+    "both_ways_pick": 0.00313,
+    "offsets": 0.00868,
+    "released": 0.00854,
+    "csculpt": 0.13246
+   },
+   "move_pct": [
+    2.5925,
+    0.0198
+   ],
+   "turn_deg": [
+    7.898,
+    0.557
+   ],
+   "score": [
+    3.549650693277613e-11,
+    9.672179242939223e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.00187,
+    "wrong_order": 0.03007,
+    "both_ways_pick": 0.00187,
+    "offsets": 0.01179,
+    "released": 0.00858,
+    "csculpt": 0.50545
+   },
+   "move_pct": [
+    2.5925,
+    0.0345
+   ],
+   "turn_deg": [
+    7.898,
+    1.398
+   ],
+   "score": [
+    6.113391109729455e-10,
+    5.900020930813447e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.11886,
+    "wrong_order": 0.29563,
+    "both_ways_pick": 0.11886,
+    "offsets": 0.28172,
+    "released": 0.30129,
+    "csculpt": 0.84232
+   },
+   "move_pct": [
+    2.5925,
+    0.3852
+   ],
+   "turn_deg": [
+    7.898,
+    1.831
+   ],
+   "score": [
+    1.6986911448082358e-08,
+    6.507571463316546e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00639,
+    "wrong_order": 0.05328,
+    "both_ways_pick": 0.00639,
+    "offsets": 0.01621,
+    "released": 0.01264,
+    "csculpt": 0.33237
+   },
+   "move_pct": [
+    2.5925,
+    0.0955
+   ],
+   "turn_deg": [
+    7.898,
+    1.21
+   ],
+   "score": [
+    1.8367038086369888e-09,
+    2.080603356829937e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.0062,
+    "wrong_order": 0.0339,
+    "both_ways_pick": 0.0062,
+    "offsets": 0.0178,
+    "released": 0.0134,
+    "csculpt": 0.15709
+   },
+   "move_pct": [
+    2.5925,
+    0.0838
+   ],
+   "turn_deg": [
+    7.898,
+    0.718
+   ],
+   "score": [
+    2.73868869927037e-09,
+    8.566754817175389e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00949,
+    "wrong_order": 0.02016,
+    "both_ways_pick": 0.00949,
+    "offsets": 0.00309,
+    "released": 0.00462,
+    "csculpt": 0.03608
+   },
+   "move_pct": [
+    0.0453,
+    0.0066
+   ],
+   "turn_deg": [
+    1.734,
+    0.615
+   ],
+   "score": [
+    2.7203346037320396e-09,
+    1.0232390504026789e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 9e-05,
+    "wrong_order": 0.0002,
+    "both_ways_pick": 9e-05,
+    "offsets": 0.0,
+    "released": 0.00017,
+    "csculpt": 0.01507
+   },
+   "move_pct": [
+    0.0453,
+    0.004
+   ],
+   "turn_deg": [
+    1.734,
+    0.285
+   ],
+   "score": [
+    2.672942011573341e-12,
+    3.5846885968289528e-12
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.0017,
+    "wrong_order": 0.00554,
+    "both_ways_pick": 0.0017,
+    "offsets": 0.00196,
+    "released": 0.00272,
+    "csculpt": 0.02942
+   },
+   "move_pct": [
+    0.0453,
+    0.0115
+   ],
+   "turn_deg": [
+    1.734,
+    0.809
+   ],
+   "score": [
+    4.509057913972219e-10,
+    1.561691384582323e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.0204,
+    "wrong_order": 0.02956,
+    "both_ways_pick": 0.0204,
+    "offsets": 0.00911,
+    "released": 0.00912,
+    "csculpt": 0.03282
+   },
+   "move_pct": [
+    0.0453,
+    0.006
+   ],
+   "turn_deg": [
+    1.734,
+    0.517
+   ],
+   "score": [
+    8.00432770156165e-09,
+    3.12586245489812e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.01369,
+    "wrong_order": 0.02083,
+    "both_ways_pick": 0.01369,
+    "offsets": 0.00882,
+    "released": 0.01134,
+    "csculpt": 0.0338
+   },
+   "move_pct": [
+    0.028,
+    0.0066
+   ],
+   "turn_deg": [
+    1.569,
+    0.615
+   ],
+   "score": [
+    4.532157974442895e-09,
+    1.1252908967727683e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.0004,
+    "wrong_order": 0.00042,
+    "both_ways_pick": 0.00042,
+    "offsets": 0.00039,
+    "released": 0.00042,
+    "csculpt": 0.01427
+   },
+   "move_pct": [
+    0.028,
+    0.004
+   ],
+   "turn_deg": [
+    1.569,
+    0.285
+   ],
+   "score": [
+    1.6481038168644493e-12,
+    1.2861712660630012e-12
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00396,
+    "wrong_order": 0.0049,
+    "both_ways_pick": 0.00396,
+    "offsets": 0.00343,
+    "released": 0.00412,
+    "csculpt": 0.02473
+   },
+   "move_pct": [
+    0.028,
+    0.0115
+   ],
+   "turn_deg": [
+    1.569,
+    0.809
+   ],
+   "score": [
+    5.93510450890578e-10,
+    6.789528075632052e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.01963,
+    "wrong_order": 0.02685,
+    "both_ways_pick": 0.01963,
+    "offsets": 0.0129,
+    "released": 0.01511,
+    "csculpt": 0.04399
+   },
+   "move_pct": [
+    0.028,
+    0.006
+   ],
+   "turn_deg": [
+    1.569,
+    0.517
+   ],
+   "score": [
+    9.20126007420258e-09,
+    3.812022018841434e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00011,
+    "wrong_order": 0.00014,
+    "both_ways_pick": 0.00014,
+    "offsets": 0.0,
+    "released": 0.00015,
+    "csculpt": 0.01115
+   },
+   "move_pct": [
+    0.0056,
+    0.0066
+   ],
+   "turn_deg": [
+    0.325,
+    0.615
+   ],
+   "score": [
+    3.4240751493707887e-12,
+    1.7489301484600662e-12
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "african female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00335,
+    "wrong_order": 0.00385,
+    "both_ways_pick": 0.00385,
+    "offsets": 0.00315,
+    "released": 0.00339,
+    "csculpt": 0.02101
+   },
+   "move_pct": [
+    0.0056,
+    0.004
+   ],
+   "turn_deg": [
+    0.325,
+    0.285
+   ],
+   "score": [
+    5.668991360933239e-10,
+    2.6990318306468134e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00087,
+    "wrong_order": 0.00116,
+    "both_ways_pick": 0.00087,
+    "offsets": 0.00058,
+    "released": 0.00093,
+    "csculpt": 0.01311
+   },
+   "move_pct": [
+    0.0056,
+    0.0115
+   ],
+   "turn_deg": [
+    0.325,
+    0.809
+   ],
+   "score": [
+    8.598711413132757e-11,
+    1.9602451198174821e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "african female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 3e-05,
+    "wrong_order": 2e-05,
+    "both_ways_pick": 3e-05,
+    "offsets": 0.0,
+    "released": 3e-05,
+    "csculpt": 0.00777
+   },
+   "move_pct": [
+    0.0056,
+    0.006
+   ],
+   "turn_deg": [
+    0.325,
+    0.517
+   ],
+   "score": [
+    8.429147839881478e-14,
+    1.0869013476583451e-13
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.01592,
+    "wrong_order": 1.65162,
+    "both_ways_pick": 0.01592,
+    "offsets": 0.70183,
+    "released": 0.5778,
+    "csculpt": 0.58359
+   },
+   "move_pct": [
+    27.3341,
+    0.2719
+   ],
+   "turn_deg": [
+    65.208,
+    1.38
+   ],
+   "score": [
+    4.619812888652739e-08,
+    0.00016937756522249854
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.01302,
+    "wrong_order": 0.16618,
+    "both_ways_pick": 0.01302,
+    "offsets": 0.04979,
+    "released": 0.04286,
+    "csculpt": 0.16836
+   },
+   "move_pct": [
+    27.3341,
+    0.029
+   ],
+   "turn_deg": [
+    65.208,
+    0.947
+   ],
+   "score": [
+    1.7627521484139002e-08,
+    1.782988929240369e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.03426,
+    "wrong_order": 1.88149,
+    "both_ways_pick": 0.03426,
+    "offsets": 1.81548,
+    "released": 1.05962,
+    "csculpt": 0.99637
+   },
+   "move_pct": [
+    27.3341,
+    0.5394
+   ],
+   "turn_deg": [
+    65.208,
+    0.983
+   ],
+   "score": [
+    1.9524734511727225e-07,
+    2.05269091321322e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.47933,
+    "wrong_order": 2.03032,
+    "both_ways_pick": 0.47933,
+    "offsets": 1.37568,
+    "released": 0.86782,
+    "csculpt": 0.91215
+   },
+   "move_pct": [
+    27.3341,
+    0.4693
+   ],
+   "turn_deg": [
+    65.208,
+    1.8
+   ],
+   "score": [
+    6.390769775423593e-07,
+    0.00011365360607081591
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.28235,
+    "wrong_order": 0.87562,
+    "both_ways_pick": 0.28235,
+    "offsets": 0.33894,
+    "released": 0.32476,
+    "csculpt": 0.63977
+   },
+   "move_pct": [
+    27.3341,
+    0.1322
+   ],
+   "turn_deg": [
+    65.208,
+    1.298
+   ],
+   "score": [
+    4.634104915451525e-07,
+    5.079699880419114e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.04893,
+    "wrong_order": 0.50463,
+    "both_ways_pick": 0.04893,
+    "offsets": 0.1181,
+    "released": 0.09834,
+    "csculpt": 0.30881
+   },
+   "move_pct": [
+    27.3341,
+    0.0754
+   ],
+   "turn_deg": [
+    65.208,
+    0.733
+   ],
+   "score": [
+    1.2255392369564096e-07,
+    2.475728977447426e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.00721,
+    "wrong_order": 0.67427,
+    "both_ways_pick": 0.00721,
+    "offsets": 0.26528,
+    "released": 0.3069,
+    "csculpt": 0.56032
+   },
+   "move_pct": [
+    10.9133,
+    0.2719
+   ],
+   "turn_deg": [
+    22.457,
+    1.38
+   ],
+   "score": [
+    8.616145462936661e-09,
+    2.5467317643809122e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00452,
+    "wrong_order": 0.06413,
+    "both_ways_pick": 0.00452,
+    "offsets": 0.01911,
+    "released": 0.09085,
+    "csculpt": 0.13965
+   },
+   "move_pct": [
+    10.9133,
+    0.029
+   ],
+   "turn_deg": [
+    22.457,
+    0.947
+   ],
+   "score": [
+    2.380513095526699e-09,
+    2.5727106193141285e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.01219,
+    "wrong_order": 0.78143,
+    "both_ways_pick": 0.01219,
+    "offsets": 0.75415,
+    "released": 1.01283,
+    "csculpt": 1.00433
+   },
+   "move_pct": [
+    10.9133,
+    0.5394
+   ],
+   "turn_deg": [
+    22.457,
+    0.983
+   ],
+   "score": [
+    3.083280612050321e-08,
+    3.1960911161086647e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.17134,
+    "wrong_order": 0.81733,
+    "both_ways_pick": 0.17134,
+    "offsets": 0.61015,
+    "released": 0.60759,
+    "csculpt": 0.89433
+   },
+   "move_pct": [
+    10.9133,
+    0.4693
+   ],
+   "turn_deg": [
+    22.457,
+    1.8
+   ],
+   "score": [
+    4.092507005902636e-08,
+    1.5140687886023437e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.10702,
+    "wrong_order": 0.37403,
+    "both_ways_pick": 0.10702,
+    "offsets": 0.13198,
+    "released": 0.12398,
+    "csculpt": 0.4363
+   },
+   "move_pct": [
+    10.9133,
+    0.1322
+   ],
+   "turn_deg": [
+    22.457,
+    1.298
+   ],
+   "score": [
+    5.887446541662245e-08,
+    1.0868673344517632e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01891,
+    "wrong_order": 0.21497,
+    "both_ways_pick": 0.01891,
+    "offsets": 0.04959,
+    "released": 0.03967,
+    "csculpt": 0.23913
+   },
+   "move_pct": [
+    10.9133,
+    0.0754
+   ],
+   "turn_deg": [
+    22.457,
+    0.733
+   ],
+   "score": [
+    1.2813405413523811e-08,
+    4.4144008455022304e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.40308,
+    "wrong_order": 0.92245,
+    "both_ways_pick": 0.40308,
+    "offsets": 0.4394,
+    "released": 0.43743,
+    "csculpt": 0.34775
+   },
+   "move_pct": [
+    8.2581,
+    0.2719
+   ],
+   "turn_deg": [
+    24.085,
+    1.38
+   ],
+   "score": [
+    1.2532525665266093e-07,
+    4.7813598417273285e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00161,
+    "wrong_order": 0.02329,
+    "both_ways_pick": 0.00161,
+    "offsets": 0.01082,
+    "released": 0.007,
+    "csculpt": 0.21449
+   },
+   "move_pct": [
+    8.2581,
+    0.029
+   ],
+   "turn_deg": [
+    24.085,
+    0.947
+   ],
+   "score": [
+    1.3409258259603153e-09,
+    3.5960986410589694e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.75121,
+    "wrong_order": 0.81796,
+    "both_ways_pick": 0.75121,
+    "offsets": 0.7958,
+    "released": 0.79438,
+    "csculpt": 0.97524
+   },
+   "move_pct": [
+    8.2581,
+    0.5394
+   ],
+   "turn_deg": [
+    24.085,
+    0.983
+   ],
+   "score": [
+    4.6782804288361087e-07,
+    2.2428658893160784e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.3464,
+    "wrong_order": 0.86834,
+    "both_ways_pick": 0.3464,
+    "offsets": 0.82403,
+    "released": 0.82145,
+    "csculpt": 0.81666
+   },
+   "move_pct": [
+    8.2581,
+    0.4693
+   ],
+   "turn_deg": [
+    24.085,
+    1.8
+   ],
+   "score": [
+    2.5973171373586917e-07,
+    5.887081405929429e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.0176,
+    "wrong_order": 0.28869,
+    "both_ways_pick": 0.0176,
+    "offsets": 0.06618,
+    "released": 0.04799,
+    "csculpt": 0.3956
+   },
+   "move_pct": [
+    8.2581,
+    0.1322
+   ],
+   "turn_deg": [
+    24.085,
+    1.298
+   ],
+   "score": [
+    6.768290167012229e-08,
+    8.527188764731712e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01293,
+    "wrong_order": 0.22896,
+    "both_ways_pick": 0.01293,
+    "offsets": 0.04771,
+    "released": 0.03559,
+    "csculpt": 0.23533
+   },
+   "move_pct": [
+    8.2581,
+    0.0754
+   ],
+   "turn_deg": [
+    24.085,
+    0.733
+   ],
+   "score": [
+    1.1466144480931787e-08,
+    4.736428284974199e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.15662,
+    "wrong_order": 0.33444,
+    "both_ways_pick": 0.15662,
+    "offsets": 0.17535,
+    "released": 0.17462,
+    "csculpt": 0.42879
+   },
+   "move_pct": [
+    2.7189,
+    0.2719
+   ],
+   "turn_deg": [
+    7.977,
+    1.38
+   ],
+   "score": [
+    1.0355250463455059e-08,
+    5.057634198037549e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00057,
+    "wrong_order": 0.00889,
+    "both_ways_pick": 0.00057,
+    "offsets": 0.00407,
+    "released": 0.00271,
+    "csculpt": 0.17573
+   },
+   "move_pct": [
+    2.7189,
+    0.029
+   ],
+   "turn_deg": [
+    7.977,
+    0.947
+   ],
+   "score": [
+    1.4921274182168394e-10,
+    4.2635557196352205e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.28297,
+    "wrong_order": 0.30791,
+    "both_ways_pick": 0.28297,
+    "offsets": 0.30098,
+    "released": 0.3005,
+    "csculpt": 1.09631
+   },
+   "move_pct": [
+    2.7189,
+    0.5394
+   ],
+   "turn_deg": [
+    7.977,
+    0.983
+   ],
+   "score": [
+    3.6767126688680946e-08,
+    2.444710994892104e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.12803,
+    "wrong_order": 0.31674,
+    "both_ways_pick": 0.12803,
+    "offsets": 0.30096,
+    "released": 0.30005,
+    "csculpt": 0.89159
+   },
+   "move_pct": [
+    2.7189,
+    0.4693
+   ],
+   "turn_deg": [
+    7.977,
+    1.8
+   ],
+   "score": [
+    1.8635307393813258e-08,
+    6.085209542023038e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00779,
+    "wrong_order": 0.10606,
+    "both_ways_pick": 0.00779,
+    "offsets": 0.02514,
+    "released": 0.01807,
+    "csculpt": 0.29149
+   },
+   "move_pct": [
+    2.7189,
+    0.1322
+   ],
+   "turn_deg": [
+    7.977,
+    1.298
+   ],
+   "score": [
+    7.59076687955674e-09,
+    8.805616773463622e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.00654,
+    "wrong_order": 0.08117,
+    "both_ways_pick": 0.00654,
+    "offsets": 0.01814,
+    "released": 0.0135,
+    "csculpt": 0.19481
+   },
+   "move_pct": [
+    2.7189,
+    0.0754
+   ],
+   "turn_deg": [
+    7.977,
+    0.733
+   ],
+   "score": [
+    1.929434365323099e-09,
+    4.5666223083226864e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00147,
+    "wrong_order": 0.00186,
+    "both_ways_pick": 0.00186,
+    "offsets": 0.00141,
+    "released": 0.00166,
+    "csculpt": 0.03514
+   },
+   "move_pct": [
+    0.0466,
+    0.0127
+   ],
+   "turn_deg": [
+    1.818,
+    0.831
+   ],
+   "score": [
+    1.0261701383126617e-10,
+    8.672098464564633e-11
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00282,
+    "wrong_order": 0.00377,
+    "both_ways_pick": 0.00282,
+    "offsets": 0.0018,
+    "released": 0.00253,
+    "csculpt": 0.04449
+   },
+   "move_pct": [
+    0.0466,
+    0.0099
+   ],
+   "turn_deg": [
+    1.818,
+    0.521
+   ],
+   "score": [
+    6.740619384195404e-10,
+    7.557881416361516e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.15141,
+    "wrong_order": 0.00391,
+    "both_ways_pick": 0.00391,
+    "offsets": 0.00128,
+    "released": 0.00213,
+    "csculpt": 0.23865
+   },
+   "move_pct": [
+    0.0466,
+    0.4262
+   ],
+   "turn_deg": [
+    1.818,
+    1.046
+   ],
+   "score": [
+    4.2329703730066433e-07,
+    1.4215270662114951e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.06112,
+    "wrong_order": 0.04139,
+    "both_ways_pick": 0.04139,
+    "offsets": 0.03861,
+    "released": 0.14416,
+    "csculpt": 0.06484
+   },
+   "move_pct": [
+    0.0466,
+    0.0875
+   ],
+   "turn_deg": [
+    1.818,
+    2.826
+   ],
+   "score": [
+    1.692013114739646e-07,
+    1.4420944550914697e-07
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00875,
+    "wrong_order": 0.00822,
+    "both_ways_pick": 0.00822,
+    "offsets": 0.00842,
+    "released": 0.00833,
+    "csculpt": 0.03641
+   },
+   "move_pct": [
+    0.0266,
+    0.0127
+   ],
+   "turn_deg": [
+    1.573,
+    0.831
+   ],
+   "score": [
+    1.9626932903048143e-10,
+    1.5057618853373346e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.01788,
+    "wrong_order": 0.01653,
+    "both_ways_pick": 0.01788,
+    "offsets": 0.01673,
+    "released": 0.01589,
+    "csculpt": 0.04496
+   },
+   "move_pct": [
+    0.0266,
+    0.0099
+   ],
+   "turn_deg": [
+    1.573,
+    0.521
+   ],
+   "score": [
+    1.1082722431611265e-09,
+    2.611387564231471e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.14739,
+    "wrong_order": 0.00094,
+    "both_ways_pick": 0.00094,
+    "offsets": 5e-05,
+    "released": 0.33524,
+    "csculpt": 0.19485
+   },
+   "move_pct": [
+    0.0266,
+    0.4262
+   ],
+   "turn_deg": [
+    1.573,
+    1.046
+   ],
+   "score": [
+    3.938866021253603e-07,
+    1.8579110378153177e-11
+   ],
+   "displacement_right": false,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.06462,
+    "wrong_order": 0.01579,
+    "both_ways_pick": 0.01579,
+    "offsets": 0.01877,
+    "released": 0.01821,
+    "csculpt": 0.07327
+   },
+   "move_pct": [
+    0.0266,
+    0.0875
+   ],
+   "turn_deg": [
+    1.573,
+    2.826
+   ],
+   "score": [
+    1.7678830393424806e-07,
+    5.352500242076369e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00293,
+    "wrong_order": 0.00538,
+    "both_ways_pick": 0.00538,
+    "offsets": 0.00108,
+    "released": 0.00332,
+    "csculpt": 0.02279
+   },
+   "move_pct": [
+    0.0051,
+    0.0127
+   ],
+   "turn_deg": [
+    0.499,
+    0.831
+   ],
+   "score": [
+    1.8354701527796068e-09,
+    7.243090057689899e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00186,
+    "wrong_order": 0.00156,
+    "both_ways_pick": 0.00186,
+    "offsets": 0.00053,
+    "released": 0.0019,
+    "csculpt": 0.01969
+   },
+   "move_pct": [
+    0.0051,
+    0.0099
+   ],
+   "turn_deg": [
+    0.499,
+    0.521
+   ],
+   "score": [
+    6.910270124368344e-11,
+    3.8231526861625143e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "african male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.06612,
+    "wrong_order": 0.00261,
+    "both_ways_pick": 0.00261,
+    "offsets": 0.00064,
+    "released": 0.00122,
+    "csculpt": 0.16745
+   },
+   "move_pct": [
+    0.0051,
+    0.4262
+   ],
+   "turn_deg": [
+    0.499,
+    1.046
+   ],
+   "score": [
+    5.896261273474482e-07,
+    7.323122909167223e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "african male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.01059,
+    "wrong_order": 0.00552,
+    "both_ways_pick": 0.00552,
+    "offsets": 0.00598,
+    "released": 0.00546,
+    "csculpt": 0.03713
+   },
+   "move_pct": [
+    0.0051,
+    0.0875
+   ],
+   "turn_deg": [
+    0.499,
+    2.826
+   ],
+   "score": [
+    1.3515875376261822e-08,
+    1.6666753860959373e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.12302,
+    "wrong_order": 3.38582,
+    "both_ways_pick": 0.12302,
+    "offsets": 0.53031,
+    "released": 0.38649,
+    "csculpt": 0.57033
+   },
+   "move_pct": [
+    26.6916,
+    0.1382
+   ],
+   "turn_deg": [
+    64.585,
+    2.022
+   ],
+   "score": [
+    1.4856277121878244e-08,
+    0.000931187818257648
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.05173,
+    "wrong_order": 0.21876,
+    "both_ways_pick": 0.05173,
+    "offsets": 0.08377,
+    "released": 0.12315,
+    "csculpt": 0.19045
+   },
+   "move_pct": [
+    26.6916,
+    0.0337
+   ],
+   "turn_deg": [
+    64.585,
+    0.607
+   ],
+   "score": [
+    2.1212441467604363e-08,
+    3.66989489650185e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.22714,
+    "wrong_order": 3.95592,
+    "both_ways_pick": 0.22714,
+    "offsets": 1.79401,
+    "released": 1.12916,
+    "csculpt": 1.32838
+   },
+   "move_pct": [
+    26.6916,
+    0.6606
+   ],
+   "turn_deg": [
+    64.585,
+    2.765
+   ],
+   "score": [
+    5.919165550246188e-08,
+    0.0004569638942322053
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.01713,
+    "wrong_order": 0.48028,
+    "both_ways_pick": 0.01713,
+    "offsets": 0.10468,
+    "released": 0.10083,
+    "csculpt": 0.20514
+   },
+   "move_pct": [
+    26.6916,
+    0.0504
+   ],
+   "turn_deg": [
+    64.585,
+    0.982
+   ],
+   "score": [
+    5.445317938071566e-08,
+    2.196522157293467e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.10015,
+    "wrong_order": 0.74125,
+    "both_ways_pick": 0.10015,
+    "offsets": 0.21214,
+    "released": 0.19059,
+    "csculpt": 0.66927
+   },
+   "move_pct": [
+    26.6916,
+    0.1067
+   ],
+   "turn_deg": [
+    64.585,
+    1.412
+   ],
+   "score": [
+    2.5809441494744873e-07,
+    3.8957657551797916e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.13784,
+    "wrong_order": 0.39024,
+    "both_ways_pick": 0.13784,
+    "offsets": 0.1851,
+    "released": 0.17708,
+    "csculpt": 0.26875
+   },
+   "move_pct": [
+    26.6916,
+    0.0937
+   ],
+   "turn_deg": [
+    64.585,
+    0.827
+   ],
+   "score": [
+    1.8094436951037742e-07,
+    9.647229873351747e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.04228,
+    "wrong_order": 1.26209,
+    "both_ways_pick": 0.04228,
+    "offsets": 0.24184,
+    "released": 0.24073,
+    "csculpt": 0.44194
+   },
+   "move_pct": [
+    10.5952,
+    0.1382
+   ],
+   "turn_deg": [
+    22.227,
+    2.022
+   ],
+   "score": [
+    1.5307082474938202e-09,
+    0.0001343163010013042
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.01787,
+    "wrong_order": 0.10275,
+    "both_ways_pick": 0.01787,
+    "offsets": 0.03476,
+    "released": 0.10581,
+    "csculpt": 0.15111
+   },
+   "move_pct": [
+    10.5952,
+    0.0337
+   ],
+   "turn_deg": [
+    22.227,
+    0.607
+   ],
+   "score": [
+    3.2092229521997697e-09,
+    8.627944114202508e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.07901,
+    "wrong_order": 1.42761,
+    "both_ways_pick": 0.07901,
+    "offsets": 0.80976,
+    "released": 0.83945,
+    "csculpt": 1.29678
+   },
+   "move_pct": [
+    10.5952,
+    0.6606
+   ],
+   "turn_deg": [
+    22.227,
+    2.765
+   ],
+   "score": [
+    6.5531527447386366e-09,
+    5.068139280206634e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.00552,
+    "wrong_order": 0.19002,
+    "both_ways_pick": 0.00552,
+    "offsets": 0.03799,
+    "released": 0.03677,
+    "csculpt": 0.15989
+   },
+   "move_pct": [
+    10.5952,
+    0.0504
+   ],
+   "turn_deg": [
+    22.227,
+    0.982
+   ],
+   "score": [
+    6.0398844407827366e-09,
+    3.4735899122732134e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.03583,
+    "wrong_order": 0.3016,
+    "both_ways_pick": 0.03583,
+    "offsets": 0.08096,
+    "released": 0.0706,
+    "csculpt": 0.52884
+   },
+   "move_pct": [
+    10.5952,
+    0.1067
+   ],
+   "turn_deg": [
+    22.227,
+    1.412
+   ],
+   "score": [
+    3.064805838875291e-08,
+    6.793540116254697e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.0477,
+    "wrong_order": 0.14982,
+    "both_ways_pick": 0.0477,
+    "offsets": 0.07103,
+    "released": 0.12308,
+    "csculpt": 0.21344
+   },
+   "move_pct": [
+    10.5952,
+    0.0937
+   ],
+   "turn_deg": [
+    22.227,
+    0.827
+   ],
+   "score": [
+    1.5099158067826404e-08,
+    1.2865264277602196e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.03065,
+    "wrong_order": 1.49202,
+    "both_ways_pick": 0.03065,
+    "offsets": 0.41503,
+    "released": 0.35486,
+    "csculpt": 0.34736
+   },
+   "move_pct": [
+    7.8094,
+    0.1382
+   ],
+   "turn_deg": [
+    23.776,
+    2.022
+   ],
+   "score": [
+    8.633314071254598e-09,
+    0.0002213974701687957
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00457,
+    "wrong_order": 0.10843,
+    "both_ways_pick": 0.00457,
+    "offsets": 0.03374,
+    "released": 0.02538,
+    "csculpt": 0.21556
+   },
+   "move_pct": [
+    7.8094,
+    0.0337
+   ],
+   "turn_deg": [
+    23.776,
+    0.607
+   ],
+   "score": [
+    5.656233332229313e-09,
+    9.549713894121788e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.44209,
+    "wrong_order": 1.07124,
+    "both_ways_pick": 0.44209,
+    "offsets": 1.05123,
+    "released": 1.04758,
+    "csculpt": 1.15031
+   },
+   "move_pct": [
+    7.8094,
+    0.6606
+   ],
+   "turn_deg": [
+    23.776,
+    2.765
+   ],
+   "score": [
+    3.924414056564809e-07,
+    3.255263262963327e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.00358,
+    "wrong_order": 0.13362,
+    "both_ways_pick": 0.00358,
+    "offsets": 0.01793,
+    "released": 0.01857,
+    "csculpt": 0.18533
+   },
+   "move_pct": [
+    7.8094,
+    0.0504
+   ],
+   "turn_deg": [
+    23.776,
+    0.982
+   ],
+   "score": [
+    5.010723335545017e-09,
+    2.6260200949883318e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.01563,
+    "wrong_order": 0.16185,
+    "both_ways_pick": 0.01563,
+    "offsets": 0.04855,
+    "released": 0.04028,
+    "csculpt": 0.47568
+   },
+   "move_pct": [
+    7.8094,
+    0.1067
+   ],
+   "turn_deg": [
+    23.776,
+    1.412
+   ],
+   "score": [
+    1.2518867404087968e-08,
+    2.280005406031988e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01626,
+    "wrong_order": 0.11662,
+    "both_ways_pick": 0.01626,
+    "offsets": 0.05305,
+    "released": 0.04732,
+    "csculpt": 0.20642
+   },
+   "move_pct": [
+    7.8094,
+    0.0937
+   ],
+   "turn_deg": [
+    23.776,
+    0.827
+   ],
+   "score": [
+    1.365063865484774e-08,
+    1.1822149387173756e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.01103,
+    "wrong_order": 0.51142,
+    "both_ways_pick": 0.01103,
+    "offsets": 0.16074,
+    "released": 0.16102,
+    "csculpt": 0.32326
+   },
+   "move_pct": [
+    2.5996,
+    0.1382
+   ],
+   "turn_deg": [
+    7.912,
+    2.022
+   ],
+   "score": [
+    9.757347744389395e-10,
+    2.160700653582174e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00171,
+    "wrong_order": 0.04164,
+    "both_ways_pick": 0.00171,
+    "offsets": 0.01255,
+    "released": 0.00956,
+    "csculpt": 0.17166
+   },
+   "move_pct": [
+    2.5996,
+    0.0337
+   ],
+   "turn_deg": [
+    7.912,
+    0.607
+   ],
+   "score": [
+    7.414594765983712e-10,
+    1.1812773279002323e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.16168,
+    "wrong_order": 0.38742,
+    "both_ways_pick": 0.16168,
+    "offsets": 0.37997,
+    "released": 0.37891,
+    "csculpt": 1.21718
+   },
+   "move_pct": [
+    2.5996,
+    0.6606
+   ],
+   "turn_deg": [
+    7.912,
+    2.765
+   ],
+   "score": [
+    3.100512481622157e-08,
+    3.587732829950243e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.00128,
+    "wrong_order": 0.04796,
+    "both_ways_pick": 0.00128,
+    "offsets": 0.0079,
+    "released": 0.00796,
+    "csculpt": 0.16306
+   },
+   "move_pct": [
+    2.5996,
+    0.0504
+   ],
+   "turn_deg": [
+    7.912,
+    0.982
+   ],
+   "score": [
+    6.122559170432371e-10,
+    2.948579055784643e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00704,
+    "wrong_order": 0.0599,
+    "both_ways_pick": 0.00704,
+    "offsets": 0.01811,
+    "released": 0.01519,
+    "csculpt": 0.3613
+   },
+   "move_pct": [
+    2.5996,
+    0.1067
+   ],
+   "turn_deg": [
+    7.912,
+    1.412
+   ],
+   "score": [
+    1.6717516519507984e-09,
+    2.669926822175715e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.00781,
+    "wrong_order": 0.04173,
+    "both_ways_pick": 0.00781,
+    "offsets": 0.01989,
+    "released": 0.01773,
+    "csculpt": 0.17047
+   },
+   "move_pct": [
+    2.5996,
+    0.0937
+   ],
+   "turn_deg": [
+    7.912,
+    0.827
+   ],
+   "score": [
+    1.8161683333719053e-09,
+    1.277439577921926e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.06538,
+    "wrong_order": 0.04353,
+    "both_ways_pick": 0.04353,
+    "offsets": 0.03035,
+    "released": 0.02971,
+    "csculpt": 0.14964
+   },
+   "move_pct": [
+    0.047,
+    0.1184
+   ],
+   "turn_deg": [
+    1.745,
+    2.014
+   ],
+   "score": [
+    1.3487216430425728e-07,
+    4.7019165727557066e-08
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00438,
+    "wrong_order": 0.00451,
+    "both_ways_pick": 0.00438,
+    "offsets": 0.00436,
+    "released": 0.00385,
+    "csculpt": 0.03148
+   },
+   "move_pct": [
+    0.047,
+    0.0125
+   ],
+   "turn_deg": [
+    1.745,
+    0.724
+   ],
+   "score": [
+    6.990177849876958e-10,
+    1.1851892550532473e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00256,
+    "wrong_order": 0.00255,
+    "both_ways_pick": 0.00255,
+    "offsets": 0.001,
+    "released": 0.00191,
+    "csculpt": 0.03336
+   },
+   "move_pct": [
+    0.047,
+    0.0198
+   ],
+   "turn_deg": [
+    1.745,
+    1.001
+   ],
+   "score": [
+    1.0123601465880928e-09,
+    4.690121445399386e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.06244,
+    "wrong_order": 0.03304,
+    "both_ways_pick": 0.03304,
+    "offsets": 0.02504,
+    "released": 0.14258,
+    "csculpt": 0.18392
+   },
+   "move_pct": [
+    0.047,
+    0.1614
+   ],
+   "turn_deg": [
+    1.745,
+    1.757
+   ],
+   "score": [
+    1.5994438075580093e-07,
+    4.11014497592638e-08
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.06925,
+    "wrong_order": 0.02765,
+    "both_ways_pick": 0.02765,
+    "offsets": 0.02237,
+    "released": 0.15093,
+    "csculpt": 0.15328
+   },
+   "move_pct": [
+    0.0291,
+    0.1184
+   ],
+   "turn_deg": [
+    1.551,
+    2.014
+   ],
+   "score": [
+    8.611967517145721e-08,
+    1.46329503169682e-08
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.01089,
+    "wrong_order": 0.01093,
+    "both_ways_pick": 0.01089,
+    "offsets": 0.01001,
+    "released": 0.00968,
+    "csculpt": 0.0377
+   },
+   "move_pct": [
+    0.0291,
+    0.0125
+   ],
+   "turn_deg": [
+    1.551,
+    0.724
+   ],
+   "score": [
+    1.455308054644165e-09,
+    3.3068366888273835e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00231,
+    "wrong_order": 0.0041,
+    "both_ways_pick": 0.00231,
+    "offsets": 0.00319,
+    "released": 0.00258,
+    "csculpt": 0.03494
+   },
+   "move_pct": [
+    0.0291,
+    0.0198
+   ],
+   "turn_deg": [
+    1.551,
+    1.001
+   ],
+   "score": [
+    3.7776092860346136e-10,
+    8.547779232604328e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.06991,
+    "wrong_order": 0.01842,
+    "both_ways_pick": 0.01842,
+    "offsets": 0.00829,
+    "released": 0.00933,
+    "csculpt": 0.18813
+   },
+   "move_pct": [
+    0.0291,
+    0.1614
+   ],
+   "turn_deg": [
+    1.551,
+    1.757
+   ],
+   "score": [
+    9.649843196095175e-08,
+    8.082726478108625e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00811,
+    "wrong_order": 0.0069,
+    "both_ways_pick": 0.0069,
+    "offsets": 0.00394,
+    "released": 0.00485,
+    "csculpt": 0.05452
+   },
+   "move_pct": [
+    0.0051,
+    0.1184
+   ],
+   "turn_deg": [
+    0.326,
+    2.014
+   ],
+   "score": [
+    4.938825542048715e-09,
+    1.070015453517475e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00221,
+    "wrong_order": 0.00312,
+    "both_ways_pick": 0.00312,
+    "offsets": 0.00195,
+    "released": 0.00211,
+    "csculpt": 0.0184
+   },
+   "move_pct": [
+    0.0051,
+    0.0125
+   ],
+   "turn_deg": [
+    0.326,
+    0.724
+   ],
+   "score": [
+    5.263385066317779e-10,
+    4.5343143627407744e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00405,
+    "wrong_order": 0.00261,
+    "both_ways_pick": 0.00261,
+    "offsets": 0.00208,
+    "released": 0.00247,
+    "csculpt": 0.01694
+   },
+   "move_pct": [
+    0.0051,
+    0.0198
+   ],
+   "turn_deg": [
+    0.326,
+    1.001
+   ],
+   "score": [
+    2.0749268637953616e-09,
+    2.31234173891814e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00999,
+    "wrong_order": 0.00419,
+    "both_ways_pick": 0.00419,
+    "offsets": 0.00125,
+    "released": 0.00368,
+    "csculpt": 0.12332
+   },
+   "move_pct": [
+    0.0051,
+    0.1614
+   ],
+   "turn_deg": [
+    0.326,
+    1.757
+   ],
+   "score": [
+    9.285062998662684e-09,
+    9.659200438536511e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.00501,
+    "wrong_order": 0.87183,
+    "both_ways_pick": 0.00501,
+    "offsets": 0.51113,
+    "released": 0.32079,
+    "csculpt": 0.33232
+   },
+   "move_pct": [
+    27.0242,
+    0.1524
+   ],
+   "turn_deg": [
+    64.923,
+    1.11
+   ],
+   "score": [
+    5.789195492842342e-09,
+    5.269264486027943e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00906,
+    "wrong_order": 0.50356,
+    "both_ways_pick": 0.00906,
+    "offsets": 0.0825,
+    "released": 0.07777,
+    "csculpt": 0.10736
+   },
+   "move_pct": [
+    27.0242,
+    0.0302
+   ],
+   "turn_deg": [
+    64.923,
+    0.725
+   ],
+   "score": [
+    3.1094730213360004e-08,
+    2.5060010178833895e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 4.04896,
+    "wrong_order": 1.77603,
+    "both_ways_pick": 4.04896,
+    "offsets": 0.94736,
+    "released": 2.58132,
+    "csculpt": 3.58044
+   },
+   "move_pct": [
+    27.0242,
+    3.5591
+   ],
+   "turn_deg": [
+    64.923,
+    2.614
+   ],
+   "score": [
+    1.5814770420831533e-05,
+    0.00014559169349832483
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.51379,
+    "wrong_order": 1.07099,
+    "both_ways_pick": 0.51379,
+    "offsets": 0.91088,
+    "released": 0.66182,
+    "csculpt": 1.55353
+   },
+   "move_pct": [
+    27.0242,
+    1.3863
+   ],
+   "turn_deg": [
+    64.923,
+    2.599
+   ],
+   "score": [
+    9.218671315675804e-07,
+    3.061635213784682e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.32041,
+    "wrong_order": 1.2927,
+    "both_ways_pick": 0.32041,
+    "offsets": 0.38534,
+    "released": 0.36743,
+    "csculpt": 0.70923
+   },
+   "move_pct": [
+    27.0242,
+    0.1478
+   ],
+   "turn_deg": [
+    64.923,
+    1.505
+   ],
+   "score": [
+    4.6750408343097615e-07,
+    0.00013661634479423518
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.05633,
+    "wrong_order": 0.60721,
+    "both_ways_pick": 0.05633,
+    "offsets": 0.13428,
+    "released": 0.11006,
+    "csculpt": 0.34288
+   },
+   "move_pct": [
+    27.0242,
+    0.0843
+   ],
+   "turn_deg": [
+    64.923,
+    0.812
+   ],
+   "score": [
+    1.3562903149563385e-07,
+    3.621075572603869e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.00268,
+    "wrong_order": 0.37377,
+    "both_ways_pick": 0.00268,
+    "offsets": 0.2354,
+    "released": 0.23372,
+    "csculpt": 0.32299
+   },
+   "move_pct": [
+    10.7796,
+    0.1524
+   ],
+   "turn_deg": [
+    22.463,
+    1.11
+   ],
+   "score": [
+    1.4113881382937584e-09,
+    8.99518893933906e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.0034,
+    "wrong_order": 0.2008,
+    "both_ways_pick": 0.0034,
+    "offsets": 0.02925,
+    "released": 0.02756,
+    "csculpt": 0.09303
+   },
+   "move_pct": [
+    10.7796,
+    0.0302
+   ],
+   "turn_deg": [
+    22.463,
+    0.725
+   ],
+   "score": [
+    4.140779393324855e-09,
+    5.363330666411898e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 1.82209,
+    "wrong_order": 0.7834,
+    "both_ways_pick": 1.82209,
+    "offsets": 0.4236,
+    "released": 2.43435,
+    "csculpt": 3.44757
+   },
+   "move_pct": [
+    10.7796,
+    3.5591
+   ],
+   "turn_deg": [
+    22.463,
+    2.614
+   ],
+   "score": [
+    1.7074584163255966e-06,
+    2.9518858861423415e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.22646,
+    "wrong_order": 0.42233,
+    "both_ways_pick": 0.22646,
+    "offsets": 0.35762,
+    "released": 0.35716,
+    "csculpt": 1.40526
+   },
+   "move_pct": [
+    10.7796,
+    1.3863
+   ],
+   "turn_deg": [
+    22.463,
+    2.599
+   ],
+   "score": [
+    1.5692911535252596e-07,
+    4.9795401673929674e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.11983,
+    "wrong_order": 0.54442,
+    "both_ways_pick": 0.11983,
+    "offsets": 0.14789,
+    "released": 0.13803,
+    "csculpt": 0.47145
+   },
+   "move_pct": [
+    10.7796,
+    0.1478
+   ],
+   "turn_deg": [
+    22.463,
+    1.505
+   ],
+   "score": [
+    6.676252191530443e-08,
+    2.6710706802834515e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.02092,
+    "wrong_order": 0.25068,
+    "both_ways_pick": 0.02092,
+    "offsets": 0.05556,
+    "released": 0.04385,
+    "csculpt": 0.26144
+   },
+   "move_pct": [
+    10.7796,
+    0.0843
+   ],
+   "turn_deg": [
+    22.463,
+    0.812
+   ],
+   "score": [
+    1.2753030850810932e-08,
+    6.195435979744356e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.13193,
+    "wrong_order": 0.39557,
+    "both_ways_pick": 0.13193,
+    "offsets": 0.31758,
+    "released": 0.31352,
+    "csculpt": 0.35149
+   },
+   "move_pct": [
+    8.0923,
+    0.1524
+   ],
+   "turn_deg": [
+    24.074,
+    1.11
+   ],
+   "score": [
+    2.9653025943324257e-08,
+    6.5862408829104685e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00784,
+    "wrong_order": 0.19459,
+    "both_ways_pick": 0.00784,
+    "offsets": 0.02752,
+    "released": 0.02803,
+    "csculpt": 0.15592
+   },
+   "move_pct": [
+    8.0923,
+    0.0302
+   ],
+   "turn_deg": [
+    24.074,
+    0.725
+   ],
+   "score": [
+    2.1919603965415716e-09,
+    5.790087679142608e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 2.23699,
+    "wrong_order": 1.02664,
+    "both_ways_pick": 2.23699,
+    "offsets": 0.62527,
+    "released": 2.54489,
+    "csculpt": 2.91728
+   },
+   "move_pct": [
+    8.0923,
+    3.5591
+   ],
+   "turn_deg": [
+    24.074,
+    2.614
+   ],
+   "score": [
+    3.018054581083255e-06,
+    4.588440232297586e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.6517,
+    "wrong_order": 0.48233,
+    "both_ways_pick": 0.6517,
+    "offsets": 0.41166,
+    "released": 0.53454,
+    "csculpt": 1.72899
+   },
+   "move_pct": [
+    8.0923,
+    1.3863
+   ],
+   "turn_deg": [
+    24.074,
+    2.599
+   ],
+   "score": [
+    3.3292571329171186e-07,
+    7.581164439660344e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.01851,
+    "wrong_order": 0.52303,
+    "both_ways_pick": 0.01851,
+    "offsets": 0.07439,
+    "released": 0.04898,
+    "csculpt": 0.42555
+   },
+   "move_pct": [
+    8.0923,
+    0.1478
+   ],
+   "turn_deg": [
+    24.074,
+    1.505
+   ],
+   "score": [
+    6.51947958275994e-08,
+    2.801113251640601e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01445,
+    "wrong_order": 0.27174,
+    "both_ways_pick": 0.01445,
+    "offsets": 0.05364,
+    "released": 0.03974,
+    "csculpt": 0.25829
+   },
+   "move_pct": [
+    8.0923,
+    0.0843
+   ],
+   "turn_deg": [
+    24.074,
+    0.812
+   ],
+   "score": [
+    1.3824347531635594e-08,
+    7.043730057058286e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.04852,
+    "wrong_order": 0.1437,
+    "both_ways_pick": 0.04852,
+    "offsets": 0.11801,
+    "released": 0.11748,
+    "csculpt": 0.35617
+   },
+   "move_pct": [
+    2.6656,
+    0.1524
+   ],
+   "turn_deg": [
+    8.014,
+    1.11
+   ],
+   "score": [
+    2.3660197027456937e-09,
+    7.142321739667049e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00282,
+    "wrong_order": 0.07171,
+    "both_ways_pick": 0.00282,
+    "offsets": 0.01171,
+    "released": 0.01226,
+    "csculpt": 0.12336
+   },
+   "move_pct": [
+    2.6656,
+    0.0302
+   ],
+   "turn_deg": [
+    8.014,
+    0.725
+   ],
+   "score": [
+    2.9234608145423484e-10,
+    6.023087769421293e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.90454,
+    "wrong_order": 0.36539,
+    "both_ways_pick": 0.90454,
+    "offsets": 0.23465,
+    "released": 1.61965,
+    "csculpt": 2.62127
+   },
+   "move_pct": [
+    2.6656,
+    3.5591
+   ],
+   "turn_deg": [
+    8.014,
+    2.614
+   ],
+   "score": [
+    3.073932084998855e-07,
+    4.479762643124e-06
+   ],
+   "displacement_right": false,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.2398,
+    "wrong_order": 0.16708,
+    "both_ways_pick": 0.2398,
+    "offsets": 0.14219,
+    "released": 0.45598,
+    "csculpt": 1.44941
+   },
+   "move_pct": [
+    2.6656,
+    1.3863
+   ],
+   "turn_deg": [
+    8.014,
+    2.599
+   ],
+   "score": [
+    3.4401022594837263e-08,
+    8.3380529924684e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00787,
+    "wrong_order": 0.18641,
+    "both_ways_pick": 0.00787,
+    "offsets": 0.02816,
+    "released": 0.01824,
+    "csculpt": 0.31112
+   },
+   "move_pct": [
+    2.6656,
+    0.1478
+   ],
+   "turn_deg": [
+    8.014,
+    1.505
+   ],
+   "score": [
+    7.819724461196152e-09,
+    3.114942838949864e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.00675,
+    "wrong_order": 0.09635,
+    "both_ways_pick": 0.00675,
+    "offsets": 0.02033,
+    "released": 0.01496,
+    "csculpt": 0.21267
+   },
+   "move_pct": [
+    2.6656,
+    0.0843
+   ],
+   "turn_deg": [
+    8.014,
+    0.812
+   ],
+   "score": [
+    1.8695813379681514e-09,
+    7.179394955847073e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00191,
+    "wrong_order": 0.0018,
+    "both_ways_pick": 0.00191,
+    "offsets": 0.00184,
+    "released": 0.00187,
+    "csculpt": 0.01715
+   },
+   "move_pct": [
+    0.0498,
+    0.0034
+   ],
+   "turn_deg": [
+    1.739,
+    0.178
+   ],
+   "score": [
+    5.595136956121845e-12,
+    4.016192201615814e-11
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00665,
+    "wrong_order": 0.01971,
+    "both_ways_pick": 0.00665,
+    "offsets": 0.0035,
+    "released": 0.00381,
+    "csculpt": 0.04516
+   },
+   "move_pct": [
+    0.0498,
+    0.0092
+   ],
+   "turn_deg": [
+    1.739,
+    0.504
+   ],
+   "score": [
+    1.2722432094709202e-09,
+    1.853118308303964e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00288,
+    "wrong_order": 0.00306,
+    "both_ways_pick": 0.00288,
+    "offsets": 0.00244,
+    "released": 0.00291,
+    "csculpt": 0.04208
+   },
+   "move_pct": [
+    0.0498,
+    0.0232
+   ],
+   "turn_deg": [
+    1.739,
+    1.069
+   ],
+   "score": [
+    2.1525721769760252e-10,
+    2.8023191462322437e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.01927,
+    "wrong_order": 0.01654,
+    "both_ways_pick": 0.01654,
+    "offsets": 0.00375,
+    "released": 0.00433,
+    "csculpt": 0.0349
+   },
+   "move_pct": [
+    0.0498,
+    0.0099
+   ],
+   "turn_deg": [
+    1.739,
+    0.612
+   ],
+   "score": [
+    8.413210839526974e-09,
+    7.348155998603863e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "asian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00243,
+    "wrong_order": 0.00195,
+    "both_ways_pick": 0.00243,
+    "offsets": 0.002,
+    "released": 0.00232,
+    "csculpt": 0.02277
+   },
+   "move_pct": [
+    0.0291,
+    0.0034
+   ],
+   "turn_deg": [
+    1.603,
+    0.178
+   ],
+   "score": [
+    7.211999779003004e-11,
+    1.1448973857440553e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00572,
+    "wrong_order": 0.01129,
+    "both_ways_pick": 0.00572,
+    "offsets": 0.00442,
+    "released": 0.00497,
+    "csculpt": 0.04144
+   },
+   "move_pct": [
+    0.0291,
+    0.0092
+   ],
+   "turn_deg": [
+    1.603,
+    0.504
+   ],
+   "score": [
+    2.6339182884179255e-10,
+    6.126063498933457e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00389,
+    "wrong_order": 0.00372,
+    "both_ways_pick": 0.00372,
+    "offsets": 0.00341,
+    "released": 0.00387,
+    "csculpt": 0.03353
+   },
+   "move_pct": [
+    0.0291,
+    0.0232
+   ],
+   "turn_deg": [
+    1.603,
+    1.069
+   ],
+   "score": [
+    1.9471666063059257e-10,
+    1.555244130939588e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "asian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.01519,
+    "wrong_order": 0.01621,
+    "both_ways_pick": 0.01621,
+    "offsets": 0.00864,
+    "released": 0.00874,
+    "csculpt": 0.04606
+   },
+   "move_pct": [
+    0.0291,
+    0.0099
+   ],
+   "turn_deg": [
+    1.603,
+    0.612
+   ],
+   "score": [
+    5.362144730920414e-09,
+    2.938203836490727e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "asian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00037,
+    "wrong_order": 0.0004,
+    "both_ways_pick": 0.00037,
+    "offsets": 0.00037,
+    "released": 0.00036,
+    "csculpt": 0.01048
+   },
+   "move_pct": [
+    0.0052,
+    0.0034
+   ],
+   "turn_deg": [
+    0.32,
+    0.178
+   ],
+   "score": [
+    4.872550797680089e-13,
+    9.50022867762889e-12
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00131,
+    "wrong_order": 0.00367,
+    "both_ways_pick": 0.00131,
+    "offsets": 0.00057,
+    "released": 0.00096,
+    "csculpt": 0.01213
+   },
+   "move_pct": [
+    0.0052,
+    0.0092
+   ],
+   "turn_deg": [
+    0.32,
+    0.504
+   ],
+   "score": [
+    2.0356245935820852e-10,
+    1.018901537361769e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "asian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00503,
+    "wrong_order": 0.00597,
+    "both_ways_pick": 0.00597,
+    "offsets": 0.00272,
+    "released": 0.00514,
+    "csculpt": 0.02361
+   },
+   "move_pct": [
+    0.0052,
+    0.0232
+   ],
+   "turn_deg": [
+    0.32,
+    1.069
+   ],
+   "score": [
+    5.428397672337951e-09,
+    1.7270151242841939e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "asian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00108,
+    "wrong_order": 0.00126,
+    "both_ways_pick": 0.00126,
+    "offsets": 0.00038,
+    "released": 0.00058,
+    "csculpt": 0.00978
+   },
+   "move_pct": [
+    0.0052,
+    0.0099
+   ],
+   "turn_deg": [
+    0.32,
+    0.612
+   ],
+   "score": [
+    1.188078311470011e-10,
+    8.26953860616612e-11
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.02641,
+    "wrong_order": 0.77304,
+    "both_ways_pick": 0.02641,
+    "offsets": 0.09375,
+    "released": 0.09238,
+    "csculpt": 0.27728
+   },
+   "move_pct": [
+    26.6438,
+    0.0636
+   ],
+   "turn_deg": [
+    65.028,
+    0.803
+   ],
+   "score": [
+    5.0797651722826326e-08,
+    3.206763884159596e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.02836,
+    "wrong_order": 1.81837,
+    "both_ways_pick": 0.02836,
+    "offsets": 0.64637,
+    "released": 0.46269,
+    "csculpt": 1.04017
+   },
+   "move_pct": [
+    26.6438,
+    0.3815
+   ],
+   "turn_deg": [
+    65.028,
+    4.445
+   ],
+   "score": [
+    5.689862283374536e-08,
+    0.00018072235040646336
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.09474,
+    "wrong_order": 0.55358,
+    "both_ways_pick": 0.09474,
+    "offsets": 0.13827,
+    "released": 1.32821,
+    "csculpt": 1.39941
+   },
+   "move_pct": [
+    26.6438,
+    0.9634
+   ],
+   "turn_deg": [
+    65.028,
+    2.599
+   ],
+   "score": [
+    5.551975390543875e-07,
+    2.4540970886903292e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.08525,
+    "wrong_order": 3.1675,
+    "both_ways_pick": 0.08525,
+    "offsets": 1.63324,
+    "released": 0.9623,
+    "csculpt": 1.06747
+   },
+   "move_pct": [
+    26.6438,
+    0.5486
+   ],
+   "turn_deg": [
+    65.028,
+    1.867
+   ],
+   "score": [
+    1.5857649693855536e-07,
+    0.00041029965926516545
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.0932,
+    "wrong_order": 0.67833,
+    "both_ways_pick": 0.0932,
+    "offsets": 0.19704,
+    "released": 0.17696,
+    "csculpt": 0.6233
+   },
+   "move_pct": [
+    26.6438,
+    0.0993
+   ],
+   "turn_deg": [
+    65.028,
+    1.229
+   ],
+   "score": [
+    2.1290008989187462e-07,
+    3.463280883035593e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.12784,
+    "wrong_order": 0.36177,
+    "both_ways_pick": 0.12784,
+    "offsets": 0.17193,
+    "released": 0.16424,
+    "csculpt": 0.25172
+   },
+   "move_pct": [
+    26.6438,
+    0.0872
+   ],
+   "turn_deg": [
+    65.028,
+    0.769
+   ],
+   "score": [
+    1.6622089545989467e-07,
+    8.195063649664876e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.01225,
+    "wrong_order": 0.31028,
+    "both_ways_pick": 0.01225,
+    "offsets": 0.03416,
+    "released": 0.03385,
+    "csculpt": 0.20735
+   },
+   "move_pct": [
+    10.5744,
+    0.0636
+   ],
+   "turn_deg": [
+    22.436,
+    0.803
+   ],
+   "score": [
+    8.009188821334568e-09,
+    6.0830025110640056e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.01077,
+    "wrong_order": 0.80104,
+    "both_ways_pick": 0.01077,
+    "offsets": 0.29659,
+    "released": 0.29631,
+    "csculpt": 0.92984
+   },
+   "move_pct": [
+    10.5744,
+    0.3815
+   ],
+   "turn_deg": [
+    22.436,
+    4.445
+   ],
+   "score": [
+    8.565765508444138e-09,
+    3.1366158492632285e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.03745,
+    "wrong_order": 0.21838,
+    "both_ways_pick": 0.03745,
+    "offsets": 0.05016,
+    "released": 1.33788,
+    "csculpt": 1.29049
+   },
+   "move_pct": [
+    10.5744,
+    0.9634
+   ],
+   "turn_deg": [
+    22.436,
+    2.599
+   ],
+   "score": [
+    9.479206837893902e-08,
+    4.260819563168277e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.02999,
+    "wrong_order": 1.28741,
+    "both_ways_pick": 0.02999,
+    "offsets": 0.72615,
+    "released": 0.79739,
+    "csculpt": 0.99132
+   },
+   "move_pct": [
+    10.5744,
+    0.5486
+   ],
+   "turn_deg": [
+    22.436,
+    1.867
+   ],
+   "score": [
+    2.5760881119433158e-08,
+    5.953773368511051e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.03313,
+    "wrong_order": 0.27764,
+    "both_ways_pick": 0.03313,
+    "offsets": 0.07539,
+    "released": 0.06556,
+    "csculpt": 0.49516
+   },
+   "move_pct": [
+    10.5744,
+    0.0993
+   ],
+   "turn_deg": [
+    22.436,
+    1.229
+   ],
+   "score": [
+    2.4324403105706833e-08,
+    5.99423625052059e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.04443,
+    "wrong_order": 0.13915,
+    "both_ways_pick": 0.04443,
+    "offsets": 0.06614,
+    "released": 0.11369,
+    "csculpt": 0.20134
+   },
+   "move_pct": [
+    10.5744,
+    0.0872
+   ],
+   "turn_deg": [
+    22.436,
+    0.769
+   ],
+   "score": [
+    1.413620391537602e-08,
+    1.0693983959011648e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.01627,
+    "wrong_order": 0.25451,
+    "both_ways_pick": 0.01627,
+    "offsets": 0.03364,
+    "released": 0.03375,
+    "csculpt": 0.26019
+   },
+   "move_pct": [
+    7.7964,
+    0.0636
+   ],
+   "turn_deg": [
+    24.172,
+    0.803
+   ],
+   "score": [
+    1.317176163816045e-08,
+    5.925202097928741e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.11608,
+    "wrong_order": 0.99752,
+    "both_ways_pick": 0.11608,
+    "offsets": 0.44922,
+    "released": 0.42007,
+    "csculpt": 1.26541
+   },
+   "move_pct": [
+    7.7964,
+    0.3815
+   ],
+   "turn_deg": [
+    24.172,
+    4.445
+   ],
+   "score": [
+    4.6027359439728345e-08,
+    4.944037342732795e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.02876,
+    "wrong_order": 0.17872,
+    "both_ways_pick": 0.02876,
+    "offsets": 0.02676,
+    "released": 0.02862,
+    "csculpt": 1.50177
+   },
+   "move_pct": [
+    7.7964,
+    0.9634
+   ],
+   "turn_deg": [
+    24.172,
+    2.599
+   ],
+   "score": [
+    1.2221896386322379e-07,
+    2.6735444520981286e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.34005,
+    "wrong_order": 0.84948,
+    "both_ways_pick": 0.34005,
+    "offsets": 0.81388,
+    "released": 0.80807,
+    "csculpt": 0.92096
+   },
+   "move_pct": [
+    7.7964,
+    0.5486
+   ],
+   "turn_deg": [
+    24.172,
+    1.867
+   ],
+   "score": [
+    2.2410937599333658e-07,
+    7.121215995083166e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.01449,
+    "wrong_order": 0.15081,
+    "both_ways_pick": 0.01449,
+    "offsets": 0.04517,
+    "released": 0.03643,
+    "csculpt": 0.44636
+   },
+   "move_pct": [
+    7.7964,
+    0.0993
+   ],
+   "turn_deg": [
+    24.172,
+    1.229
+   ],
+   "score": [
+    1.157142126436694e-08,
+    1.913581306419597e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01494,
+    "wrong_order": 0.10693,
+    "both_ways_pick": 0.01494,
+    "offsets": 0.04937,
+    "released": 0.04333,
+    "csculpt": 0.19443
+   },
+   "move_pct": [
+    7.7964,
+    0.0872
+   ],
+   "turn_deg": [
+    24.172,
+    0.769
+   ],
+   "score": [
+    1.2185423641297633e-08,
+    9.540301595274073e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.00766,
+    "wrong_order": 0.09918,
+    "both_ways_pick": 0.00766,
+    "offsets": 0.01379,
+    "released": 0.01416,
+    "csculpt": 0.19466
+   },
+   "move_pct": [
+    2.5935,
+    0.0636
+   ],
+   "turn_deg": [
+    8.02,
+    0.803
+   ],
+   "score": [
+    1.6303682703583084e-09,
+    6.57878110489032e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.04241,
+    "wrong_order": 0.34985,
+    "both_ways_pick": 0.04241,
+    "offsets": 0.16715,
+    "released": 0.16708,
+    "csculpt": 0.75708
+   },
+   "move_pct": [
+    2.5935,
+    0.3815
+   ],
+   "turn_deg": [
+    8.02,
+    4.445
+   ],
+   "score": [
+    4.5520476657230535e-09,
+    5.040533328049286e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.01199,
+    "wrong_order": 0.0654,
+    "both_ways_pick": 0.01199,
+    "offsets": 0.00987,
+    "released": 0.01054,
+    "csculpt": 1.33662
+   },
+   "move_pct": [
+    2.5935,
+    0.9634
+   ],
+   "turn_deg": [
+    8.02,
+    2.599
+   ],
+   "score": [
+    1.5973696690099487e-08,
+    3.116650471442628e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.12337,
+    "wrong_order": 0.30578,
+    "both_ways_pick": 0.12337,
+    "offsets": 0.29313,
+    "released": 0.29175,
+    "csculpt": 0.88499
+   },
+   "move_pct": [
+    2.5935,
+    0.5486
+   ],
+   "turn_deg": [
+    8.02,
+    1.867
+   ],
+   "score": [
+    1.8760385061967945e-08,
+    7.482475835338154e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00656,
+    "wrong_order": 0.05581,
+    "both_ways_pick": 0.00656,
+    "offsets": 0.01686,
+    "released": 0.01371,
+    "csculpt": 0.34211
+   },
+   "move_pct": [
+    2.5935,
+    0.0993
+   ],
+   "turn_deg": [
+    8.02,
+    1.229
+   ],
+   "score": [
+    1.486203105600862e-09,
+    2.247279993771439e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.00737,
+    "wrong_order": 0.03825,
+    "both_ways_pick": 0.00737,
+    "offsets": 0.01851,
+    "released": 0.0162,
+    "csculpt": 0.1615
+   },
+   "move_pct": [
+    2.5935,
+    0.0872
+   ],
+   "turn_deg": [
+    8.02,
+    0.769
+   ],
+   "score": [
+    1.611914764835309e-09,
+    1.0354146890526869e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00228,
+    "wrong_order": 0.00217,
+    "both_ways_pick": 0.00228,
+    "offsets": 0.00214,
+    "released": 0.00225,
+    "csculpt": 0.01594
+   },
+   "move_pct": [
+    0.0437,
+    0.0021
+   ],
+   "turn_deg": [
+    1.537,
+    0.331
+   ],
+   "score": [
+    1.1421461926304482e-11,
+    7.759877794090136e-11
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00292,
+    "wrong_order": 0.02193,
+    "both_ways_pick": 0.00292,
+    "offsets": 0.0025,
+    "released": 0.00325,
+    "csculpt": 0.03052
+   },
+   "move_pct": [
+    0.0437,
+    0.0085
+   ],
+   "turn_deg": [
+    1.537,
+    0.595
+   ],
+   "score": [
+    3.177971262993028e-10,
+    3.63512161873828e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00491,
+    "wrong_order": 0.00895,
+    "both_ways_pick": 0.00491,
+    "offsets": 0.00528,
+    "released": 0.00556,
+    "csculpt": 0.0539
+   },
+   "move_pct": [
+    0.0437,
+    0.0154
+   ],
+   "turn_deg": [
+    1.537,
+    0.969
+   ],
+   "score": [
+    3.8136971493982816e-10,
+    3.00252277720256e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00246,
+    "wrong_order": 0.00307,
+    "both_ways_pick": 0.00246,
+    "offsets": 0.0017,
+    "released": 0.00229,
+    "csculpt": 0.02636
+   },
+   "move_pct": [
+    0.0437,
+    0.0151
+   ],
+   "turn_deg": [
+    1.537,
+    0.993
+   ],
+   "score": [
+    2.1214683918351935e-10,
+    5.216206393050781e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00307,
+    "wrong_order": 0.00272,
+    "both_ways_pick": 0.00307,
+    "offsets": 0.00266,
+    "released": 0.00303,
+    "csculpt": 0.01314
+   },
+   "move_pct": [
+    0.0295,
+    0.0021
+   ],
+   "turn_deg": [
+    1.642,
+    0.331
+   ],
+   "score": [
+    3.629316538076639e-11,
+    1.4315152328760424e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00219,
+    "wrong_order": 0.00922,
+    "both_ways_pick": 0.00219,
+    "offsets": 0.00135,
+    "released": 0.00189,
+    "csculpt": 0.02526
+   },
+   "move_pct": [
+    0.0295,
+    0.0085
+   ],
+   "turn_deg": [
+    1.642,
+    0.595
+   ],
+   "score": [
+    2.1797212138394222e-10,
+    4.616109298291667e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00319,
+    "wrong_order": 0.00762,
+    "both_ways_pick": 0.00319,
+    "offsets": 0.00196,
+    "released": 0.00294,
+    "csculpt": 0.03951
+   },
+   "move_pct": [
+    0.0295,
+    0.0154
+   ],
+   "turn_deg": [
+    1.642,
+    0.969
+   ],
+   "score": [
+    3.4034272839476565e-10,
+    2.666870445372316e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.0028,
+    "wrong_order": 0.00328,
+    "both_ways_pick": 0.0028,
+    "offsets": 0.00215,
+    "released": 0.00278,
+    "csculpt": 0.0284
+   },
+   "move_pct": [
+    0.0295,
+    0.0151
+   ],
+   "turn_deg": [
+    1.642,
+    0.993
+   ],
+   "score": [
+    3.320087454992392e-10,
+    4.841819443039004e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00109,
+    "wrong_order": 0.0039,
+    "both_ways_pick": 0.0039,
+    "offsets": 0.0004,
+    "released": 0.00276,
+    "csculpt": 0.00754
+   },
+   "move_pct": [
+    0.0058,
+    0.0021
+   ],
+   "turn_deg": [
+    0.223,
+    0.331
+   ],
+   "score": [
+    7.970342368770572e-10,
+    7.694794232818475e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00436,
+    "wrong_order": 0.00447,
+    "both_ways_pick": 0.00447,
+    "offsets": 0.00427,
+    "released": 0.00446,
+    "csculpt": 0.01588
+   },
+   "move_pct": [
+    0.0058,
+    0.0085
+   ],
+   "turn_deg": [
+    0.223,
+    0.595
+   ],
+   "score": [
+    6.418245873501288e-11,
+    6.284598437296406e-11
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00116,
+    "wrong_order": 0.00129,
+    "both_ways_pick": 0.00129,
+    "offsets": 0.00123,
+    "released": 0.0012,
+    "csculpt": 0.0216
+   },
+   "move_pct": [
+    0.0058,
+    0.0154
+   ],
+   "turn_deg": [
+    0.223,
+    0.969
+   ],
+   "score": [
+    2.3915136740999017e-11,
+    7.1236983697521775e-12
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian female",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00165,
+    "wrong_order": 0.00192,
+    "both_ways_pick": 0.00192,
+    "offsets": 0.00118,
+    "released": 0.00172,
+    "csculpt": 0.0163
+   },
+   "move_pct": [
+    0.0058,
+    0.0151
+   ],
+   "turn_deg": [
+    0.223,
+    0.993
+   ],
+   "score": [
+    3.5801122766326237e-10,
+    4.8742942544152756e-11
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 1.57267,
+    "wrong_order": 0.36525,
+    "both_ways_pick": 1.57267,
+    "offsets": 0.12281,
+    "released": 1.05774,
+    "csculpt": 1.33693
+   },
+   "move_pct": [
+    27.1481,
+    1.3904
+   ],
+   "turn_deg": [
+    64.973,
+    1.099
+   ],
+   "score": [
+    1.8784479482326367e-06,
+    1.6558646169741988e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.02875,
+    "wrong_order": 1.41683,
+    "both_ways_pick": 0.02875,
+    "offsets": 0.02877,
+    "released": 0.02945,
+    "csculpt": 0.42375
+   },
+   "move_pct": [
+    27.1481,
+    0.073
+   ],
+   "turn_deg": [
+    64.973,
+    2.019
+   ],
+   "score": [
+    5.0341318619486323e-08,
+    0.00011816404703953157
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.01494,
+    "wrong_order": 1.40191,
+    "both_ways_pick": 0.01494,
+    "offsets": 0.57213,
+    "released": 0.37008,
+    "csculpt": 0.36354
+   },
+   "move_pct": [
+    27.1481,
+    0.1814
+   ],
+   "turn_deg": [
+    64.973,
+    1.561
+   ],
+   "score": [
+    1.6508201720089776e-08,
+    0.0001154184823650467
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 1.67602,
+    "wrong_order": 1.3608,
+    "both_ways_pick": 1.67602,
+    "offsets": 1.29289,
+    "released": 1.36857,
+    "csculpt": 1.58979
+   },
+   "move_pct": [
+    27.1481,
+    1.795
+   ],
+   "turn_deg": [
+    64.973,
+    2.043
+   ],
+   "score": [
+    2.152268617710615e-06,
+    1.9227474841024815e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.2946,
+    "wrong_order": 1.04296,
+    "both_ways_pick": 0.2946,
+    "offsets": 0.35433,
+    "released": 0.33956,
+    "csculpt": 0.66188
+   },
+   "move_pct": [
+    27.1481,
+    0.138
+   ],
+   "turn_deg": [
+    64.973,
+    1.369
+   ],
+   "score": [
+    4.2874045909843813e-07,
+    8.76734773714396e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.0513,
+    "wrong_order": 0.46475,
+    "both_ways_pick": 0.0513,
+    "offsets": 0.12347,
+    "released": 0.1016,
+    "csculpt": 0.3192
+   },
+   "move_pct": [
+    27.1481,
+    0.0787
+   ],
+   "turn_deg": [
+    64.973,
+    0.77
+   ],
+   "score": [
+    1.1293366219976996e-07,
+    1.9424673456341504e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.71721,
+    "wrong_order": 0.13967,
+    "both_ways_pick": 0.71721,
+    "offsets": 0.04257,
+    "released": 0.94577,
+    "csculpt": 1.30072
+   },
+   "move_pct": [
+    10.8126,
+    1.3904
+   ],
+   "turn_deg": [
+    22.477,
+    1.099
+   ],
+   "score": [
+    1.939293672016295e-07,
+    3.1168617251333756e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.01379,
+    "wrong_order": 0.51037,
+    "both_ways_pick": 0.01379,
+    "offsets": 0.01171,
+    "released": 0.01212,
+    "csculpt": 0.3816
+   },
+   "move_pct": [
+    10.8126,
+    0.073
+   ],
+   "turn_deg": [
+    22.477,
+    2.019
+   ],
+   "score": [
+    8.775161578406069e-09,
+    1.7633383960298992e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.00506,
+    "wrong_order": 0.60242,
+    "both_ways_pick": 0.00506,
+    "offsets": 0.26456,
+    "released": 0.26511,
+    "csculpt": 0.3644
+   },
+   "move_pct": [
+    10.8126,
+    0.1814
+   ],
+   "turn_deg": [
+    22.477,
+    1.561
+   ],
+   "score": [
+    1.7422511240423147e-09,
+    1.9545845295330063e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.73491,
+    "wrong_order": 0.51575,
+    "both_ways_pick": 0.73491,
+    "offsets": 0.48464,
+    "released": 1.03514,
+    "csculpt": 1.57296
+   },
+   "move_pct": [
+    10.8126,
+    1.795
+   ],
+   "turn_deg": [
+    22.477,
+    2.043
+   ],
+   "score": [
+    2.494945085168261e-07,
+    3.6190452102173985e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.11157,
+    "wrong_order": 0.43578,
+    "both_ways_pick": 0.11157,
+    "offsets": 0.13759,
+    "released": 0.12924,
+    "csculpt": 0.44715
+   },
+   "move_pct": [
+    10.8126,
+    0.138
+   ],
+   "turn_deg": [
+    22.477,
+    1.369
+   ],
+   "score": [
+    5.876054089562652e-08,
+    1.6344670563558817e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "benchmark third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01985,
+    "wrong_order": 0.19164,
+    "both_ways_pick": 0.01985,
+    "offsets": 0.0517,
+    "released": 0.04084,
+    "csculpt": 0.24698
+   },
+   "move_pct": [
+    10.8126,
+    0.0787
+   ],
+   "turn_deg": [
+    22.477,
+    0.77
+   ],
+   "score": [
+    1.1862277976543538e-08,
+    2.8974434725039784e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.92754,
+    "wrong_order": 0.06048,
+    "both_ways_pick": 0.06048,
+    "offsets": 0.03034,
+    "released": 1.01505,
+    "csculpt": 1.47012
+   },
+   "move_pct": [
+    8.0677,
+    1.3904
+   ],
+   "turn_deg": [
+    24.16,
+    1.099
+   ],
+   "score": [
+    4.1803457718540707e-07,
+    3.2329477750713106e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.01642,
+    "wrong_order": 0.10319,
+    "both_ways_pick": 0.01642,
+    "offsets": 0.01453,
+    "released": 0.11969,
+    "csculpt": 0.5268
+   },
+   "move_pct": [
+    8.0677,
+    0.073
+   ],
+   "turn_deg": [
+    24.16,
+    2.019
+   ],
+   "score": [
+    9.12083485514335e-09,
+    5.74821014911216e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.10214,
+    "wrong_order": 0.78539,
+    "both_ways_pick": 0.10214,
+    "offsets": 0.39298,
+    "released": 0.36824,
+    "csculpt": 0.48296
+   },
+   "move_pct": [
+    8.0677,
+    0.1814
+   ],
+   "turn_deg": [
+    24.16,
+    1.561
+   ],
+   "score": [
+    2.4435506113551995e-08,
+    3.3308741886048946e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.90216,
+    "wrong_order": 0.09126,
+    "both_ways_pick": 0.09126,
+    "offsets": 0.07542,
+    "released": 0.99468,
+    "csculpt": 1.56184
+   },
+   "move_pct": [
+    8.0677,
+    1.795
+   ],
+   "turn_deg": [
+    24.16,
+    2.043
+   ],
+   "score": [
+    4.198860275598377e-07,
+    3.2644841682262367e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.01881,
+    "wrong_order": 0.38322,
+    "both_ways_pick": 0.01881,
+    "offsets": 0.06948,
+    "released": 0.05014,
+    "csculpt": 0.40623
+   },
+   "move_pct": [
+    8.0677,
+    0.138
+   ],
+   "turn_deg": [
+    24.16,
+    1.369
+   ],
+   "score": [
+    6.611449366565861e-08,
+    1.3522348744469084e-05
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.01434,
+    "wrong_order": 0.19465,
+    "both_ways_pick": 0.01434,
+    "offsets": 0.0501,
+    "released": 0.03718,
+    "csculpt": 0.24435
+   },
+   "move_pct": [
+    8.0677,
+    0.0787
+   ],
+   "turn_deg": [
+    24.16,
+    0.77
+   ],
+   "score": [
+    1.108715521350617e-08,
+    3.113325897103425e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 0",
+   "position_pct": {
+    "told_order": 0.37728,
+    "wrong_order": 0.02185,
+    "both_ways_pick": 0.02185,
+    "offsets": 0.01121,
+    "released": 0.70263,
+    "csculpt": 1.48485
+   },
+   "move_pct": [
+    2.6573,
+    1.3904
+   ],
+   "turn_deg": [
+    8.022,
+    1.099
+   ],
+   "score": [
+    4.0039663554829267e-08,
+    3.419227184172599e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 1",
+   "position_pct": {
+    "told_order": 0.00817,
+    "wrong_order": 0.03774,
+    "both_ways_pick": 0.00817,
+    "offsets": 0.00545,
+    "released": 0.13071,
+    "csculpt": 0.32273
+   },
+   "move_pct": [
+    2.6573,
+    0.073
+   ],
+   "turn_deg": [
+    8.022,
+    2.019
+   ],
+   "score": [
+    1.6030671667127612e-09,
+    6.305502378374244e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 2",
+   "position_pct": {
+    "told_order": 0.03765,
+    "wrong_order": 0.28177,
+    "both_ways_pick": 0.03765,
+    "offsets": 0.14747,
+    "released": 0.14794,
+    "csculpt": 0.44814
+   },
+   "move_pct": [
+    2.6573,
+    0.1814
+   ],
+   "turn_deg": [
+    8.022,
+    1.561
+   ],
+   "score": [
+    2.2523062250995658e-09,
+    3.5561036783364416e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "session 3",
+   "position_pct": {
+    "told_order": 0.36485,
+    "wrong_order": 0.03315,
+    "both_ways_pick": 0.03315,
+    "offsets": 0.02759,
+    "released": 0.68179,
+    "csculpt": 1.50753
+   },
+   "move_pct": [
+    2.6573,
+    1.795
+   ],
+   "turn_deg": [
+    8.022,
+    2.043
+   ],
+   "score": [
+    4.047220011621614e-08,
+    3.461041085074081e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique muscular",
+   "position_pct": {
+    "told_order": 0.00798,
+    "wrong_order": 0.13613,
+    "both_ways_pick": 0.00798,
+    "offsets": 0.0263,
+    "released": 0.01866,
+    "csculpt": 0.29819
+   },
+   "move_pct": [
+    2.6573,
+    0.138
+   ],
+   "turn_deg": [
+    8.022,
+    1.369
+   ],
+   "score": [
+    7.542845796307933e-09,
+    1.510427148887949e-06
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "tpose third",
+   "scope": "body",
+   "sculpt": "physique heavy",
+   "position_pct": {
+    "told_order": 0.00688,
+    "wrong_order": 0.06915,
+    "both_ways_pick": 0.00688,
+    "offsets": 0.01898,
+    "released": 0.01399,
+    "csculpt": 0.20188
+   },
+   "move_pct": [
+    2.6573,
+    0.0787
+   ],
+   "turn_deg": [
+    8.022,
+    0.77
+   ],
+   "score": [
+    1.5449193414176646e-09,
+    3.068226633366979e-07
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00906,
+    "wrong_order": 0.01176,
+    "both_ways_pick": 0.00906,
+    "offsets": 0.00663,
+    "released": 0.00686,
+    "csculpt": 0.04337
+   },
+   "move_pct": [
+    0.0457,
+    0.0108
+   ],
+   "turn_deg": [
+    1.704,
+    0.858
+   ],
+   "score": [
+    1.9582959687903122e-09,
+    1.0730510473581775e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.01954,
+    "wrong_order": 0.01044,
+    "both_ways_pick": 0.01044,
+    "offsets": 0.00255,
+    "released": 0.0051,
+    "csculpt": 0.08599
+   },
+   "move_pct": [
+    0.0457,
+    0.1099
+   ],
+   "turn_deg": [
+    1.704,
+    1.803
+   ],
+   "score": [
+    1.0734691389841606e-08,
+    7.1193428615014576e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.01016,
+    "wrong_order": 0.02763,
+    "both_ways_pick": 0.01016,
+    "offsets": 0.00772,
+    "released": 0.0087,
+    "csculpt": 0.03901
+   },
+   "move_pct": [
+    0.0457,
+    0.0122
+   ],
+   "turn_deg": [
+    1.704,
+    0.663
+   ],
+   "score": [
+    8.601348905857889e-09,
+    2.560608474479328e-08
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "jaw drop",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00295,
+    "wrong_order": 0.00585,
+    "both_ways_pick": 0.00295,
+    "offsets": 0.00336,
+    "released": 0.00413,
+    "csculpt": 0.03836
+   },
+   "move_pct": [
+    0.0457,
+    0.0227
+   ],
+   "turn_deg": [
+    1.704,
+    0.834
+   ],
+   "score": [
+    7.35862368617146e-10,
+    1.1300218095674745e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.01622,
+    "wrong_order": 0.01631,
+    "both_ways_pick": 0.01622,
+    "offsets": 0.01382,
+    "released": 0.0141,
+    "csculpt": 0.0317
+   },
+   "move_pct": [
+    0.0276,
+    0.0108
+   ],
+   "turn_deg": [
+    1.58,
+    0.858
+   ],
+   "score": [
+    2.202196083658293e-09,
+    6.0761503055103696e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.01232,
+    "wrong_order": 0.0109,
+    "both_ways_pick": 0.0109,
+    "offsets": 0.00843,
+    "released": 0.00893,
+    "csculpt": 0.08831
+   },
+   "move_pct": [
+    0.0276,
+    0.1099
+   ],
+   "turn_deg": [
+    1.58,
+    1.803
+   ],
+   "score": [
+    4.645471065420719e-09,
+    2.311639601778788e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00899,
+    "wrong_order": 0.02098,
+    "both_ways_pick": 0.00899,
+    "offsets": 0.00678,
+    "released": 0.00743,
+    "csculpt": 0.03149
+   },
+   "move_pct": [
+    0.0276,
+    0.0122
+   ],
+   "turn_deg": [
+    1.58,
+    0.663
+   ],
+   "score": [
+    2.093721144228625e-09,
+    7.926019729719e-09
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "smile",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00477,
+    "wrong_order": 0.00494,
+    "both_ways_pick": 0.00477,
+    "offsets": 0.00453,
+    "released": 0.00477,
+    "csculpt": 0.03401
+   },
+   "move_pct": [
+    0.0276,
+    0.0227
+   ],
+   "turn_deg": [
+    1.58,
+    0.834
+   ],
+   "score": [
+    1.4125912698031812e-10,
+    3.4547699469890014e-10
+   ],
+   "displacement_right": true,
+   "rotation_right": true,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 0",
+   "position_pct": {
+    "told_order": 0.00211,
+    "wrong_order": 0.004,
+    "both_ways_pick": 0.00211,
+    "offsets": 0.00103,
+    "released": 0.00254,
+    "csculpt": 0.01241
+   },
+   "move_pct": [
+    0.0055,
+    0.0108
+   ],
+   "turn_deg": [
+    0.31,
+    0.858
+   ],
+   "score": [
+    7.584418003372517e-10,
+    1.2476066607515569e-09
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 1",
+   "position_pct": {
+    "told_order": 0.00831,
+    "wrong_order": 0.00567,
+    "both_ways_pick": 0.00567,
+    "offsets": 0.00487,
+    "released": 0.00536,
+    "csculpt": 0.06219
+   },
+   "move_pct": [
+    0.0055,
+    0.1099
+   ],
+   "turn_deg": [
+    0.31,
+    1.803
+   ],
+   "score": [
+    1.2339148929129135e-08,
+    1.1562166919185888e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 2",
+   "position_pct": {
+    "told_order": 0.00063,
+    "wrong_order": 0.00087,
+    "both_ways_pick": 0.00063,
+    "offsets": 0.00048,
+    "released": 0.00061,
+    "csculpt": 0.01233
+   },
+   "move_pct": [
+    0.0055,
+    0.0122
+   ],
+   "turn_deg": [
+    0.31,
+    0.663
+   ],
+   "score": [
+    2.3244758014295887e-11,
+    3.713292446295477e-11
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": true
+  },
+  {
+   "mesh": "caucasian male",
+   "pose": "raised brows",
+   "scope": "face",
+   "sculpt": "face 3",
+   "position_pct": {
+    "told_order": 0.00135,
+    "wrong_order": 0.00219,
+    "both_ways_pick": 0.00219,
+    "offsets": 0.00042,
+    "released": 0.00153,
+    "csculpt": 0.02203
+   },
+   "move_pct": [
+    0.0055,
+    0.0227
+   ],
+   "turn_deg": [
+    0.31,
+    0.834
+   ],
+   "score": [
+    3.377720253000741e-10,
+    3.146930865145514e-10
+   ],
+   "displacement_right": false,
+   "rotation_right": false,
+   "score_right": false
+  }
+ ]
+}

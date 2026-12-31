@@ -148,6 +148,30 @@ result (`lft_pick`) needs no order. Follow-up tests, all on the same 37 meshes:
 `hel merge` did better there overall (27, 6 and 10). The "no full conflict missed" result above is
 specific to the first family; reliable conflict detection remains open.
 
+### Third set: edits made by others
+
+`artist_edits.py` uses the CC0 data of MakeHuman: its body mesh as six characters, random mixes of
+its published shape edits, its rig, and its published poses. The intended result is the rig refitted
+to the sculpted character and then posed. The design was fixed before any merge was scored, and it
+was run once with the method unchanged.
+
+| 144 body-pose cases, position error (% of diagonal) | mean | median |
+| --- | --- | --- |
+| told the order | 0.195 | 0.033 |
+| our choice | 0.178 | 0.031 |
+| wrong order | 0.576 | 0.336 |
+| offsets | 0.274 | 0.111 |
+| cSculpt rebuild | 0.665 | 0.439 |
+
+- **The simple cues are enough here.** The score finds the pose in 140 of 144 cases, "moves further"
+  in 143 and "rotates more" in 144. These poses are large, so this set does not show an advantage for
+  the score. In its 4 misses the merge it picked was 10 to 17 times closer to the intended result.
+- **Proportion changes break the transfer.** All five errors above 1 % come from sculpts that move the
+  character's joints (longer legs, wider torso); adding offsets was closer in each of them.
+- **Facial expressions** (72 cases): direction hardly matters. Offsets give 0.005 % and our choice
+  0.007 %, and the score finds the pose in only 38.
+- Six characters share one mesh, the mixes are random, and no artist judged a result.
+
 ## 5. Recommendation
 
 **Stop the "patch-by-patch automatic ordering" paper as planned**: the plan's rule misses the go bar
@@ -156,7 +180,8 @@ by 3×, and cSculpt already merges three files without history or order.
 **Go for a narrower result**: for one pose and one sculpt, the order can be recovered from the three
 meshes with a reference-free score, so directed detail transfer becomes a symmetric three-way merge.
 It does not cover edits with mixed roles, two poses of one part, or changed connectivity, and it
-rests on synthetic edits until artists provide real pairs.
+has not been judged by artists. Its
+advantage over "the edit that moves further" is shown only for small poses with strong sculpts.
 
 ## 6. Reproduce
 
@@ -170,6 +195,12 @@ research/.venv/bin/python research/unseen_types.py
 research/.venv/bin/python research/family2.py
 research/.venv/bin/python research/order_sweep.py
 research/.venv/bin/python research/score_margin.py
+# MakeHuman data (CC0, 72 MB), pinned, for the third set
+mkdir -p research/data/makehuman/x
+curl -sSL https://codeload.github.com/makehumancommunity/makehuman/tar.gz/a8bc2d54ff0ac92e78ff71431b1023eda42bf482 \
+  | tar xz -C research/data/makehuman/x --strip-components=1
+research/.venv/bin/python research/artist_edits.py --check
+research/.venv/bin/python research/artist_edits.py
 ```
 
 Mesh credits (author, licence, source URL) are in `dataset_manifest.json`. The remeshed meshes are
