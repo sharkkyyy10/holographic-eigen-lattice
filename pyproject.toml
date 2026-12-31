@@ -35,7 +35,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "hypothesis>=6.100", "ruff>=0.6", "mypy>=1.11"]
+# numpy 2.6.0 stubs make mypy reject valid code and take minutes instead of seconds; users are not capped.
+dev = ["pytest>=8", "hypothesis>=6.100", "ruff>=0.6", "mypy>=1.11", "numpy<2.6"]
 
 [project.urls]
 Homepage = "https://github.com/sharkkyyy10/holographic-eigen-lattice"
